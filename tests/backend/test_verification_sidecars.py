@@ -369,7 +369,16 @@ RETAIL_2026_11: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
-LEDGER = {**BACKFILL, **NOVEMBER_2026, **OWNER_CHECKS, **RETAIL_2026_11}
+# Double Cash and Simplicity rates re-read from Citi's own pricing for new applicants, which the
+# November pass could not reach. The rest of each card was last checked on 2026-11-07.
+CITI_APR_2026_11: dict[str, tuple[str, frozenset[str]]] = {
+    "f178a339058589e7fb9f3d36e7f51a38ec4fe9e9": (
+        "2026-11-13",
+        frozenset({"citi-double-cash", "citi-simplicity"}),
+    ),
+}
+
+LEDGER = {**BACKFILL, **NOVEMBER_2026, **OWNER_CHECKS, **RETAIL_2026_11, **CITI_APR_2026_11}
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.
 ISSUER_PASS_CARDS = frozenset(

@@ -1,15 +1,35 @@
 {
   "card_id": "citi-simplicity",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2026-11-13",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:f178a339058589e7fb9f3d36e7f51a38ec4fe9e9",
     "evidence_scope": "card",
-    "facts_sha256": "f09c52fe2ec09ffd44c4343f0c0582a60fd5555726fcf402452364b190837ff8",
-    "documents": [],
+    "facts_sha256": "0b6791bbb1b8d917ab97c2b31d56f2b8ff2eed1f955ed08b158d0ba2ac61b272",
+    "documents": [
+      {
+        "kind": "rates_and_fees",
+        "url": "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=a8f9e61b1d6f1ed013aea8c62ac7064b9a9049d15ecaf9be42b77494c28f84da"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Simplicity_Pricing_and_Information_Table-256162.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Simplicity_Cardmember_Agreement-256162.pdf"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/compare/balance-transfer-credit-cards"
+      }
+    ],
     "not_checked": [
-      "rates_and_fees",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages and benefit documents. Not checked: some rates and fees and insurance dollar limits. Citi's current APRs and intro period could not be read from a Citi document."
+    "note": "Rates, fees and intro periods re-read on 2026-11-13 from Citi's pricing table for new applicants at a 7.0% Prime Rate, with fee tiers from Citi's filed agreement. The balance transfer intro is now 18 months, not 21. The rest was last checked on 2026-11-07. Not checked: insurance dollar limits."
   }
 }

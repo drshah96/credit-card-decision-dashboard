@@ -1,16 +1,32 @@
 {
   "card_id": "citi-double-cash",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2026-11-13",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:f178a339058589e7fb9f3d36e7f51a38ec4fe9e9",
     "evidence_scope": "card",
-    "facts_sha256": "25fb8e3c4e8db5959c4cef1e1022420b32b33438d5f6fc67653f6b20f7f8678c",
-    "documents": [],
+    "facts_sha256": "669c75ead31c4b8732836a68499f1efef93bc8e7aaf1685f471b55031acc8d65",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Double_Cash_Pricing_and_Information_Table-256158.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Double_Cash_Cardmember_Agreement-256158.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/compare/balance-transfer-credit-cards"
+      }
+    ],
     "not_checked": [
-      "rates_and_fees",
       "transfer_partners",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages and benefit documents. Not checked: some rates and fees, transfer partners, and insurance dollar limits. Citi's current APRs could not be read from a Citi document."
+    "note": "Rates and fees re-read on 2026-11-13 from the pricing details on Citi's product page, with fee tiers from Citi's filed pricing table and agreement. The filing's APRs predate the 7.00% Prime Rate and an offer change. The rest was last checked on 2026-11-07. Not checked: transfer partners and insurance dollar limits."
   }
 }
