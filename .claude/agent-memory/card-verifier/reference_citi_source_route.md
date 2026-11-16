@@ -100,3 +100,19 @@ that as where to look, never as what to write.
 when a Citi or AA document backs it. One such read claimed "No late fee ever" on Citi
 Diamond Preferred, and screenshots of Citi's own page disproved it. Screenshots from
 a person reading `online.citi.com` do count.
+
+**Citi's own Schumer box for new applicants, found 2026-11-13, is the best route.** Every
+product page links "Important Pricing & Information" to
+`online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP={token}` (the token is in the
+page markup and differs by entry page). A plain fetch gets an Angular shell, but
+`r.jina.ai` with the headers `X-Wait-For-Selector: table` and `X-Timeout: 90` returns the
+full table: every APR, intro periods, fee tiers, late and returned payment rows and a
+"based on a 7.0% Prime Rate" line with the margins. It renders intermittently, so retry
+before giving up, and the Simplicity token worked where Double Cash's failed three times.
+Some product pages (Double Cash) also carry a "Pricing Details" footnote with the full
+numbers in plain text through `r.jina.ai`, and
+`citi.com/credit-cards/compare/balance-transfer-credit-cards` prints the APR and intro
+months for Double Cash, Simplicity, Diamond Preferred and Strata. **New-applicant margins
+can differ from the CFPB filing**: Double Cash was filed at Prime plus 10.74% to 20.74% but
+offered at Prime plus 11.49% to 21.74%, so margin plus Prime from a filing is a fallback,
+not the offer.

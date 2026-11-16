@@ -979,17 +979,18 @@ def test_capital_one_variable_apr_and_fee_fields_are_detail_only_not_on_summary(
 # Citi batch (2026-08-02): all 23 cards researched. Citi is the first issuer
 # where the purchase and balance-transfer intro periods genuinely differ in
 # length on the same card (not just presence/absence like Chase's AAdvantage
-# MileUp-style asymmetry) — Simplicity (18mo purchases / 21mo BT) and Diamond
-# Preferred (12mo purchases / 21mo BT) both confirmed via multiple sources.
+# MileUp-style asymmetry): Diamond Preferred (12mo purchases / 21mo BT).
+# Simplicity was 18/21 until Citi moved its BT intro to 18 months; its own
+# pricing table read 2026-11-13 shows 18/18, pinned here so it can't drift back.
 # See [[project_apr_balance_transfer_fx_fee_audit]].
 @pytest.mark.parametrize(
     "card_id,purchases_months,bt_months",
     [
-        ("citi-simplicity", 18, 21),
+        ("citi-simplicity", 18, 18),
         ("citi-diamond-preferred", 12, 21),
     ],
 )
-def test_citi_cards_with_asymmetric_intro_apr_durations(
+def test_citi_intro_apr_durations_per_period(
     card_id: str, purchases_months: int, bt_months: int
 ) -> None:
     detail = client.get(f"/api/cards/{card_id}").json()
