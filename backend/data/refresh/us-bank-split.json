@@ -1,5 +1,35 @@
 {
   "card_id": "us-bank-split",
-  "last_verified_ok_at": null,
-  "verification": null
+  "last_verified_ok_at": "2026-12-06",
+  "verification": {
+    "evidence": "git:bad30b3ddb9eb355b62b450b7f839081efbf0901",
+    "evidence_scope": "card",
+    "facts_sha256": "d8788e879cfbb096911ee835b35d666a8419f88869e226cbf5007ac136ac747f",
+    "documents": [
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/SplitBenefits"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.usbank.com/credit-cards.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.usbank.com/credit-cards/benefits.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://ir.usbank.com/news-events/news/news-details/2025/U-S--Bank-Launches-Split-World-Mastercard/default.aspx"
+      }
+    ],
+    "not_checked": [
+      "annual_fee",
+      "rates_and_fees",
+      "insurance",
+      "insurance_limits",
+      "additional_cards"
+    ],
+    "note": "Not offered on usbank.com as of Dec 6, 2026 (owner check): no apply link, and the Split Pricing and Terms page errors. U.S. Bank has announced nothing. Benefits checked against the U.S. Bank Benefits Center. Rates, fees and the annual fee could not be re-read; the fee and no-APR setup rest on the Nov 2025 launch release. Re-check by Jan 6, 2027."
+  }
 }

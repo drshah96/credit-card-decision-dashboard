@@ -369,7 +369,17 @@ RETAIL_2026_11: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
-LEDGER = {**BACKFILL, **NOVEMBER_2026, **OWNER_CHECKS, **RETAIL_2026_11}
+# The two U.S. Bank cards that went overdue: Altitude Connect after its GigSky perk ended on
+# Dec 1, and Split, whose record had been null since November. Split's "not offered on
+# usbank.com" status is an owner check; its rates and fees could not be re-read.
+US_BANK_2026_12: dict[str, tuple[str, frozenset[str]]] = {
+    "bad30b3ddb9eb355b62b450b7f839081efbf0901": (
+        "2026-12-06",
+        frozenset({"us-bank-altitude-connect", "us-bank-split"}),
+    ),
+}
+
+LEDGER = {**BACKFILL, **NOVEMBER_2026, **OWNER_CHECKS, **RETAIL_2026_11, **US_BANK_2026_12}
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.
 ISSUER_PASS_CARDS = frozenset(
@@ -425,8 +435,8 @@ def test_ledger_shape_matches_the_recorded_refresh():
     assert len(november) == len(set(november)) == 89
     assert len(frozenset().union(*(ids for _, ids in RETAIL_2026_11.values()))) == 20
     verified = {cid for cid, s in _sidecars().items() if s["verification"]}
-    assert len(verified) == 108
-    assert set(_sidecars()) - verified == {"us-bank-split"}
+    assert len(verified) == 109
+    assert set(_sidecars()) - verified == set()
 
 
 def test_a_ledger_date_cannot_be_borrowed():
@@ -439,7 +449,7 @@ def test_a_ledger_date_cannot_be_borrowed():
             when, ids = LEDGER[record["evidence"].removeprefix("git:")]
             assert card_id in ids, f"{card_id} cites evidence that does not cover it"
             assert sidecar["last_verified_ok_at"] == when
-    assert checked == 108, "the ledger must match the sidecars, or this test proves nothing"
+    assert checked == 109, "the ledger must match the sidecars, or this test proves nothing"
 
 
 def test_a_backfilled_date_is_superseded_only_by_a_later_one():

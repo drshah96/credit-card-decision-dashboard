@@ -3163,7 +3163,7 @@
   "points_pool_id": null,
   "points_pool_receiver": false,
   "rewards_redeemable": "anywhere",
-  "open_to_new_applicants": true
+  "open_to_new_applicants": false
  },
  {
   "id": "wells-fargo-active-cash",

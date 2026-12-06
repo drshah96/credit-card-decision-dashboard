@@ -20,8 +20,9 @@ plainly rather than padding the list.
 Every card in the catalog is hand-authored as JSON, sourced from the issuer's own
 cardmember agreement and pricing terms rather than from aggregators, and reviewed
 in git like code. 108 of the 109 cards were re-checked against issuer terms in
-November 2026. The other one, U.S. Bank Split, has no recent check because its
-terms page is gone.
+November 2026. The other one, U.S. Bank Split, is no longer offered on
+usbank.com and its terms page is gone, so its rates and fees couldn't be
+re-checked.
 
 ### The four main pages
 
