@@ -25,8 +25,8 @@
   "welcome_bonus": null,
   "verdict": {
     "status": "reconsider",
-    "text": "Not a rewards card: forces every purchase into an installment plan",
-    "short_tag": "Built-In Installments"
+    "text": "Not on usbank.com as of Dec 6, 2026; unconfirmed until the Jan 6, 2027 re-check",
+    "short_tag": "Not offered"
   },
   "earn_rates": [],
   "earn_note": "Split isn't a rewards card. It's U.S. Bank's buy-now-pay-later product wearing a Mastercard. Every purchase of $100+ is automatically split into 3 interest-free monthly payments; purchases under $100 in a billing cycle are bundled into one Small Purchase Plan and split the same way. You can extend a Plan to 6 or 12 months for a fixed monthly Plan Fee, but the 3-month default can't be turned off; there's no way to just carry a normal revolving balance.",
@@ -50,6 +50,11 @@
       "level": "good"
     },
     {
+      "coverage": "Identity theft protection",
+      "detail": "Mastercard ID Theft Protection, listed in U.S. Bank's Benefits Center for this card",
+      "level": "good"
+    },
+    {
       "coverage": "Purchase protection",
       "detail": "Not publicly documented for this card",
       "level": "none"
@@ -70,8 +75,9 @@
       "level": "none"
     }
   ],
-  "protection_note": "U.S. Bank's launch announcement says the card carries built-in Mastercard World travel, entertainment, shopping and protection benefits, but it doesn't list them, and no Guide to Benefits is publicly reachable. Check your actual guide after approval.",
+  "protection_note": "U.S. Bank's Benefits Center lists Mastercard ID Theft Protection, Lyft ride credits, Instacart+ benefits, 5% off at The Gift Card Shop, Mastercard transit and entertainment access, and Priceless Experiences, with no dollar amounts. No Guide to Benefits is publicly reachable, so check your actual guide after approval.",
   "rental_note": "No auto rental coverage documented publicly for this card.",
+  "lounge_access": "none",
   "status_perks": [],
   "services": [
     {
@@ -110,6 +116,12 @@
   },
   "timeline": [
     {
+      "date": "Dec 6, 2026",
+      "type": "neutral",
+      "badge": "Not offered",
+      "text": "U.S. Bank no longer offers the Split World Mastercard on usbank.com: there's no way to apply, and the card's Pricing and Terms page no longer loads. U.S. Bank hasn't announced anything, and existing cardholders can still manage their Plans in the app."
+    },
+    {
       "date": "Nov 2026",
       "type": "neutral",
       "badge": "Listing change",
@@ -121,5 +133,6 @@
       "badge": "Launch",
       "text": "U.S. Bank launches the Split World Mastercard, its first card built entirely around automatic installment-plan purchases rather than a traditional rewards or revolving-balance structure."
     }
-  ]
+  ],
+  "open_to_new_applicants": false
 }
