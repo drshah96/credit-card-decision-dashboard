@@ -2,7 +2,7 @@
 name: system-architect
 description: Cross-cutting architecture decisions that span backend, frontend, SEO, and content pipeline — especially multi-market and internationalization work. Produces written ADRs with tradeoffs, migration paths, and rejected alternatives. Use for decisions that are expensive to reverse. For reviewing a single schema change use schema-reviewer; for a single migration use migration-reviewer.
 tools: Read, Grep, Glob, Bash, Write, WebFetch, WebSearch
-model: opus
+model: fable
 memory: project
 color: blue
 ---
