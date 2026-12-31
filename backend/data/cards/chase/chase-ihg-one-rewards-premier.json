@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.49%-27.99%",
-  "balance_transfer_apr": "19.49%-27.99%",
+  "variable_apr": "19.74%-28.24%",
+  "balance_transfer_apr": "19.74%-28.24%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -24,7 +24,7 @@
   "returned_check_fee": null,
   "welcome_bonus": {
     "bonus": "140,000 points",
-    "requirement": "after you spend $3,000 in purchases in the first 3 months from account opening",
+    "requirement": "after you spend $3,000 in purchases in the first 3 months from account opening; plus 10,000 points for adding an authorized user in the first 3 months",
     "estimated_value": "$840"
   },
   "verdict": {
@@ -43,7 +43,7 @@
     {
       "emoji": "\ud83e\uddf3",
       "multiplier": "5\u00d7",
-      "category": "Travel through Dec 31, 2026, then only airline tickets booked direct and car rentals",
+      "category": "Airline tickets bought directly from the airline, and car rental agencies",
       "highlight": true,
       "is_base": false
     },
@@ -76,7 +76,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "3\u00d7 on general spend is a strong base rate for a $150 card, well above most co-brand hotel cards' catch-all tier. The 5\u00d7 bucket (dining, groceries, gas, plus travel through 2026 and then only direct airfare and car rentals) is broad enough to matter for everyday spend, on top of the 10\u00d7 IHG-direct rate.",
+  "earn_note": "3\u00d7 on general spend is a strong base rate for a $150 card, well above most co-brand hotel cards' catch-all tier. The 5\u00d7 bucket (dining, groceries, gas, airline tickets bought directly from the airline, and car rental agencies) is broad enough to matter for everyday spend, on top of the 10\u00d7 IHG-direct rate. All other travel earns the 3\u00d7 base.",
   "points": {
     "currency": "IHG One Rewards",
     "redemption_options": [
@@ -98,7 +98,7 @@
     "airline_count": 37,
     "hotel_count": 0,
     "highlight": "IHG One Rewards transfers to 37 airline partners, mostly at a 5:1 ratio (5,000 IHG points \u2192 1,000 miles); transfers must be initiated by phone, not online, and typically take weeks to post.",
-    "recent_changes": "Verified directly against IHG\u2019s live partner page: El Al Matmid is no longer listed as a partner (previously reported as one by some trackers), while China Eastern, Finnair, and Lufthansa (Miles & More) are current partners not previously captured here.",
+    "recent_changes": "El Al Matmid is not an IHG transfer partner, though some third-party lists still show it. China Eastern, Finnair and Lufthansa Miles & More are.",
     "partners": [
       {
         "name": "Aeromexico Rewards",
@@ -298,7 +298,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "15,000 bonus IHG One Rewards points each calendar year you spend at least $15,000 on the card. The $100 statement credit is gone.",
+      "description": "15,000 bonus IHG One Rewards points each calendar year you spend at least $15,000 on the card. It no longer comes with a $100 statement credit.",
       "tips": [
         "Only count this if you're already going to hit $15,000/yr; it's not a small, easy threshold.",
         "$90 here is the points at about 0.6\u00a2 each; IHG publishes no fixed value."
@@ -326,7 +326,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "One year of complimentary DashPass membership (DoorDash and Caviar) plus $10 off per month on non-restaurant DoorDash orders for DashPass activated from Sep 1, 2026 (quarterly before that). This figure counts the discount, not the membership.",
+      "description": "One year of complimentary DashPass membership (DoorDash and Caviar) plus $10 off per month on non-restaurant DoorDash orders for DashPass activated from Sep 1, 2026 through Dec 31, 2027 (quarterly before that). This figure counts the discount, not the membership.",
       "tips": [
         "Requires activation and payment with this card at checkout to earn the credit."
       ]
@@ -425,7 +425,7 @@
     },
     {
       "coverage": "Baggage delay",
-      "detail": "$100/day · up to 3 days",
+      "detail": "$100/day · up to 3 days · after 6 hrs",
       "level": "mid"
     },
     {
@@ -440,7 +440,7 @@
     },
     {
       "coverage": "Extended warranty",
-      "detail": "+1 year on eligible warranties",
+      "detail": "+1 year on eligible warranties of three years or less",
       "level": "good"
     },
     {
@@ -467,6 +467,10 @@
     {
       "name": "30% off reward points purchases",
       "detail": "Save 30% when you buy IHG One Rewards points directly with this card."
+    },
+    {
+      "name": "15 Elite Night Credits a year",
+      "detail": "15 Elite Night Credits within 6 to 8 weeks of account opening, then by February 1 each calendar year. You also earn 2 more for every $5,000 in purchases, and another 5 once you spend $15,000 in a calendar year. They count toward IHG One Rewards elite status and Milestone Rewards."
     },
     {
       "name": "Early access to IHG Reward Night sales",
@@ -499,6 +503,12 @@
     "note": "Authorized users are free to add."
   },
   "timeline": [
+    {
+      "date": "Jan 1, 2027",
+      "type": "cut",
+      "badge": "Cut",
+      "text": "5\u00d7 on travel narrows to airline tickets bought directly from the airline and car rental agencies, for purchases that post after Dec 31, 2026. All other travel earns the 3\u00d7 base."
+    },
     {
       "date": "Oct 1, 2026",
       "type": "neutral",

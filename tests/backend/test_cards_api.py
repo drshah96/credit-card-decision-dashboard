@@ -729,7 +729,8 @@ def test_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> None:
     [
         # Confirmed identical purchase/BT ranges.
         ("chase-freedom-unlimited", "18.49%-27.99%", "18.49%-27.99%"),
-        ("chase-freedom-flex", "18.49%-27.99%", "18.49%-27.99%"),
+        # Re-checked 2026-12-31 against a pricing table dated 12/15/2026 (Prime 7.25%).
+        ("chase-freedom-flex", "18.74%-28.24%", "18.74%-28.24%"),
         ("chase-amazon-prime-visa", "18.99%-27.74%", "18.99%-27.74%"),
         # Re-verified 2026-08-03 against Chase's current Pricing & Terms pages:
         # every one of these previously had a genuinely distinct BT APR range
@@ -739,7 +740,8 @@ def test_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> None:
         # Kept as their own group since a future audit could easily find this
         # has reverted, unlike the cards above which were never distinct.
         ("chase-sapphire-reserve", "19.74%-28.24%", "19.74%-28.24%"),
-        ("chase-ihg-one-rewards-premier", "19.49%-27.99%", "19.49%-27.99%"),
+        # Re-checked 2026-12-31 against a pricing table dated 12/15/2026 (Prime 7.25%).
+        ("chase-ihg-one-rewards-premier", "19.74%-28.24%", "19.74%-28.24%"),
         ("chase-marriott-bonvoy-boundless", "19.49%-27.99%", "19.49%-27.99%"),
         ("chase-united-club-infinite", "19.99%-28.49%", "19.99%-28.49%"),
     ],
@@ -1167,17 +1169,17 @@ def test_bofa_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> No
         assert field not in summary
 
 
-# Bilt batch (2026-08-02): all 3 Bilt 2.0 cards researched. Bilt is the
-# first issuer whose intro-APR promo isn't 0% — a real 10% teaser rate,
-# exactly the edge case `IntroApr.rate` was documented (in
-# frontend/src/types/cards.ts) to be kept as a string rather than a
-# hardcoded boolean for. Balance transfers are explicitly NOT eligible for
-# that intro rate on any Bilt 2.0 card. See
-# [[project_apr_balance_transfer_fx_fee_audit]].
+# Bilt batch (2026-08-02): all 3 Bilt 2.0 cards researched. Bilt launched with
+# the catalog's only intro-APR promo that wasn't 0%: a real 10% teaser rate for
+# 12 months, the edge case `IntroApr.rate` is kept as a string for (see
+# frontend/src/types/cards.ts). By the 2026-12-31 re-check it was gone: Bilt's
+# Rates & Fees PDF, titled "No Intro", has no intro APR row for any tier, and
+# neither the card pages nor the Offer Terms mention one. Balance transfers were
+# never eligible. See [[project_apr_balance_transfer_fx_fee_audit]].
 @pytest.mark.parametrize("card_id", ["bilt-blue", "bilt-obsidian", "bilt-palladium"])
-def test_bilt_cards_have_a_nonzero_ten_percent_intro_apr(card_id: str) -> None:
+def test_bilt_cards_no_longer_list_an_intro_apr(card_id: str) -> None:
     detail = client.get(f"/api/cards/{card_id}").json()
-    assert detail["intro_apr_purchases"] == {"rate": "10%", "months": 12}
+    assert detail["intro_apr_purchases"] is None
     assert detail["intro_apr_balance_transfers"] is None
     assert detail["variable_apr"] == "26.99%-34.99%"
     assert detail["foreign_transaction_fee"] is False

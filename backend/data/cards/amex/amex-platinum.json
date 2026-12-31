@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due on a Pay Over Time balance, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -45,13 +45,6 @@
       "multiplier": "5×",
       "category": "Prepaid hotels and Airbnb stays, via Amex Travel",
       "highlight": true,
-      "is_base": false
-    },
-    {
-      "emoji": "🚗",
-      "multiplier": "2×",
-      "category": "Prepaid car rentals & cruises, via Amex Travel",
-      "highlight": false,
       "is_base": false
     },
     {
@@ -88,7 +81,7 @@
   "transfer_partners": {
     "airline_count": 16,
     "hotel_count": 3,
-    "highlight": "Deepest airline list of any bank currency. Sweet spots: ANA, Virgin Atlantic, Flying Blue, Avios, Aeroplan. Weak spot: only 3 hotel partners.",
+    "highlight": "16 airline partners. Sweet spots: ANA, Virgin Atlantic, Flying Blue, Avios, Aeroplan. Weak spot: only 3 hotel partners.",
     "recent_changes": "Recent cuts: Emirates devalued to 5:4 (Sep 2025), Etihad removed (Jun 30, 2026), Hawaiian removed.",
     "partners": [
       { "name": "Aer Lingus AerClub", "type": "airline", "ratio": "1:1" },
@@ -163,11 +156,11 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Semi-annual credit on prepaid Fine Hotels + Resorts, Hotel Collection and Airbnb Luxe stays via Amex Travel. Amex puts the combined network at more than 3,100 hotels, with guaranteed perks: breakfast for two, room upgrade, noon check-in, 4pm checkout, and a $100 property credit. Hotel Collection and Airbnb Luxe bookings need a two-night minimum, and Fine Hotels + Resorts joins them from Jan 1, 2027.",
+      "description": "Semi-annual credit on prepaid Fine Hotels + Resorts, Hotel Collection and Airbnb Luxe stays of two nights or more, booked via Amex Travel. Amex counts more than 1,900 Fine Hotels + Resorts properties and more than 1,400 in The Hotel Collection. Both give a $100 property credit, plus an upgrade and noon check-in when available. Only Fine Hotels + Resorts adds breakfast for two and guarantees 4pm checkout. Airbnb Luxe needs your Airbnb account linked to Amex.",
       "tips": [
-        "Through Dec 31, 2026 FHR works on one-night stays, so a single night triggers both the $300 credit and the $100 property credit. From Jan 1, 2027 it needs two nights.",
+        "Every stay has to be two nights or more to earn the credit.",
         "Semi-annual is the catch: you must spend in both H1 and H2.",
-        "Amex puts the combined FHR and Hotel Collection network at more than 3,100 hotels."
+        "The prepaid charge has to be processed by 11:59pm Central on June 30 or December 31 to count for that half of the year."
       ]
     },
     {
@@ -377,7 +370,7 @@
     {
       "name": "Global Lounge Collection",
       "strength": 5,
-      "note": "Best in class. 1,550+ lounges: Centurion, Priority Pass, Plaza Premium, plus 10 Delta Sky Club visits/yr on Delta flights. The Centurion arrival window is 3 hrs, or 5 hrs if you are connecting. Guests cost $50 each ($30 for ages 2 to 17) and must be on your flight, unless $75,000 of spend in a calendar year earns free access for up to two. Lufthansa lounges left the collection on Oct 1, 2026."
+      "note": "1,550+ lounges: Centurion, Priority Pass, Plaza Premium, plus 10 Delta Sky Club visits/yr on Delta flights. The Centurion arrival window is 3 hrs, or 5 hrs if you are connecting. Centurion guests cost $50 each ($30 for ages 2 to 17) and must be on your flight, unless $75,000 of spend in a calendar year earns free access for up to two. That lasts through the following calendar year and to Jan 31 after it. The same $75,000 also unlocks unlimited Sky Club visits. Lufthansa lounges left the collection on Oct 1, 2026."
     }
   ],
   "services": [
@@ -469,8 +462,8 @@
   "timeline": [
     {
       "date": "Jan 1, 2027",
-      "type": "future",
-      "badge": "Upcoming",
+      "type": "cut",
+      "badge": "Cut",
       "text": "Fine Hotels + Resorts bookings need a two-night minimum to count toward the $600 hotel credit, so the one-night trick stops working."
     },
     {

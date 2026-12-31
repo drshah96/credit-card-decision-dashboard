@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.49%-27.99%",
-  "balance_transfer_apr": "19.49%-27.99%",
+  "variable_apr": "19.74%-28.24%",
+  "balance_transfer_apr": "19.74%-28.24%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -24,7 +24,7 @@
   "returned_check_fee": null,
   "welcome_bonus": {
     "bonus": "80,000 points",
-    "requirement": "after you spend $2,000 in purchases in the first 3 months from account opening",
+    "requirement": "after you spend $2,000 in purchases in the first 3 months from account opening; plus 10,000 points for adding an authorized user in the first 3 months",
     "estimated_value": "$480"
   },
   "verdict": {
@@ -48,30 +48,9 @@
       "is_base": false
     },
     {
-      "emoji": "\ud83d\udca1",
-      "multiplier": "3\u00d7",
-      "category": "Utilities, through Dec 31, 2026 (then 2\u00d7)",
-      "highlight": true,
-      "is_base": false
-    },
-    {
-      "emoji": "\ud83d\udcfa",
-      "multiplier": "3\u00d7",
-      "category": "Select streaming services, through Dec 31, 2026 (then 2\u00d7)",
-      "highlight": true,
-      "is_base": false
-    },
-    {
       "emoji": "🛒",
       "multiplier": "3\u00d7",
       "category": "Grocery stores",
-      "highlight": true,
-      "is_base": false
-    },
-    {
-      "emoji": "📡",
-      "multiplier": "3\u00d7",
-      "category": "Internet, cable & phone, through Dec 31, 2026 (then 2\u00d7)",
       "highlight": true,
       "is_base": false
     },
@@ -90,7 +69,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "2\u00d7 on general spend is unusually strong for a no-fee card, and the 3\u00d7 bucket (dining, gas, groceries) is broad enough to hit most months. Utilities, internet, cable, phone and select streaming also earn 3\u00d7 through Dec 31, 2026, then drop to 2\u00d7. The Premier card earns faster at IHG hotels (10\u00d7 vs 5\u00d7) and on dining, groceries and gas (5\u00d7 vs 3\u00d7), but this card asks nothing back for it.",
+  "earn_note": "2\u00d7 on general spend is unusually strong for a no-fee card, and the 3\u00d7 bucket (dining, gas, groceries) is broad enough to hit most months. Utilities, internet, cable, phone and streaming earn the 2\u00d7 base rate like everything else. The Premier card earns faster at IHG hotels (10\u00d7 vs 5\u00d7) and on dining, groceries and gas (5\u00d7 vs 3\u00d7), but this card asks nothing back for it.",
   "points": {
     "currency": "IHG One Rewards",
     "redemption_options": [
@@ -106,13 +85,13 @@
       }
     ],
     "per_100k": "$600",
-    "note": "Same IHG One Rewards currency as the Premier card (NerdWallet valued points around 0.6\u00a2 in 2026). This card just earns it for free, without the Premier's anniversary free night certificate or Platinum status. Never transfer to airlines; the ~5:1 ratio guts the value."
+    "note": "Same IHG One Rewards currency as the Premier card (NerdWallet valued points around 0.6\u00a2 in 2026). This card just earns it for free, without the Premier's anniversary free night certificate or automatic Gold status. Never transfer to airlines; the ~5:1 ratio guts the value."
   },
   "transfer_partners": {
     "airline_count": 37,
     "hotel_count": 0,
     "highlight": "IHG One Rewards transfers to 37 airline partners, mostly at a 5:1 ratio (5,000 IHG points \u2192 1,000 miles); transfers must be initiated by phone, not online.",
-    "recent_changes": "Verified directly against IHG\u2019s live partner page: El Al Matmid is no longer listed as a partner (previously reported as one by some trackers), while China Eastern, Finnair, and Lufthansa (Miles & More) are current partners not previously captured here.",
+    "recent_changes": "El Al Matmid is not an IHG transfer partner, though some third-party lists still show it. China Eastern, Finnair and Lufthansa Miles & More are.",
     "partners": [
       {
         "name": "Aeromexico Rewards",
@@ -339,7 +318,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "One year of complimentary DashPass membership (DoorDash and Caviar) plus $10 off per month on non-restaurant DoorDash orders for DashPass activated from Sep 1, 2026 (quarterly before that). This figure counts the discount, not the membership.",
+      "description": "One year of complimentary DashPass membership (DoorDash and Caviar) plus $10 off per month on non-restaurant DoorDash orders for DashPass activated from Sep 1, 2026 through Dec 31, 2027 (quarterly before that). This figure counts the discount, not the membership.",
       "tips": [
         "Requires activation and payment with this card at checkout to earn the credit."
       ]
@@ -347,14 +326,15 @@
     {
       "id": "fourth-night-free",
       "name": "4th Reward Night Free",
-      "subtitle": "on 4+ consecutive award nights, same property",
+      "subtitle": "after $5,000/yr spend · 4+ award nights, same property",
       "max_annual": 100,
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "On any reward-night stay of 4 or more consecutive nights at the same property, the 4th night is free (unlimited redemptions per year). Starting in 2027, it needs $5,000 in purchases in a calendar year to unlock.",
+      "description": "On any reward-night stay of 4 or more consecutive nights at the same property, the 4th night is free (unlimited redemptions per year), once you've spent $5,000 on purchases in a calendar year. Qualifying unlocks it for the rest of that calendar year and all of the next, and Chase says to allow 6 to 8 weeks for it to switch on. Only purchases made in 2027 or later count, so nobody starts 2027 with it. It doesn't apply to paid stays or Points & Cash bookings.",
       "tips": [
         "Only pays off on award stays already 4+ nights long; not a general-purpose credit.",
+        "It stays switched off until you've put $5,000 on the card in a calendar year. Once you qualify, it runs through the end of the following year.",
         "$100 here is a rough single-stay estimate."
       ]
     }
@@ -387,7 +367,7 @@
     },
     {
       "coverage": "Extended warranty",
-      "detail": "+1 year on eligible warranties",
+      "detail": "+1 year on eligible warranties of three years or less",
       "level": "good"
     },
     {
@@ -403,7 +383,7 @@
     {
       "name": "IHG One Rewards Silver Elite Status",
       "strength": 1,
-      "note": "Complimentary with the card for as long as you hold it: a light welcome amenity and modest bonus points. Gold Elite unlocks after $15,000 in card spend in a calendar year, lasting through December 31 of the following year."
+      "note": "Complimentary with the card for as long as you hold it: a 20% bonus on the points you earn at IHG hotels, and 2pm late check-out. Gold Elite unlocks after $15,000 in card spend in a calendar year, lasting through December 31 of the following year."
     }
   ],
   "services": [
@@ -413,7 +393,11 @@
     },
     {
       "name": "Points purchase discount",
-      "detail": "At least 30% off when buying IHG One Rewards points directly with this card."
+      "detail": "At least 30% off when you buy IHG One Rewards points with this card. The discount can't be combined with any other points purchase offer."
+    },
+    {
+      "name": "5 Elite Night Credits a year",
+      "detail": "5 Elite Night Credits within 6 to 8 weeks of account opening, then by February 1 each calendar year. They count toward IHG One Rewards elite status and Milestone Rewards."
     },
     {
       "name": "Early access to IHG Reward Night sales",
@@ -447,10 +431,16 @@
   },
   "timeline": [
     {
+      "date": "Jan 1, 2027",
+      "type": "cut",
+      "badge": "Benefit cut",
+      "text": "Utilities, internet, cable, phone and select streaming drop from 3\u00d7 to 2\u00d7 on purchases that post after Dec 31, 2026. The 4th Reward Night Free starts requiring $5,000 in purchases in a calendar year, counted from 2027, which unlocks it for the rest of that year and the next."
+    },
+    {
       "date": "Oct 1, 2026",
       "type": "neutral",
       "badge": "Refresh",
-      "text": "Renamed the IHG One Rewards Credit Card. Groceries join the 3\u00d7 bucket, while utilities, internet, cable, phone and streaming drop to 2\u00d7 after Dec 31, 2026. From 2027 the 4th Reward Night Free requires $5,000 in annual spend."
+      "text": "Renamed the IHG One Rewards Credit Card. Groceries join the 3\u00d7 bucket, while utilities, internet, cable, phone and streaming drop to 2\u00d7 after Dec 31, 2026. From 2027 the 4th Reward Night Free requires $5,000 in purchases in a calendar year."
     },
     {
       "date": "Sep 1, 2026",

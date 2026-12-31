@@ -469,11 +469,6 @@
     "is_base": false
    },
    {
-    "category": "Prepaid car rentals & cruises, via Amex Travel",
-    "multiplier": "2×",
-    "is_base": false
-   },
-   {
     "category": "Everything else",
     "multiplier": "1×",
     "is_base": true
@@ -1434,7 +1429,7 @@
   "annual_fee": 0,
   "categories": [
    {
-    "category": "Quarterly rotating category. This quarter (Q4): Grocery stores (excluding Walmart and Target), dining, American Red Cross",
+    "category": "Quarterly rotating category. This quarter (Q1): Grocery stores (excluding Walmart and Target), top streaming services",
     "multiplier": "5%",
     "is_base": false
    },
@@ -1528,7 +1523,7 @@
     "is_base": false
    },
    {
-    "category": "Travel through Dec 31, 2026, then only airline tickets booked direct and car rentals",
+    "category": "Airline tickets bought directly from the airline, and car rental agencies",
     "multiplier": "5×",
     "is_base": false
    },
@@ -1576,22 +1571,7 @@
     "is_base": false
    },
    {
-    "category": "Utilities, through Dec 31, 2026 (then 2×)",
-    "multiplier": "3×",
-    "is_base": false
-   },
-   {
-    "category": "Select streaming services, through Dec 31, 2026 (then 2×)",
-    "multiplier": "3×",
-    "is_base": false
-   },
-   {
     "category": "Grocery stores",
-    "multiplier": "3×",
-    "is_base": false
-   },
-   {
-    "category": "Internet, cable & phone, through Dec 31, 2026 (then 2×)",
     "multiplier": "3×",
     "is_base": false
    },
