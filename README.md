@@ -60,7 +60,7 @@ So every credit is sorted into one of three tiers:
 | **Niche** | Only worth anything if it happens to fit your life | A rideshare credit in a city you don't visit |
 
 Each credit carries two numbers: `max_annual`, the advertised ceiling, and
-`default_value`, where its slider starts. The default is $0 on 157 of the 159
+`default_value`, where its slider starts. The default is $0 on 156 of the 158
 active credits, because what you'd capture depends on your own situation. So a
 card's total starts low until you set your usage. On the card detail page you
 drag each slider to your own number and can move credits between tiers, because a
