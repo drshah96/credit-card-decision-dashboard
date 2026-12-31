@@ -1,12 +1,65 @@
 {
   "card_id": "bilt-blue",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2026-12-31",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:c682d51644e6bcf3837a1273e4cd36bf0f6c4779",
     "evidence_scope": "card",
-    "facts_sha256": "d150f9120c3afe1e58a9d0530863cef956e87b9f99b5de06f48c4df84c44ae21",
-    "documents": [],
+    "facts_sha256": "445602d263cde5c5f2cc1ecdd0ba3a5ca24e705a390186b2516dc8da206a1eae",
+    "documents": [
+      {
+        "kind": "rates_and_fees",
+        "url": "https://legal.cardless.com/schumer/bilt/rates_and_fees.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://legal.cardless.com/cardholder_agreement/bilt_blue/cardholder_agreement.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.bilt.com/terms/blue-card-guide-to-benefits"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.bilt.com/terms/bilt-card-offer-terms"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.bilt.com/terms/bilt-cash"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.bilt.com/terms/earn"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.bilt.com/terms/bilttravel"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.bilt.com/card/blue"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bilt.com/rewards"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bilt.com/learn/cards-that-transfer-to-united"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bilt.com/learn/transfer-bilt-points-to-hyatt"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://newsroom.biltrewards.com/revamped-bilt-travel"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bilt.com/partner/marriott"
+      }
+    ],
     "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Bilt's pricing PDF, cardholder agreements, offer terms and Guides to Benefits. Some airline names and Accor's ratio come from excerpts of a Bilt support page that blocks direct reads, and Bilt's own partner counts disagree."
+    "note": "Checked twice on 2026-12-31 against Bilt's Rates & Fees, Offer Terms (Oct 27, 2026), Bilt Cash and Earning terms, cardholder agreement and Guide to Benefits. Partner ratios were checked against Bilt's Dec 30 ratio table. No intro APR appears in the pricing PDF or any published terms, but the application flow was not seen. Point values are estimates. APRs reset quarterly, next in February 2027."
   }
 }

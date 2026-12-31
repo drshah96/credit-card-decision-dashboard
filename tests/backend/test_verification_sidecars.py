@@ -379,7 +379,35 @@ US_BANK_2026_12: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
-LEDGER = {**BACKFILL, **NOVEMBER_2026, **OWNER_CHECKS, **RETAIL_2026_11, **US_BANK_2026_12}
+# The seven cards whose served text carried a term that ended on Dec 31, 2026 or changed on
+# Jan 1, 2027: Platinum's one-night hotel stays, Freedom Flex's Q4 categories, the phased earn
+# rates on the two IHG cards, and Bilt's 2027 credits. Each card was re-read in full, not just
+# the dated term, which is how the prime rate rise and Bilt's missing intro APR turned up.
+YEAR_END_2026: dict[str, tuple[str, frozenset[str]]] = {
+    "c682d51644e6bcf3837a1273e4cd36bf0f6c4779": (
+        "2026-12-31",
+        frozenset(
+            {
+                "amex-platinum",
+                "bilt-blue",
+                "bilt-obsidian",
+                "bilt-palladium",
+                "chase-freedom-flex",
+                "chase-ihg-one-rewards-premier",
+                "chase-ihg-one-rewards-traveler",
+            }
+        ),
+    ),
+}
+
+LEDGER = {
+    **BACKFILL,
+    **NOVEMBER_2026,
+    **OWNER_CHECKS,
+    **RETAIL_2026_11,
+    **US_BANK_2026_12,
+    **YEAR_END_2026,
+}
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.
 ISSUER_PASS_CARDS = frozenset(
@@ -450,6 +478,14 @@ def test_a_ledger_date_cannot_be_borrowed():
             assert card_id in ids, f"{card_id} cites evidence that does not cover it"
             assert sidecar["last_verified_ok_at"] == when
     assert checked == 109, "the ledger must match the sidecars, or this test proves nothing"
+
+
+def test_no_ledger_entry_is_a_placeholder():
+    """A record is written before the commit it cites exists, so a stand-in SHA holds its place
+    until then. Nothing else would notice one that was never swapped for the real commit."""
+    assert len(LEDGER) >= 22, "the ledger is missing, so this proves nothing"
+    for sha in LEDGER:
+        assert len(set(sha)) > 4, f"{sha} is not a real commit"
 
 
 def test_a_backfilled_date_is_superseded_only_by_a_later_one():
