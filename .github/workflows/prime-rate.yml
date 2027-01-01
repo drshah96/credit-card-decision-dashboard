@@ -1,0 +1,47 @@
+name: Prime rate reminder
+
+# Opens an issue when the Fed's prime rate no longer matches the rate the catalog's APRs were last
+# checked at. Nearly every APR is prime plus a margin, so one move makes all of them stale at
+# once. It runs outside CI and succeeds either way, because the Fed must never block a merge or a
+# deploy.
+on:
+  schedule:
+    - cron: "30 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compare the recorded prime rate with the Fed's series
+        id: prime
+        run: python3 backend/scripts/check_prime_rate.py >> "$GITHUB_OUTPUT"
+
+      - name: Say so if the series could not be read
+        if: steps.prime.outputs.unreadable == 'true'
+        run: echo "::warning::The Fed's prime rate series could not be read, so nothing was compared this week."
+
+      - name: Open a reminder if the rate moved and none is open
+        if: steps.prime.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "The prime rate moved: APRs need a re-check"
+          RECORDED: ${{ steps.prime.outputs.recorded }}
+          CURRENT: ${{ steps.prime.outputs.current }}
+          SINCE: ${{ steps.prime.outputs.since }}
+        run: |
+          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq length)
+          if [ "$open" != "0" ]; then
+            echo "A reminder is already open."
+            exit 0
+          fi
+          gh issue create --title "$TITLE" --body "The prime rate has been $CURRENT% since $SINCE. The catalog's APRs were last checked at $RECORDED%.
+
+          Nearly every APR in the catalog is the prime rate plus a margin, so they are all out of date by the difference, whatever each card's own review date says. Re-check the rates against issuer documents, then update backend/data/prime_rate.json. Don't change that file without a real check, because it records what the rates were verified against."
