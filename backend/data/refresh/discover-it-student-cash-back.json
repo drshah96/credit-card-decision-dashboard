@@ -1,12 +1,33 @@
 {
   "card_id": "discover-it-student-cash-back",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:6329b2d100ef598daab31fcd435b15e4d1cca22d",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "baa9f318ac8048604cff52000b2761e34b3ffa3a2acfe5c5d583364224ae5bed",
-    "documents": [],
+    "facts_sha256": "b252ab1be1d10dd95d1213dc579c86b1d14d7c3a7d2546f8b7b090a81b7c5cd6",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.discover.com/credit-cards/student-credit-card/it-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.discover.com/credit-cards/student-credit-card/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-discover-by-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/updates/discover/consumer-card"
+      }
+    ],
     "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Discover product pages and the Capital One cardmember agreement that now covers the Discover line."
+    "note": "Checked on 2027-01-01 against Discover's student product and pricing pages, Capital One's agreement for Discover cards (pricing as of Sep 30, 2026), its migration pages and its Dec 1, 2026 release naming the first-quarter 2027 categories. The release says Discover it Student, which is read here as this card, the only student card with 5% categories."
   }
 }

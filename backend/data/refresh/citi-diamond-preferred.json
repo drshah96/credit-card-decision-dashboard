@@ -1,14 +1,36 @@
 {
   "card_id": "citi-diamond-preferred",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "1a8801f6100b92dffbe01642e8a9f23d95ac7dc38302839dd154ad8605180ad6",
-    "documents": [],
+    "facts_sha256": "382120f049ddf614a4ca2a844d862aba43cd4838e1eb7882846927c9b12f3b49",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card/additional-information"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/compare/balance-transfer-credit-cards"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Diamond_Preferred_Pricing_and_Information_Table-256166.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Diamond_Preferred_Cardmember_Agreement-256166.pdf"
+      }
+    ],
     "not_checked": [
+      "insurance",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages and benefit documents. Not checked: insurance dollar limits. Rates were read from Citi's own site in a browser."
+    "note": "Checked on 2027-01-01. APRs and both intro periods (21 months on transfers, 12 on purchases) come from Citi's product and compare pages, read through a page renderer because citi.com fills in its numbers by script. The APRs equal Citi's filed margins at a 7.25% Prime Rate. Fees come from Citi's filed table and agreement. Not checked: protections, since no Guide to Benefits is public."
   }
 }

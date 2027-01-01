@@ -1,12 +1,29 @@
 {
   "card_id": "chase-freedom-rise",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "1ce563eafa26d68fcc872152ac3c2071e85efaece2a5d6f6c605062245ff9a84",
-    "documents": [],
+    "facts_sha256": "835d8d3625ac4c9e05c26a97487d33190abbf71db2e607d22c0e0ea8bc23da32",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65397.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0540_Web.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11366_v2.pdf"
+      }
+    ],
     "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits."
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the Rewards Program Agreement dated 09/11/2025, the Guide to Benefits in effect 10/1/24 and the product page."
   }
 }

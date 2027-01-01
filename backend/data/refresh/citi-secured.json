@@ -1,14 +1,31 @@
 {
   "card_id": "citi-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "1f91033bcf0b5a66d6e7582dc74124c5a3fe0913d729ca6a5b7cfa6e57e0b27f",
-    "documents": [],
+    "facts_sha256": "d041d7ed02895ad26ce6fccd37414dadd7f1f323c39485d0d3c32b3fd6536506",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-secured-credit-card"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/money-management/citi-secured-mastercard-faqs"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Secured_Pricing_and_Information_Table-256164.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Secured_Cardmember_Agreement-256164.pdf"
+      }
+    ],
     "not_checked": [
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages and benefit documents. Not checked: insurance dollar limits. Citi fills in its rates in the browser, so they were read from Citi pages through a text renderer and matched to Citi documents."
+    "note": "Checked on 2027-01-01. The APR comes from Citi's product page, read through a page renderer because citi.com fills in its numbers by script, and equals Citi's filed margin at a 7.25% Prime Rate. Fees come from Citi's filed pricing table and agreement, deposit and graduation terms from Citi's FAQ. Not checked: insurance limits, since no Guide to Benefits is public."
   }
 }

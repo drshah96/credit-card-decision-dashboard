@@ -1,12 +1,35 @@
 {
   "card_id": "discover-it-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:6329b2d100ef598daab31fcd435b15e4d1cca22d",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "07ca4dfe533a04bc2fcb97c40a46f562c84b2c6016f8f24a358df9957c7ee196",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Discover product pages and the Capital One cardmember agreement that now covers the Discover line."
+    "facts_sha256": "aa8824d704cdd8eb992204330ab92e0603a04b0834f591f8c55c86143901545e",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.discover.com/credit-cards/secured-credit-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.discover.com/credit-cards/no-annual-fee-credit-cards/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-discover-secured-card-by-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/updates/discover/consumer-card/"
+      }
+    ],
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Discover's secured and pricing pages, Capital One's agreement for the Discover Secured card (pricing as of Sep 30, 2026), its migration pages and its Dec 1, 2026 release naming the first-quarter 2027 categories and this card. The APR is the one Discover prints today. Not checked: the authorized-user fee."
   }
 }

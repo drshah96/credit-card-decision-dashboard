@@ -1,14 +1,31 @@
 {
   "card_id": "capital-one-savor",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:93b8c86d046b1478ff85c14da6d4582c3938a1c9",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "faff5c8ef0c86774b7a471de50c880d640a6fcbd0f478fe1c2831fc209784c6d",
-    "documents": [],
-    "not_checked": [
-      "rates_and_fees"
+    "facts_sha256": "f1edc12af99fe084c044ad350d115e004ccb1851e24eac4eb4336cc8b9c86129",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/savor/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43806.en-US.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/discover-benefits-guides/discover-english.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/learn-grow/money-management/redeem-rewards-with-paypal"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: some rates and fees."
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Capital One's application terms for Savor, the product and compare pages, the Guide to Benefits in effect 02/01/2026 and its PayPal redemption page. Rates and fees were read this time. Not checked: the authorized-user fee, and which network new accounts are issued on."
   }
 }

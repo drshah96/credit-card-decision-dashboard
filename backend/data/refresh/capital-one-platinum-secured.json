@@ -1,15 +1,29 @@
 {
   "card_id": "capital-one-platinum-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:93b8c86d046b1478ff85c14da6d4582c3938a1c9",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "e58ee16f1f63dc62390f3e935a13385f740b6b205ddc185460bf4de66c3073d6",
-    "documents": [],
+    "facts_sha256": "9b97686d525685285e9f72096f923cb7780c467e2c11ee8a709600edcd8a1785",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/platinum-secured/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43609.en-US.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-consumer-secured-cards-in-capital-one-n.a.pdf"
+      }
+    ],
     "not_checked": [
       "insurance",
-      "insurance_limits"
+      "insurance_limits",
+      "perks"
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: insurance benefits and insurance dollar limits."
+    "note": "Checked on 2027-01-01 against Capital One's application terms for Platinum Secured, the product and compare pages and its secured card agreement. Rates and fees were read. Not checked: the protections, because no Capital One guide covers this card, and the timing of the credit line review and the move to an unsecured card, which the pages state only loosely."
   }
 }

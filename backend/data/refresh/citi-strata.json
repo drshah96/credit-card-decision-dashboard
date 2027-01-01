@@ -1,16 +1,36 @@
 {
   "card_id": "citi-strata",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "7a81a171bf033c5db9efcb80c1aca0ae4ccfc5e28af67855186be1533b63fb1a",
-    "documents": [],
+    "facts_sha256": "29cd80e2936f9d7602b63be4ec49a304136b1130df582c0002bc608ca0df721d",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-strata-credit-card"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.citi.com/credit-cards/citi-strata-credit-card/additional-information"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/compare/balance-transfer-credit-cards"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Strata_Pricing_and_Information_Table-256154.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Strata_Cardmember_Agreement-256154.pdf"
+      }
+    ],
     "not_checked": [
       "redemption",
-      "transfer_partners",
-      "insurance_limits"
+      "transfer_partners"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages and benefit documents. Not checked: redemption values, transfer partners, and insurance dollar limits. Citi fills in its rates in the browser, so they were read from Citi pages through a text renderer and matched to Citi documents. Citi lists transfer partners only behind a ThankYou login."
+    "note": "Checked on 2027-01-01. APRs come from Citi's product and compare pages, read through a page renderer because citi.com fills in its numbers by script, and equal Citi's filed margins at a 7.25% Prime Rate. Fees come from Citi's filed table and agreement. Citi confirms this card transfers points but gives no ratios or full list. Not checked: redemption values, and the partner ratios and roster."
   }
 }

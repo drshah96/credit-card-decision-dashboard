@@ -1,12 +1,29 @@
 {
   "card_id": "wells-fargo-reflect",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "3a76aeec6c68818ad565317a28383c2b1a80e487946b5263598a7ef0eae3009d",
-    "documents": [],
+    "facts_sha256": "f280ef2c2ec5dff363bc8b2f96d21a27d07be605528cc6d81cf44e5b6ec2ed01",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/reflect-visa/terms/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.wellsfargo.com/credit-cards/agreements/reflect-visa-agreement/"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/reflect-visa/guide-to-benefits/"
+      }
+    ],
     "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits."
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% Prime Rate as of 01/01/2027), the agreement's pricing addendum, the Guide to Benefits in effect 09/15/2025 and the product page. Both intro periods still read 21 months from account opening, and a transfer has to be requested within 120 days to get the intro rate."
   }
 }

@@ -1,15 +1,29 @@
 {
   "card_id": "bofa-bankamericard-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:da76a45dae3fa3107d841f05ea4d6ff7bbc6a2de",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "f7a14e24556f68651e85c6bf2ae39fcae26e9019b83cdf932f5db55125cde7ce",
-    "documents": [],
+    "facts_sha256": "52a54c0e263bbcc5a08325c30d67e487d433f57a7e62b4ecf95ccdd51b74de4d",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://secure.bankofamerica.com/apply-now-services/credit-cards/rest/get-disclosures/v1/usa/show-in-browser?cId=4079410&poCd=SP&locale=en_US&isMobile=true"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.bankofamerica.com/content/documents/creditcard/bankamericard_secured_english.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bankofamerica.com/credit-cards/"
+      }
+    ],
     "not_checked": [
       "insurance",
-      "insurance_limits"
+      "insurance_limits",
+      "perks"
     ],
-    "note": "Re-checked on 2026-11-07 against Bank of America product pages, offer disclosures and sample cardmember agreements. Not checked: insurance benefits and insurance dollar limits."
+    "note": "Checked on 2027-01-01 against Bank of America's application disclosure (index 7.25% as of 12/31/2026), its sample agreement and the card index. The product page was temporarily unavailable. Not checked: the purchase, warranty, rental and trip protections and any perks, which the disclosure leaves to new account materials."
   }
 }

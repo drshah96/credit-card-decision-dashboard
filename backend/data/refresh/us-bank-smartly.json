@@ -1,16 +1,33 @@
 {
   "card_id": "us-bank-smartly",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "eafdbd27ae9dbb79b281ceba9245738e204103bf872516ab8a3a6e01dd6632a6",
-    "documents": [],
+    "facts_sha256": "a26745622b42230d2c07fe6d93b416000eae19681555a23f286f425972d0c563",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://applications.usbank.com/oad/termsSimpleApply.controller?offerId=36672BDX52&locationCode=8069&sourceCode=87869"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/SmartlyBenefits"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://rewards.usbank.com/benefits/card/SmartlyBenefits/program-rules"
+      }
+    ],
     "not_checked": [
       "insurance",
       "insurance_limits",
       "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-07 against U.S. Bank product pages and Pricing and Terms. Not checked: insurance benefits, insurance dollar limits, and authorized-user terms. A 6% Travel Center rate appears only in older program rules, so it is left out."
+    "note": "Checked on 2027-01-01 against U.S. Bank's pricing page (accurate as of 01/2027), the benefits page and the product page. The undated program rules show a $5,000 first tier and a Travel Center rate that the 01/2027 terms do not, so the terms are followed. Not checked: the purchase, warranty, rental and phone protections, because the Guide to Benefits would not load, and authorized-user terms."
   }
 }

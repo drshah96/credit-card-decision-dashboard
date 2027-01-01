@@ -1,16 +1,29 @@
 {
   "card_id": "us-bank-cash-plus-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "5d69c8c9ce3973d4fbebfd22c11466aac1b4b16073bb3763cf3ec3c7702cda02",
-    "documents": [],
+    "facts_sha256": "af445524883eaf311b044a7a449088dce63ca734dd3077d9dcac5dbc1b6e9d50",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.usbank.com/credit-cards/cash-plus-secured-visa-credit-card.html"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://applications.usbank.com/oad/termsSimpleApply.controller?offerId=27PPH4GHG8&locationCode=8069&sourceCode=88239"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.usbank.com/customer-service/knowledge-base/KB0238124.html"
+      }
+    ],
     "not_checked": [
       "insurance",
       "insurance_limits",
-      "additional_cards"
+      "perks"
     ],
-    "note": "Re-checked on 2026-11-07 against U.S. Bank product pages and Pricing and Terms. Not checked: insurance benefits, insurance dollar limits, and authorized-user terms."
+    "note": "Checked on 2027-01-01 against U.S. Bank's pricing page (accurate as of 01/2027), the product page and its help article saying secured cards cannot add authorized users. Not checked: the purchase, warranty, rental and phone protection rows and any perks, because no benefits list or Guide to Benefits for this card could be found."
   }
 }

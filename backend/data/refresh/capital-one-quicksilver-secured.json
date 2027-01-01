@@ -1,15 +1,29 @@
 {
   "card_id": "capital-one-quicksilver-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:93b8c86d046b1478ff85c14da6d4582c3938a1c9",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "39e546faa7b9b5dcd978a2cdef5c5d88875c63c3c3c85e6ca410d4c77eac7309",
-    "documents": [],
+    "facts_sha256": "15d8c8a7732423a126d8a6b5621d976fdaacc02927473b97906b856b3fe00645",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/quicksilver-secured/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43602.en-US.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/credit-cards/compare/"
+      }
+    ],
     "not_checked": [
       "insurance",
-      "insurance_limits"
+      "insurance_limits",
+      "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: insurance benefits and insurance dollar limits. No issuer statement settles lounge access, so it is left unrecorded."
+    "note": "Checked on 2027-01-01 against Capital One's application terms for Quicksilver Secured and the product and compare pages. Rates and fees were read. The product page promises extended warranty protection, which the card had as not offered. Not checked: protection limits, because no Capital One guide names this card, and authorized-user terms."
   }
 }

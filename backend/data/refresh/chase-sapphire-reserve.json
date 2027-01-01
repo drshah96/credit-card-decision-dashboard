@@ -1,14 +1,41 @@
 {
   "card_id": "chase-sapphire-reserve",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "277c2fe3601227fa4dc77f2ad6bf057439fb1b1f50ab7c1b8e887b071bfb67f1",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "ffda0afed2e7ca400b36219f5f2263415a18329d739ab9b3c9f30b1dd44ebb8d",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC64842.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0550_Web.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.chasebenefits.com/K113-006/pdf/BGC11559.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/offerdetails/chasesapphire"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/sapphire-cards/lounges"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: transfer partners."
+    "not_checked": [
+      "transfer_partners",
+      "perks",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the Rewards Program Agreement, the Guide to Benefits in effect 06/11/26, the offer details page and the product page. The 2026 Chase Travel Hotels Credit has ended. Not checked: transfer ratios, which Chase shows only after sign-in, Hyatt and OpenTable details, and authorized-user protections."
   }
 }

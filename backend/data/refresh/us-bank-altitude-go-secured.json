@@ -1,16 +1,36 @@
 {
   "card_id": "us-bank-altitude-go-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:40b86fa9c112c55a16d35179ed97a51b70478704",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "bcc3c8bab00b13a5f011ac4585cc242a5a1cecd49b1538716e567f943ff88641",
-    "documents": [],
-    "not_checked": [
-      "insurance",
-      "insurance_limits",
-      "additional_cards"
+    "facts_sha256": "4efda9777af631757b838bcd27e90fa49662dfc667ae49627fdc718c4f8929e2",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.usbank.com/credit-cards/altitude-go-secured-visa-credit-card.html"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://applications.usbank.com/oad/termsSimpleApply.controller?offerId=B2MPW77HH7&locationCode=18569&sourceCode=88242"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/AltitudeGoSecBenefits"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/AltitudeGoSecBenefits/program-rules"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.usbank.com/customer-service/knowledge-base/KB0238124.html"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against U.S. Bank product pages and Pricing and Terms. Not checked: insurance benefits, insurance dollar limits, and authorized-user terms."
+    "not_checked": [
+      "redemption",
+      "insurance_limits"
+    ],
+    "note": "Checked on 2027-01-01 against U.S. Bank's pricing page (accurate as of 01/2027), the benefits list, the program rules, the product page and its help article saying secured cards cannot add authorized users. Not checked: point values, which U.S. Bank does not state, and insurance limits, because no Guide to Benefits would load today."
   }
 }

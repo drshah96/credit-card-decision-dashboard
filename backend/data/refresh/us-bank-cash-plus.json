@@ -1,16 +1,33 @@
 {
   "card_id": "us-bank-cash-plus",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "beefdc2a417135e0ba7b314da5ed1f5073a0913bf0d75b01c892de7aab957668",
-    "documents": [],
+    "facts_sha256": "ecddb16889d678fd76f133ba68405e293f3719c02e553bd9d213c06d76afb975",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://applications.usbank.com/oad/termsSimpleApply.controller?offerId=WRH8D23H2R&locationCode=8069&sourceCode=88256"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/CashPlusBenefits"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/CashPlusBenefits/program-rules?cardType=V"
+      }
+    ],
     "not_checked": [
       "insurance",
       "insurance_limits",
       "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-07 against U.S. Bank product pages and Pricing and Terms. Not checked: insurance benefits, insurance dollar limits, and authorized-user terms."
+    "note": "Checked on 2027-01-01 against U.S. Bank's pricing page (accurate as of 01/2027), the benefits page, the program rules and the product page. Not checked: the purchase, warranty, rental and phone protection rows, because no Guide to Benefits for this card would load, and authorized-user terms."
   }
 }

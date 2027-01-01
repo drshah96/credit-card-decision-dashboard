@@ -1,15 +1,29 @@
 {
   "card_id": "bofa-travel-rewards-secured",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:da76a45dae3fa3107d841f05ea4d6ff7bbc6a2de",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "7fc7087389b5fa83b968bc37e68d63ac0d723ec4b83dce14998bead356c04680",
-    "documents": [],
+    "facts_sha256": "411cfbc70671714486e23cdb27ea53f590cba5762b23f8fddfce69c1d8831d68",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://secure.bankofamerica.com/apply-now-services/credit-cards/rest/get-disclosures/v1/usa/show-in-browser?cId=4079337&poCd=5S&locale=en_US&isMobile=true"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.bankofamerica.com/content/documents/creditcard/bank_of_america_travel_rewards_secured_english.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://info.bankofamerica.com/en/rewards/bofa-rewards"
+      }
+    ],
     "not_checked": [
       "insurance",
-      "insurance_limits"
+      "insurance_limits",
+      "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-07 against Bank of America product pages, offer disclosures and sample cardmember agreements. Not checked: insurance benefits and insurance dollar limits."
+    "note": "Checked on 2027-01-01 against Bank of America's application disclosure (index 7.25% as of 12/31/2026), its sample agreement and the BofA Rewards page. The product page was temporarily unavailable. Not checked: the purchase, warranty, rental and trip protections, which the disclosure leaves to new account materials, and authorized-user terms."
   }
 }

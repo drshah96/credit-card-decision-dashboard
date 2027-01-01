@@ -1,12 +1,33 @@
 {
   "card_id": "chase-slate-edge",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "a3d735c8a3a0bf0675ee38ca56c5dad8097b24beba424c0e55e133088a5ea0e7",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. The DoorDash end date comes from a DoorDash page that names Slate cards, not Slate Edge."
+    "facts_sha256": "9d3bc83ae25137515613c7efc672b6e2bd148d8be1a2240ea119a41ad5d7ab13",
+    "documents": [
+      {
+        "kind": "other_issuer_document",
+        "url": "https://creditcards.chase.com/all-credit-cards"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.chase.com/personal/credit-cards/slate/slate-edge"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/offerdetails/slate"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.chasebenefits.com/K113-014/pdf/BGC11360_v2.pdf"
+      }
+    ],
+    "not_checked": [
+      "annual_fee",
+      "rates_and_fees",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01. Chase's Slate Edge product page now opens the general card list and the card is missing from Chase's list of cards, so it is marked as not offered. Chase publishes no Slate Edge pricing table, so its fee and rates could not be confirmed. The DashPass terms come from Chase's cardmember and offer pages, which disagree on the end date."
   }
 }

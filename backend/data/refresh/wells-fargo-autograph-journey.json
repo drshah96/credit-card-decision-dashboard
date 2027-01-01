@@ -1,14 +1,33 @@
 {
   "card_id": "wells-fargo-autograph-journey",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "504ffed1670fe4a05d72fc22a78eecd5ef72cde0f873542fa3170dcb2711d966",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "6836535ca6f9aa057dbdd5ac0e25eb75d40de6babaf564149f78bc1347c3afd6",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/autograph-journey-visa/terms/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.wellsfargo.com/credit-cards/documents/autograph-journey-visa-agreement/"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/autograph-journey-visa/guide-to-benefits/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits. Not checked: transfer partners."
+    "not_checked": [
+      "redemption",
+      "transfer_partners",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% Prime Rate as of 01/01/2027), the account agreement as of June 23, 2026, the Guide to Benefits and the product page. Not checked: the current transfer partner list and ratios, which no public Wells Fargo page gives, redemption values, and whether authorized users earn points."
   }
 }

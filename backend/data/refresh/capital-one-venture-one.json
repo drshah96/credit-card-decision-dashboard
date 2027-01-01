@@ -1,14 +1,36 @@
 {
   "card_id": "capital-one-venture-one",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:93b8c86d046b1478ff85c14da6d4582c3938a1c9",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "6186aff4124edd272137ad7995222b8caf54598b9bf666b8e20087235d1afed4",
-    "documents": [],
-    "not_checked": [
-      "rates_and_fees"
+    "facts_sha256": "212fa2af4962cd6edbb784549f0584c30bdb27deb52a1cb57f16e6a029e69124",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/ventureone/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43820.en-US.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/discover-benefits-guides/discover-english.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.capitalone.com/travel/lounges/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: some rates and fees. No issuer statement settles lounge access, so it is left unrecorded."
+    "not_checked": [
+      "perks",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Capital One's application terms for VentureOne, the product page, the Guide to Benefits effective 02/01/2026, the transfer partner page (Nov 2, 2026) and the lounge page, which names the cards with lounge access and leaves this one out. Rates and fees were read this time. Not checked: which network new accounts are issued on, and what authorized users get."
   }
 }
