@@ -2,9 +2,9 @@
   "card_id": "capital-one-rei-co-op",
   "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
+    "evidence": "git:2ec73e73c304186d9caa565caf3aadab93d912aa",
     "evidence_scope": "card",
-    "facts_sha256": "2dc6fdec2976f6d5bd15125bac6e53cfcf345a4bbef8395f4d9340b2a54ea6c4",
+    "facts_sha256": "4517b47e190e91420b31a74aa2162f886ab1718ed7014d224c82cc311f0347ff",
     "documents": [
       {
         "kind": "product_page",

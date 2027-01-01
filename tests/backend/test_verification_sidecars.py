@@ -545,6 +545,16 @@ COBRAND_2027_01: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
+# The REI card held "lounge_access" twice after the co-brand refresh: the checked "none", and
+# below it an older null that won. Removing the null changed a served fact, so the card is
+# recorded again against the commit that fixed it. The check is the same one, on 2027-01-01.
+COBRAND_2027_01_REI: dict[str, tuple[str, frozenset[str]]] = {
+    "2ec73e73c304186d9caa565caf3aadab93d912aa": (
+        "2027-01-01",
+        frozenset({"capital-one-rei-co-op"}),
+    ),
+}
+
 LEDGER = {
     **BACKFILL,
     **NOVEMBER_2026,
@@ -556,6 +566,7 @@ LEDGER = {
     **CITI_2026_12,
     **PROPRIETARY_2027_01,
     **COBRAND_2027_01,
+    **COBRAND_2027_01_REI,
 }
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.
