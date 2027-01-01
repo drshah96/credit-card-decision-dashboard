@@ -23,12 +23,20 @@ _MONTHS["sept"] = 9
 _MONTH = "|".join(sorted(_MONTHS, key=len, reverse=True))
 
 # "through", "thru", "until", "ends", "end of", "expires", then an optional "the" before the date.
+# A deadline after "by" is read further down.
 _LEAD = r"\b(?:through|thru|until|ends?(?:\s+of)?|expires?)\s+(?:the\s+)?"
 _MONTH_DAY_YEAR = re.compile(_LEAD + rf"({_MONTH})\.?\s+(\d{{1,2}}),?\s+(20\d\d)\b", re.I)
 _MONTH_YEAR = re.compile(_LEAD + rf"({_MONTH})\.?\s+(20\d\d)\b", re.I)
-_NUMERIC = re.compile(_LEAD + r"(\d{1,2})/(\d{1,2})/(20\d\d)\b", re.I)
+# The year may be written short: "thru 12/31/26".
+_NUMERIC = re.compile(_LEAD + r"(\d{1,2})/(\d{1,2})/(20\d\d|\d\d)\b", re.I)
 _YEAR = re.compile(_LEAD + r"(20\d\d)\b", re.I)
 _QUARTER = re.compile(r"\bthis quarter\s*\(Q([1-4])\)", re.I)
+# A deadline: "activate by December 31, 2026", "reach it by 12/31/27". "by" is too common a word
+# to trust with less than a month and a year right after it.
+_BY = r"\bby\s+(?:the\s+)?"
+_BY_DAY = re.compile(_BY + rf"({_MONTH})\.?\s+(\d{{1,2}}),?\s+(20\d\d)\b", re.I)
+_BY_NUMERIC = re.compile(_BY + r"(\d{1,2})/(\d{1,2})/(20\d\d|\d\d)\b", re.I)
+_BY_MONTH = re.compile(_BY + rf"({_MONTH})\.?\s+(20\d\d)\b", re.I)
 # A change takes effect on the first day of a period, not its last. "from" is in the list only
 # when a full date follows it at once, so "cut from 1¢ in Aug 2025" isn't read as a date.
 _CHANGE = r"\b(?:on or after|starting|beginning|effective|from)\s+(?:the\s+|in\s+)?"
@@ -43,8 +51,18 @@ CHANGE_PHRASE = re.compile(
 )
 # Every phrase above, for the test that no dated wording slips past the parsers.
 DATED_PHRASE = re.compile(
-    _LEAD + r"[^.;()]{0,24}?\b20\d\d\b|\bthis quarter\b(?:\s*\(Q[1-4]\))?", re.I
+    _LEAD + r"[^.;()]{0,24}?\b20\d\d\b"
+    r"|" + _LEAD + r"\d{1,2}/\d{1,2}/\d\d\b"
+    r"|"
+    + _BY
+    + rf"(?:(?:{_MONTH})\.?\s+(?:\d{{1,2}},?\s+)?20\d\d|\d{{1,2}}/\d{{1,2}}/(?:20)?\d\d)\b"
+    r"|\bthis quarter\b(?:\s*\(Q[1-4]\))?",
+    re.I,
 )
+
+
+def _year(text: str) -> int:
+    return int(text) if len(text) == 4 else 2000 + int(text)
 
 
 def _month_end(year: int, month: int) -> date:
@@ -68,14 +86,20 @@ def dates_in(text: str, checked_on: date) -> list[date]:
         if claim(match):
             month, day, year = match.groups()
             found.append(date(int(year), _MONTHS[month.lower()], int(day)))
-    for match in _NUMERIC.finditer(text):
+    for match in _BY_DAY.finditer(text):
         if claim(match):
             month, day, year = match.groups()
-            found.append(date(int(year), int(month), int(day)))
-    for match in _MONTH_YEAR.finditer(text):
-        if claim(match):
-            month, year = match.groups()
-            found.append(_month_end(int(year), _MONTHS[month.lower()]))
+            found.append(date(int(year), _MONTHS[month.lower()], int(day)))
+    for pattern in (_NUMERIC, _BY_NUMERIC):
+        for match in pattern.finditer(text):
+            if claim(match):
+                month, day, year = match.groups()
+                found.append(date(_year(year), int(month), int(day)))
+    for pattern in (_MONTH_YEAR, _BY_MONTH):
+        for match in pattern.finditer(text):
+            if claim(match):
+                month, year = match.groups()
+                found.append(_month_end(int(year), _MONTHS[month.lower()]))
     for match in _YEAR.finditer(text):
         if claim(match):
             found.append(date(int(match.group(1)), 12, 31))
