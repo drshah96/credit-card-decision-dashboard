@@ -6,12 +6,9 @@
   "points_program": "Bilt Rewards",
   "accent_color": "#1A1A1A",
   "annual_fee": 95,
-  "effective_cost": "Low: $100 a year more than covers the $95 fee if you use it. That is a hotel credit for 2+ night Bilt Travel stays, which becomes $100 in Bilt Cash at the first anniversary on or after January 1, 2027, and from the start on accounts opened from that date",
+  "effective_cost": "Low: $100 a year in Bilt Cash more than covers the $95 fee if you use it. Accounts opened before 2027 have a $100 hotel credit instead until their first card anniversary in 2027 or later, and keep it past that with a Legacy Election",
   "official_url": "https://www.bilt.com/card/obsidian",
-  "intro_apr_purchases": {
-    "rate": "10%",
-    "months": 12
-  },
+  "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
   "variable_apr": "26.99%-34.99%",
@@ -22,8 +19,8 @@
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
-  "late_payment_fee": "$30, or $41 if another late payment occurs within 6 billing cycles",
-  "returned_payment_fee": "$30, or $41 if another returned payment occurs within 6 billing cycles",
+  "late_payment_fee": "Up to $41",
+  "returned_payment_fee": "Up to $41",
   "returned_check_fee": null,
   "welcome_bonus": {
     "bonus": "$200 Bilt Cash",
@@ -32,7 +29,7 @@
   },
   "verdict": {
     "status": "situational",
-    "text": "Worth it if you'll use $100 a year in hotel credit or Bilt Cash",
+    "text": "Worth it if you'll use $100 a year in Bilt Cash",
     "short_tag": "Dining & Grocery Pick"
   },
   "earn_rates": [
@@ -93,12 +90,12 @@
       "is_base": true
     }
   ],
-  "earn_note": "*Housing Rewards isn't a flat rate. It uses the same up-to-1.25x mechanic as every Bilt Card, tied to how much of your rent/mortgage payment your everyday spend covers that cycle. Terms and conditions apply. The 3x category defaults to dining. You can switch to grocery within 30 days of opening, then once a year in January. The up to 6x at 20,000+ partner restaurants stacks on the 3x, so it assumes dining is your category. Grocery is capped at $25,000 a calendar year, then earns 1x. Accounts opened before January 1, 2027 can pick the Flexible Bilt Cash option, with 4% back in Bilt Cash on everyday spend, until their first anniversary on or after that date unless they make a Legacy Election. A Point Accelerator adds 1x on the next $5,000 for $200 of Bilt Cash, up to five times a year.",
+  "earn_note": "*Housing Rewards isn't a flat rate. It uses the same up-to-1.25x mechanic as every Bilt Card, tied to how much of your rent/mortgage payment your everyday spend covers that cycle. Terms and conditions apply. The 3x category defaults to dining. You can switch to grocery within 30 days of opening, then once a year in January. The up to 6x at 20,000+ partner restaurants stacks on the 3x, so it assumes dining is your category. Grocery is capped at $25,000 a calendar year, then earns 1x. The 2x on other travel covers airlines, hotels, motels, resorts, cruise lines and car rental agencies only. Accounts opened before 2027 can instead pick the Flexible Bilt Cash option, with 4% back in Bilt Cash on everyday spend. New accounts can't choose it. For older accounts it ends at their first card anniversary that falls in 2027 or later, unless they make a Legacy Election in the Bilt app before that anniversary, which they can only do while on that option. A Point Accelerator adds 1x on the next $5,000 for $200 of Bilt Cash, up to five times a calendar year, and unused capacity expires on Dec 31 of the year you activate it. Until that same anniversary, accounts opened before 2027 can only use it while on Flexible Bilt Cash.",
   "points": {
     "currency": "Bilt Points",
     "redemption_options": [
       {
-        "method": "Transfer to airline/hotel partners (19 airlines, 7 hotels, mostly 1:1)",
+        "method": "Transfer to airline/hotel partners (20 airlines, 7 hotels, mostly 1:1)",
         "cpp": 2.2,
         "best": true
       },
@@ -117,10 +114,10 @@
     "note": "Same transfer-partner ceiling as every Bilt Card: 2.2¢/point per The Points Guy on well-chosen transfers, and 1.25¢/point in the Bilt Travel Portal. Bilt publishes no fixed rate for statement credits or rent; it shows the value when you redeem, so the 1¢ here is our estimate."
   },
   "transfer_partners": {
-    "airline_count": 19,
+    "airline_count": 20,
     "hotel_count": 7,
-    "highlight": "19 airline and 7 hotel partners, plus Amtrak at 2:1. Almost all are 1:1 (Accor Live Limitless is 3:2, I Prefer is 1:2): Hyatt, Marriott, Hilton, IHG, Wyndham, and I Prefer on the hotel side; United, JetBlue, Air France/KLM, Emirates, Cathay Pacific, and Southwest among the airlines.",
-    "recent_changes": "JetBlue TrueBlue was added at 1:1 on October 20, 2026, and Amtrak Guest Rewards at 2 Bilt Points to 1 Amtrak point on September 23, 2026, after Wyndham Rewards (March 25, 2026) and I Prefer Hotel Rewards (June 22, 2026). Spirit is no longer on Bilt's partner list. Separately, from Aug 5, 2026 Bilt members who hold a Qatar Airways Privilege Club card earn 3 Avios per $1 of rent paid through Bilt, up to $50,000/yr, instead of Bilt Points. That is a competing way to use Bilt for rent, not a change to this card.",
+    "highlight": "20 airline and 7 hotel partners, plus Amtrak at 2 Bilt Points to 1 Amtrak point. Most transfer 1:1, including Marriott, Hilton, IHG and Wyndham on the hotel side and United, JetBlue, Air France/KLM, Emirates, Cathay Pacific and Southwest among the airlines. The exceptions are World of Hyatt at 4:3, Accor Live Limitless at 3:2 and I Prefer at 1:2.",
+    "recent_changes": "World of Hyatt transfers were cut from 1:1 to 4:3 on January 1, 2027, so 10,000 Bilt Points become 7,500 Hyatt points. Lufthansa Group Miles & More was added at 1:1 on December 10, 2026. JetBlue TrueBlue was added at 1:1 on October 20, 2026, and Amtrak Guest Rewards at 2 Bilt Points to 1 Amtrak point on September 23, 2026, after Wyndham Rewards (March 25, 2026) and I Prefer Hotel Rewards (June 22, 2026). Spirit is no longer on Bilt's partner list. Separately, from Aug 5, 2026 Bilt members who hold a Qatar Airways Privilege Club card earn 3 Avios per $1 of rent paid through Bilt, up to $50,000/yr, instead of Bilt Points. That is a competing way to use Bilt for rent, not a change to this card.",
     "partners": [
       { "name": "Aer Lingus AerClub", "type": "airline", "ratio": "1:1" },
       { "name": "Air Canada Aeroplan", "type": "airline", "ratio": "1:1" },
@@ -134,6 +131,7 @@
       { "name": "Iberia Plus", "type": "airline", "ratio": "1:1" },
       { "name": "Japan Airlines Mileage Bank", "type": "airline", "ratio": "1:1" },
       { "name": "JetBlue TrueBlue", "type": "airline", "ratio": "1:1" },
+      { "name": "Lufthansa Group Miles & More", "type": "airline", "ratio": "1:1", "notes": "Added as a transfer partner in December 2026." },
       { "name": "Qatar Airways Privilege Club", "type": "airline", "ratio": "1:1" },
       { "name": "Southwest Rapid Rewards", "type": "airline", "ratio": "1:1" },
       { "name": "TAP Air Portugal Miles&Go", "type": "airline", "ratio": "1:1" },
@@ -141,28 +139,43 @@
       { "name": "United MileagePlus", "type": "airline", "ratio": "1:1" },
       { "name": "Virgin Atlantic Flying Club", "type": "airline", "ratio": "1:1" },
       { "name": "Virgin Red", "type": "airline", "ratio": "1:1" },
-      { "name": "Accor Live Limitless (ALL)", "type": "hotel", "ratio": "3:2", "notes": "1,000 Bilt points convert to about 667 Accor points, the one below-1:1 airline/hotel ratio in the program." },
+      { "name": "Accor Live Limitless (ALL)", "type": "hotel", "ratio": "3:2", "notes": "1,000 Bilt Points convert to about 667 Accor points." },
       { "name": "Hilton Honors", "type": "hotel", "ratio": "1:1" },
       { "name": "IHG One Rewards", "type": "hotel", "ratio": "1:1" },
       { "name": "Marriott Bonvoy", "type": "hotel", "ratio": "1:1", "notes": "Every 20,000 points converted in a single transaction adds 5,000 Bonvoy points, so 20,000 becomes 25,000." },
-      { "name": "Preferred Hotels & Resorts I Prefer", "type": "hotel", "ratio": "1:2", "notes": "Favorable reverse ratio: 1,000 Bilt points become 2,000 I Prefer points. Added as a transfer partner in June 2026." },
-      { "name": "World of Hyatt", "type": "hotel", "ratio": "1:1" },
+      { "name": "Preferred Hotels & Resorts I Prefer", "type": "hotel", "ratio": "1:2", "notes": "Favorable reverse ratio: 1,000 Bilt Points become 2,000 I Prefer points. Added as a transfer partner in June 2026." },
+      { "name": "World of Hyatt", "type": "hotel", "ratio": "4:3", "notes": "Cut from 1:1 on January 1, 2027, so 10,000 Bilt Points become 7,500 Hyatt points." },
       { "name": "Wyndham Rewards", "type": "hotel", "ratio": "1:1" }
     ]
   },
   "credits": [
     {
-      "id": "travel-hotel-credit",
-      "name": "Bilt Travel Hotel Credit",
-      "subtitle": "$50 twice a year · Bilt Travel Portal hotel bookings only",
+      "id": "bilt-cash-annual",
+      "name": "Annual Bilt Cash",
+      "subtitle": "$100 · issued at opening and each card anniversary, expires after about 12 months",
       "max_annual": 100,
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Up to $50 applied to a qualifying hotel booking (2+ nights, made through the Bilt Travel Portal) from January–June, and another $50 from July–December, for $100/year total. You must toggle the credit on at checkout; for pay-at-hotel bookings it posts as a statement credit after your stay. From the first card anniversary on or after January 1, 2027, this credit ends and you get $100 in Bilt Cash a year instead, unless you make a Legacy Election. Accounts opened on or after January 1, 2027 get the Bilt Cash from the start.",
+      "description": "$100 in Bilt Cash issued at account opening and on each card anniversary, counted from the start of your first full billing cycle. Bilt Cash isn't cash and can't be taken as a statement credit. Its uses include Lyft, Walgreens and Grubhub ($10 a month each), Bilt Travel hotel stays of 2+ nights (two redemptions a calendar year, each up to $50, or $100 with Bilt Gold or Platinum status) and a Point Accelerator. It expires on the last day of the month 12 months after you earn it, oldest first. Accounts opened before 2027 start getting it at their first card anniversary that falls in 2027 or later, in place of the $100 hotel credit, unless they make a Legacy Election before then.",
+      "tips": [
+        "Use it before it lapses: Bilt Cash expires at the end of the month, 12 months after you earn it, oldest first.",
+        "The simplest way to use it up is $10 a month at Lyft, Walgreens or Grubhub.",
+        "Paying any part of a Bilt Travel booking with Bilt Cash means that booking earns no bonus points."
+      ]
+    },
+    {
+      "id": "travel-hotel-credit",
+      "name": "Bilt Travel Hotel Credit (ended for new accounts)",
+      "subtitle": "accounts opened before 2027 only",
+      "max_annual": 0,
+      "default_value": 0,
+      "tier": "plan",
+      "removed": true,
+      "description": "Not offered on accounts opened in 2027 or later, which get $100 in Bilt Cash a year instead. It pays up to $50 toward a Bilt Travel Portal hotel booking of 2+ nights from January to June, and another $50 from July to December. Accounts opened before 2027 keep it until their first card anniversary that falls in 2027 or later, when any unused part expires and the Bilt Cash takes over. A Legacy Election, made in the Bilt app before that anniversary while on the Flexible Bilt Cash option, keeps the hotel credit going.",
       "tips": [
         "Only applies to bookings made through the Bilt Travel Portal, not hotels booked directly, and only to stays of 2 nights or longer.",
-        "Each $50 window is use-it-or-lose-it: unused credit in the January–June period doesn't roll into July–December."
+        "Each $50 window is use-it-or-lose-it: unused credit from January to June doesn't roll into July to December."
       ]
     }
   ],
@@ -215,7 +228,7 @@
   "services": [
     {
       "name": "No transaction fee on rent, mortgage, and HOA payments",
-      "detail": "Pay housing costs through Bilt with no card-processing fee. Funds are debited from a linked bank account within 24 hours, not your credit line."
+      "detail": "Pay housing costs through Bilt with no card-processing fee. The payment posts to the card and is paid off from your linked bank account within 24 hours."
     }
   ],
   "additional_cards": {
@@ -245,10 +258,40 @@
   },
   "timeline": [
     {
-      "date": "2027",
+      "date": "Feb 2027",
       "type": "future",
       "badge": "Upcoming",
-      "text": "From your first card anniversary on or after January 1, 2027, the $100 hotel credit becomes $100 in Bilt Cash a year and the Flexible Bilt Cash option ends, unless you make a Legacy Election first."
+      "text": "Bilt resets its APRs each quarter. The next reset uses the prime rate published on Jan 25, 2027 and takes effect in billing cycles that begin after the second business day of February. If prime is still 7.25% then, every APR rises by 0.25 points."
+    },
+    {
+      "date": "Jan 1, 2027",
+      "type": "neutral",
+      "badge": "Credit change",
+      "text": "New accounts get $100 in Bilt Cash at opening and each card anniversary instead of the hotel credit. Older accounts switch at their first card anniversary on or after this date, unless they make a Legacy Election before then while on Flexible Bilt Cash, an option closed to new accounts."
+    },
+    {
+      "date": "Jan 1, 2027",
+      "type": "cut",
+      "badge": "Bilt Cash cut",
+      "text": "Bilt Cash toward Bilt Travel hotel stays drops from a monthly allowance to two redemptions a calendar year. Each is still up to $50, or $100 with Bilt Gold or Platinum status."
+    },
+    {
+      "date": "Jan 1, 2027",
+      "type": "cut",
+      "badge": "Transfer cut",
+      "text": "World of Hyatt transfers drop from 1:1 to 4:3, so 10,000 Bilt Points become 7,500 Hyatt points."
+    },
+    {
+      "date": "Dec 2026",
+      "type": "cut",
+      "badge": "Intro APR gone",
+      "text": "Bilt's rates and fees for new accounts no longer include the 10% intro APR on purchases for the first 12 months."
+    },
+    {
+      "date": "Dec 10, 2026",
+      "type": "add",
+      "badge": "New partner",
+      "text": "Lufthansa Group Miles & More joins as a 1:1 transfer partner."
     },
     {
       "date": "Oct 20, 2026",
