@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "Up to $40",
   "returned_check_fee": "$38",
   "welcome_bonus": {
-    "bonus": "150,000 points plus a $250 statement credit",
-    "requirement": "after $6,000 in purchases in the first 6 months of Card Membership; Amex lists the offer as ending September 30, 2026",
-    "estimated_value": "$1,200 for the points, plus the $250 credit as cash"
+    "bonus": "100,000 points",
+    "requirement": "after $6,000 in purchases in the first 6 months of Card Membership, as shown on Marriott's card page; Amex's own application offer could not be read",
+    "estimated_value": "$800 for the points"
   },
   "verdict": {
     "status": "situational",
@@ -392,15 +392,20 @@
     {
       "name": "Marriott Bonvoy Platinum Elite Status",
       "strength": 4,
-      "note": "Complimentary with the card: includes room upgrades (space-available), 25% bonus points, and enhanced guarantees. Plus 25 Elite Night Credits/year toward the next status tier."
+      "note": "Complimentary with the card: includes room upgrades (space-available), 50% bonus points, and enhanced guarantees. Plus 25 Elite Night Credits/year toward the next status tier."
     },
     {
       "name": "Priority Pass Select",
       "strength": 3,
-      "note": "Unlimited visits to 1,200+ airport lounges worldwide, enrollment required."
+      "note": "Unlimited visits to 1,300+ airport lounges worldwide, enrollment required."
     }
   ],
-  "services": [],
+  "services": [
+    {
+      "name": "Brilliant Earned Choice Award",
+      "detail": "Spend $60,000 on the card in a calendar year and choose one award: five Nightly Upgrade Awards, a Free Night Award worth up to 85,000 points, or 50,000 Marriott Bonvoy points."
+    }
+  ],
   "additional_cards": {
     "title": "Additional Cards",
     "options": [

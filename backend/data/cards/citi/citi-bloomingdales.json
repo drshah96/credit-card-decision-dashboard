@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": true,
-  "variable_apr": "32.99%",
-  "balance_transfer_apr": "32.99%, for balance transfers completed within 4 months of account opening",
+  "variable_apr": "33.24%",
+  "balance_transfer_apr": "33.24%, for balance transfers completed within 4 months of account opening",
   "balance_transfer_fee": "The greater of $10 or 5% of the amount of each transfer",
   "foreign_transaction_fee_rate": "3%",
-  "cash_advance_apr": "32.99%",
+  "cash_advance_apr": "33.24%",
   "penalty_apr": "None",
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -23,8 +23,8 @@
   "returned_payment_fee": "$30, or $41 if another returned payment occurs within 6 billing cycles",
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "20% off, up to $250 total, plus 20,000 points ($100 reward)",
-    "requirement": "20% off on purchases the day you open a Bloomingdale's card and the day after; the points need $1,000 in net purchases outside Bloomingdale's in the first 90 days",
+    "bonus": "20% off, up to $250 total",
+    "requirement": "20% off on purchases the day you open a Bloomingdale's card and the day after. The 20,000-point bonus recorded in November 2026 no longer appears on Citi's page",
     "estimated_value": null
   },
   "verdict": {
@@ -61,13 +61,13 @@
     "currency": "Loyallist Points",
     "redemption_options": [
       {
-        "method": "Reward redeemable the day after earning, applied at Bloomingdale's or bloomingdales.com",
+        "method": "Reward applied at Bloomingdale's or bloomingdales.com, usable the day after an in-store purchase earns it, or the day the emailed reward arrives for spend elsewhere",
         "cpp": 0.5,
         "best": true
       }
     ],
     "per_100k": "$500 in Bloomingdale's rewards (5,000 points = $25), though points can't be banked for long: 85% of any balance is forfeited every January 1",
-    "note": "Despite the open-loop Amex network letting you earn everywhere, redemption is closed-loop: rewards come back as Bloomingdale's-only credit, not cash, gift cards or a statement credit. At 3 pts/$1 and 5,000 pts = $25, the effective rate is about 1.5%, rising to roughly 2% at 4 pts/$1. Rewards expire 180 days after they're issued, and on January 1 each year 85% of any remaining points are forfeited (members who join on or after October 1 are exempt the first year)."
+    "note": "Despite the open-loop Amex network letting you earn everywhere, redemption is closed-loop: rewards come back as Bloomingdale's-only credit, not cash, gift cards or a statement credit. At 3 pts/$1 and 5,000 pts = $25, the effective rate is about 1.5%, rising to roughly 2% at 4 pts/$1. Rewards expire 180 days after they're issued, and on January 1 each year 85% of any remaining points are forfeited (members who join on or after October 1 are exempt the first year). The whole balance is also forfeited after 12 consecutive months with no points added."
   },
   "transfer_partners": {
     "airline_count": 0,

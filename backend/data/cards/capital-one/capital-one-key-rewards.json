@@ -132,7 +132,7 @@
   "services": [
     {
       "name": "Free standard shipping",
-      "detail": "Free standard shipping at Williams Sonoma when paying with the card (site-specific; not confirmed at the other family brands)."
+      "detail": "Free standard shipping at Williams Sonoma when paying with the card (site-specific; not confirmed at the other family brands). The card has to be the initial payment method, so digital wallets and PayPal don't qualify, and it doesn't apply when rewards pay for the whole order."
     },
     {
       "name": "$25 birthday reward",

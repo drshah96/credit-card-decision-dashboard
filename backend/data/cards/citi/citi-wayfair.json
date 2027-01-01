@@ -11,15 +11,15 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": true,
-  "variable_apr": "33.74%",
-  "balance_transfer_apr": "33.74%, for balance transfers completed within 4 months of account opening",
+  "variable_apr": "33.99%",
+  "balance_transfer_apr": "33.99%, for balance transfers completed within 4 months of account opening",
   "balance_transfer_fee": "The greater of $10 or 5% of the amount of each transfer",
   "foreign_transaction_fee_rate": "3%",
-  "cash_advance_apr": "33.74%",
+  "cash_advance_apr": "33.99%",
   "penalty_apr": "None",
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
-  "late_payment_fee": "Up to $41",
+  "late_payment_fee": "$30, or $41 if another late payment occurs within 6 billing cycles",
   "returned_payment_fee": "Up to $41",
   "returned_check_fee": null,
   "welcome_bonus": {
@@ -62,7 +62,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "This is the open-loop Mastercard version of Wayfair's card: it earns outside the Wayfair family of brands, unlike the closed-loop, store-only Wayfair Credit Card, which earns the same 7%/5% at Wayfair brands but nothing elsewhere. The 3% grocery rate is for stand-alone grocers: food bought at convenience stores, gas stations, warehouse clubs, supercenters and discount stores may earn 1%. The 2% online rate excludes subscriptions, utilities, insurance, medical, education and professional services. Reward Dollars are capped at $2,500 redeemed per month across Wayfair's brands.",
+  "earn_note": "This is the open-loop Mastercard version of Wayfair's card: it earns outside the Wayfair family of brands, unlike the closed-loop, store-only Wayfair Credit Card, which earns the same 7%/5% at Wayfair brands but nothing elsewhere. The 3% grocery rate is for stand-alone grocers: food bought at convenience stores, gas stations, warehouse clubs, supercenters and discount stores may earn 1%. The 2% online rate excludes subscriptions, utilities, insurance, medical, education and professional services, and online purchases made through mobile or wireless technology earn 1%. Reward Dollars are capped at $2,500 redeemed per month across Wayfair's brands.",
   "points": {
     "redeemable": "store_only",
     "currency": "Wayfair Reward Dollars",
@@ -125,7 +125,7 @@
     },
     {
       "name": "Special financing offers",
-      "detail": "Promotional financing plans available across participating Wayfair sites on qualifying items, selectable at checkout; using promotional financing on a purchase drops the earn rate from 7% to 5% on that purchase."
+      "detail": "Promotional financing plans available across participating Wayfair sites on qualifying items, selectable at checkout. Wayfair lists deferred-interest plans from 6 months on orders over $199 to 24 months on orders over $2,999, and a 9.99% APR over 36, 48 or 60 months on orders over $1,599, $1,799 or $1,999, valid through May 1, 2027. Using promotional financing on a purchase drops the earn rate from 7% to 5% on that purchase."
     },
     {
       "name": "$0 liability on unauthorized charges",

@@ -62,7 +62,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "One card issued and marketed under two brand names since Bass Pro Shops acquired Cabela's. Capital One's Bass Pro Shops CLUB page and Cabela's CLUB page describe identical terms: same $0 fee, same tiered 2%/3%/5% rates at either chain, same Mastercard network. Every account is auto-enrolled at CLUB Classic and climbs to Silver/Black based on trailing annual spend, with no separate application needed. Cardholders also get 9.99% APR financing on Bass Pro/Cabela's purchases and a 5% price-beat guarantee against competitors' listed prices.",
+  "earn_note": "One card issued and marketed under two brand names since Bass Pro Shops acquired Cabela's. Capital One's Bass Pro Shops CLUB page and Cabela's CLUB page describe identical terms: same $0 fee, same tiered 2%/3%/5% rates at either chain, same Mastercard network. Every account is auto-enrolled at CLUB Classic and climbs to Silver/Black based on trailing annual spend, with no separate application needed. Cardholders also get 9.99% APR financing on Bass Pro/Cabela's purchases and a 5% price-beat guarantee against competitors' listed prices. The tiered rates also apply at Big Cedar Lodge, Big Cypress Lodge, affiliated restaurants, Tracker Marine Boat Centers, Signature Events and Worldwide Trophy Adventures.",
   "points": {
     "redeemable": "store_only",
     "currency": "CLUB Points",
@@ -74,7 +74,7 @@
       }
     ],
     "per_100k": "$1,000 in Bass Pro Shops/Cabela's merchandise",
-    "note": "CLUB Points never expire on an open account and there's no earning cap, but there's no cash-back or statement-credit option; every point has to be spent back into the Bass Pro/Cabela's ecosystem, including big-ticket redemptions like boats and ATVs."
+    "note": "CLUB Points never expire on an open account and there's no earning cap, but there's no cash-back or statement-credit option; every point has to be spent back into the Bass Pro/Cabela's ecosystem, including big-ticket redemptions like boats and ATVs. Points also cover resort stays, restaurant dining and Worldwide Trophy Adventures trips."
   },
   "transfer_partners": {
     "airline_count": 0,

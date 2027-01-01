@@ -11,8 +11,8 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-29.74%",
-  "balance_transfer_apr": "19.74%-29.74%",
+  "variable_apr": "19.99%-29.99%",
+  "balance_transfer_apr": "19.99%-29.99%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
   "cash_advance_apr": "29.99%",
@@ -83,7 +83,7 @@
       }
     ],
     "per_100k": "$1,000–$1,400",
-    "note": "AAdvantage has used dynamic pricing with no published award chart since 2016, so value swings by route and date. No blackout dates on award redemptions, and miles don't expire as long as there's qualifying account activity at least once every 18 months."
+    "note": "AAdvantage has used dynamic pricing with no published award chart since 2016, so value swings by route and date. No blackout dates on award redemptions, and miles don't expire as long as there's qualifying account activity at least once every 24 months."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -100,7 +100,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "A $125 American Airlines flight discount voucher after spending $20,000 or more on the card in an account anniversary year and renewing your card membership.",
+      "description": "A $125 American Airlines flight discount voucher after spending $20,000 or more on the card in an account anniversary year and renewing your card membership. The discount expires one year after it is issued.",
       "tips": [
         "High spend bar; only relevant if you're already putting $20k/yr on this card for other reasons."
       ]
@@ -113,7 +113,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "Statement credits of up to $30 per eligible Turo trip, up to $180 a year.",
+      "description": "Statement credits of up to $30 per eligible Turo trip, up to $180 per calendar year, once you link the card at Turo.com/AAdvantagePlatinum.",
       "tips": [
         "$0 to you if you don't rent through Turo."
       ]
@@ -182,6 +182,12 @@
     "note": "Free to add. Authorized users don't get the free bag or preferred boarding on their own; they get them only as one of the primary cardholder's 4 companions on the same reservation."
   },
   "timeline": [
+    {
+      "date": "May 4, 2027",
+      "type": "future",
+      "badge": "Upcoming",
+      "text": "American says primary AAdvantage cardmembers get Silverbird status from this date, with Group 5 boarding and 25% off Preferred Seats, for as long as the card account stays open."
+    },
     {
       "date": "Jan 24, 2027",
       "type": "future",

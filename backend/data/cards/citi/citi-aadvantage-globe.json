@@ -11,8 +11,8 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-29.74%",
-  "balance_transfer_apr": "19.74%-29.74%",
+  "variable_apr": "19.99%-29.99%",
+  "balance_transfer_apr": "19.99%-29.99%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
   "cash_advance_apr": "29.99%",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "$30, or $41 if another returned payment occurs within 6 billing cycles",
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "90,000 AAdvantage miles",
-    "requirement": "after you spend $5,000 in purchases in the first 4 months of account opening",
-    "estimated_value": "$1,260"
+    "bonus": "60,000 AAdvantage miles",
+    "requirement": "after you spend $4,000 in purchases in the first 3 months of account opening",
+    "estimated_value": "$840"
   },
   "verdict": {
     "status": "situational",
@@ -102,7 +102,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Up to $30 in statement credits per eligible Turo trip, capped at $240/year, when the Turo account is linked and paid with this card.",
+      "description": "Up to $30 in statement credits per eligible Turo trip, capped at $240 per calendar year, once you link the card at Turo.com/Globe. Trips paid with a virtual card number or a digital wallet don't count.",
       "tips": [
         "Only valuable if you already rent cars through Turo; otherwise this is the single biggest chunk of the card's advertised value that goes unused.",
         "Requires linking your Citi card to your Turo account, not just paying with it at checkout."
@@ -116,7 +116,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Up to $100 in statement credits annually for inflight purchases (food, Wi-Fi, entertainment) on American Airlines flights charged to this card.",
+      "description": "Up to $100 in statement credits annually for inflight purchases charged to this card on domestic flights marketed and operated by American Airlines or American Eagle. Codeshare flights don't count.",
       "tips": [
         "Only accrues value if you actually fly American; a non-AA-heavy traveler gets $0 from this."
       ]
@@ -187,7 +187,7 @@
     {
       "name": "Admirals Club Globe Passes",
       "strength": 3,
-      "note": "4 single-visit, 24-hour Admirals Club passes per calendar year (~$300+ value), not full Admirals Club membership, and they don't renew mid-year if used up."
+      "note": "4 single-visit, 24-hour Admirals Club passes per calendar year (~$300+ value), not full Admirals Club membership, and they don't renew mid-year if used up. Unused passes are forfeited at the end of the calendar year. You can use all four in one visit to bring up to three adult guests."
     },
     {
       "name": "Preferred boarding",
@@ -203,7 +203,7 @@
   "services": [
     {
       "name": "Companion Certificate",
-      "detail": "Starting in year two, upon renewal: one certificate for a companion ticket, costing $99 plus taxes/fees to redeem, a strong perk if you renew and travel with a companion, but you get nothing from it in year one."
+      "detail": "Starting in year two, upon renewal: one certificate for a companion ticket, costing $99 plus taxes/fees to redeem, a strong perk if you renew and travel with a companion, but you get nothing from it in year one. It is valid for travel within the 48 contiguous United States, and not on codeshare or oneworld partner flights."
     },
     {
       "name": "AA Vacations discount",
@@ -240,6 +240,12 @@
     "note": "Free to add and they earn into your mile balance, but the marquee lounge-pass and checked-bag/boarding perks are structured around the primary cardholder traveling with named companions on one reservation, not around a second full cardholder."
   },
   "timeline": [
+    {
+      "date": "May 4, 2027",
+      "type": "future",
+      "badge": "Upcoming",
+      "text": "American says primary AAdvantage cardmembers get Silverbird status from this date, with Group 5 boarding and 25% off Preferred Seats, for as long as the card account stays open."
+    },
     {
       "date": "2025",
       "type": "add",

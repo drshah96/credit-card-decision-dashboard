@@ -11,8 +11,8 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-27.74%",
-  "balance_transfer_apr": "19.74%-27.74%",
+  "variable_apr": "19.99%-27.99%",
+  "balance_transfer_apr": "19.99%-27.99%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
   "cash_advance_apr": "29.99%",
@@ -62,7 +62,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "A separate $20 statement credit is issued each billing cycle you make $1,000 or more in net purchases. It's a flat $20, so it equals 2% only at exactly $1,000 and falls after that (1% at $2,000). AT&T's grocery rate includes grocery delivery services. No caps found on the bonus-category earning, and points don't expire.",
+  "earn_note": "A separate $20 statement credit is issued each billing cycle you make $1,000 or more in net purchases. It's a flat $20, so it equals 2% only at exactly $1,000 and falls after that (1% at $2,000). AT&T's grocery rate includes grocery delivery services. No caps found on the bonus-category earning, and points don't expire. Net purchases means purchases minus returns and refunds. Balance transfers, cash advances, fees and interest don't count.",
   "points": {
     "currency": "ThankYou® Points",
     "redemption_options": [
@@ -116,15 +116,16 @@
   ],
   "protection_note": "Citi lists Mastercard ID Theft Protection, 24-hour fraud protection and Quick Lock, and publishes no purchase protection, extended warranty, travel insurance or cell phone protection for this card. That's a notable gap for a wireless carrier's own card.",
   "rental_note": "No rental car coverage found for this card.",
+  "lounge_access": "none",
   "status_perks": [],
   "services": [
     {
       "name": "AT&T wireless bill discount",
-      "detail": "$10/month per eligible wireless line. AT&T, not Citi, provides this discount, and it isn't a benefit of the card: AT&T gives it for AutoPay from a bank account or this card ($5 with a debit card). It starts after 2 bills for wireless and 3 for internet, and AT&T employees, retirees and IMO consumers are excluded."
+      "detail": "$10/month per eligible wireless line. AT&T, not Citi, provides this discount, and it isn't a benefit of the card: AT&T gives it when you enroll in both paperless billing and AutoPay from a bank account or this card ($5 with a debit card). It starts within 2 bills for wireless and 3 for internet, and AT&T employees, retirees and IMO consumers are excluded."
     },
     {
       "name": "AT&T internet bill discount",
-      "detail": "$10/month on eligible AT&T internet ($5 for AT&T Internet Air). AT&T, not Citi, provides this discount, and it isn't a benefit of the card: AT&T gives it for AutoPay from a bank account or this card ($5 with a debit card). It starts after 2 bills for wireless and 3 for internet, and AT&T employees, retirees and IMO consumers are excluded."
+      "detail": "$10/month on eligible AT&T internet ($5 for AT&T Internet Air). AT&T, not Citi, provides this discount, and it isn't a benefit of the card: AT&T gives it when you enroll in both paperless billing and AutoPay from a bank account or this card ($5 with a debit card). It starts within 2 bills for wireless and 3 for internet, and AT&T employees, retirees and IMO consumers are excluded."
     },
     {
       "name": "Citi Quick Lock & fraud monitoring",

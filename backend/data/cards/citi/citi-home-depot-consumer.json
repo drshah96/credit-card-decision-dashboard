@@ -19,12 +19,12 @@
   "penalty_apr": "None",
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
-  "late_payment_fee": "Up to $41",
+  "late_payment_fee": "$30, or $41 if another late payment occurs within 6 billing cycles",
   "returned_payment_fee": "Up to $41",
   "returned_check_fee": null,
   "welcome_bonus": {
     "bonus": "Up to $100 off",
-    "requirement": "qualifying purchases when opening a new account; exact terms and tiers vary by promotion",
+    "requirement": "$25 off a single-receipt purchase of $25 to $299, $50 off $300 to $999, or $100 off $1,000 or more, before tax and delivery. The coupon must be used within 30 days of account opening. Citi calls it a limited time offer and prints no end date",
     "estimated_value": null
   },
   "verdict": {
@@ -103,7 +103,7 @@
   "additional_cards": {
     "title": "Authorized users",
     "options": [],
-    "note": "Citi lists authorized users as a feature of this card but does not publish the terms on its product page."
+    "note": "Citi's cardmember agreement allows authorized users and lists no fee for them."
   },
   "timeline": [
     {

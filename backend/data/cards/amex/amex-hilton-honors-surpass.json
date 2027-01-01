@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "Up to $40",
   "returned_check_fee": "$38",
   "welcome_bonus": {
-    "bonus": "130,000 Hilton Honors points",
-    "requirement": "after you spend $3,000 in purchases in the first 6 months of Card Membership",
-    "estimated_value": "$650"
+    "bonus": "130,000 Hilton Honors points plus a Free Night Reward",
+    "requirement": "after you spend $3,000 in purchases in the first 6 months of Card Membership; the offer ends January 13, 2027",
+    "estimated_value": "$650 for the points, plus whatever the Free Night Reward is worth to you"
   },
   "verdict": {
     "status": "keep",
@@ -184,13 +184,17 @@
     {
       "name": "Hilton Honors Gold Status",
       "strength": 3,
-      "note": "Complimentary with the card: space-available room upgrades, 80% bonus points on stays, and executive lounge access at select properties. Upgrades to Diamond if you spend $40,000/yr on the card. Worth less than it used to be: since Jan 1, 2026 Gold takes only 25 nights to earn on your own, down from 40."
+      "note": "Complimentary with the card: space-available room upgrades and 80% bonus points on stays. Executive lounge access comes with Diamond, not Gold. Upgrades to Diamond if you spend $40,000/yr on the card, and that upgrade lasts through the end of the next calendar year. Worth less than it used to be: since Jan 1, 2026 Gold takes only 25 nights to earn on your own, down from 40."
     }
   ],
   "services": [
     {
       "name": "Global Assist Hotline",
       "detail": "24/7 emergency coordination when traveling 100+ miles from home (cardholder pays for any services rendered)."
+    },
+    {
+      "name": "National Car Rental Emerald Club Executive status",
+      "detail": "Complimentary Emerald Club Executive status with National Car Rental. You enroll through your Amex account."
     }
   ],
   "additional_cards": {

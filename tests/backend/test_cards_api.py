@@ -731,7 +731,7 @@ def test_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> None:
         ("chase-freedom-unlimited", "18.74%-28.24%", "18.74%-28.24%"),
         # Re-checked 2026-12-31 against a pricing table dated 12/15/2026 (Prime 7.25%).
         ("chase-freedom-flex", "18.74%-28.24%", "18.74%-28.24%"),
-        ("chase-amazon-prime-visa", "18.99%-27.74%", "18.99%-27.74%"),
+        ("chase-amazon-prime-visa", "19.24%-27.99%", "19.24%-27.99%"),
         # Re-verified 2026-08-03 against Chase's current Pricing & Terms pages:
         # every one of these previously had a genuinely distinct BT APR range
         # (the whole reason this field isn't just derived from variable_apr) —
@@ -742,8 +742,8 @@ def test_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> None:
         ("chase-sapphire-reserve", "19.99%-28.49%", "19.99%-28.49%"),
         # Re-checked 2026-12-31 against a pricing table dated 12/15/2026 (Prime 7.25%).
         ("chase-ihg-one-rewards-premier", "19.74%-28.24%", "19.74%-28.24%"),
-        ("chase-marriott-bonvoy-boundless", "19.49%-27.99%", "19.49%-27.99%"),
-        ("chase-united-club-infinite", "19.99%-28.49%", "19.99%-28.49%"),
+        ("chase-marriott-bonvoy-boundless", "19.74%-28.24%", "19.74%-28.24%"),
+        ("chase-united-club-infinite", "20.24%-28.74%", "20.24%-28.74%"),
     ],
 )
 def test_chase_variable_and_balance_transfer_apr(
