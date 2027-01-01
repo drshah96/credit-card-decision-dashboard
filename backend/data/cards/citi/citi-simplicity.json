@@ -17,8 +17,8 @@
     "months": 18
   },
   "foreign_transaction_fee": true,
-  "variable_apr": "17.74%-28.49%",
-  "balance_transfer_apr": "17.74%-28.49%",
+  "variable_apr": "17.99%-28.74%",
+  "balance_transfer_apr": "17.99%-28.74%",
   "balance_transfer_fee": "3% of each transfer (minimum $5) within the first 4 months of account opening; 5% (minimum $5) after",
   "foreign_transaction_fee_rate": "3%",
   "cash_advance_apr": "29.99%",
@@ -35,12 +35,12 @@
     "short_tag": "No Fees, No Rewards"
   },
   "earn_rates": [],
-  "earn_note": "Simplicity earns no cash back, points, or miles at all. Like Diamond Preferred, it's built around APR mechanics instead of rewards. Its distinguishing feature isn't the intro rate itself (Diamond Preferred's is essentially the same) but Citi's explicit promise of no late fees and no penalty APR, ever, for the life of the account.",
+  "earn_note": "Simplicity earns no cash back, points, or miles at all. Like Diamond Preferred, it's built around APR mechanics instead of rewards. Its distinguishing feature isn't the 0% intro rate itself (Diamond Preferred offers one too) but Citi's explicit promise of no late fees and no penalty APR, ever, for the life of the account.",
   "points": {
     "currency": "No rewards program",
     "redemption_options": [],
     "per_100k": "$0, no rewards program",
-    "note": "No points or cash-back program of any kind. 0% intro APR on purchases and balance transfers from account opening (transfers must post within the first 4 months), then a 17.74%–28.49% variable ongoing APR based on creditworthiness."
+    "note": "No points or cash-back program of any kind. 0% intro APR on purchases and balance transfers from account opening (transfers must post within the first 4 months), then a 17.99%-28.74% variable ongoing APR based on creditworthiness."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -69,7 +69,7 @@
     },
     {
       "name": "Citi Flex Pay",
-      "detail": "Convert eligible purchases into fixed monthly payments while continuing to use the card normally."
+      "detail": "Convert eligible purchases of $75 or more into fixed monthly payments while continuing to use the card normally."
     },
     {
       "name": "Free FICO Score access",
@@ -78,6 +78,14 @@
     {
       "name": "Citi Quick Lock",
       "detail": "Instantly lock and unlock the card from the app if it's misplaced."
+    },
+    {
+      "name": "Mastercard ID Theft Protection",
+      "detail": "Monitors the personal information you choose to protect and alerts you if it spots suspicious activity. Free, but you have to enroll."
+    },
+    {
+      "name": "Citi Entertainment",
+      "detail": "Presale access to concert, sports, and event tickets."
     }
   ],
   "additional_cards": {
