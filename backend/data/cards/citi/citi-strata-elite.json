@@ -13,8 +13,8 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "20.74%-28.74%",
-  "balance_transfer_apr": "20.74%-28.74%",
+  "variable_apr": "20.99%-28.99%",
+  "balance_transfer_apr": "20.99%-28.99%",
   "balance_transfer_fee": "5% of each transfer, $5 minimum",
   "foreign_transaction_fee_rate": null,
   "cash_advance_apr": "29.99%",
@@ -25,9 +25,9 @@
   "returned_payment_fee": "$30, or $41 if another returned payment occurs within 6 billing cycles",
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "100,000 points",
-    "requirement": "after you spend $6,000 in purchases in the first 3 months of account opening (limited-time elevated offer)",
-    "estimated_value": "$1,700"
+    "bonus": "75,000 points",
+    "requirement": "after you spend $6,000 in purchases in the first 3 months of account opening",
+    "estimated_value": "$1,275"
   },
   "verdict": {
     "status": "situational",
@@ -202,7 +202,7 @@
     },
     {
       "coverage": "Purchase protection",
-      "detail": "$10,000/item · $50,000/yr · 90 days",
+      "detail": "$10,000/item · $50,000/yr · 120 days (90 for New York residents)",
       "level": "strong"
     },
     {
@@ -243,7 +243,7 @@
     },
     {
       "name": "Citigold banking credits",
-      "detail": "Separate from the card: Citigold and Citigold Private Client banking relationships carry their own $145–$595 annual credits, but they require a qualifying deposit/investment relationship, not just the card."
+      "detail": "Separate from the card: qualifying Citigold Private Clients get a $595 banking relationship credit in the first year, but that takes a qualifying deposit/investment relationship, not just the card."
     }
   ],
   "additional_cards": {

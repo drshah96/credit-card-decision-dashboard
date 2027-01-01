@@ -1051,7 +1051,7 @@
   "annual_fee": 39,
   "categories": [
    {
-    "category": "Hotels, vacation rentals & rental cars, via Capital One Travel",
+    "category": "Hotels, vacation rentals, rental cars & activities, via Capital One Travel",
     "multiplier": "5%",
     "is_base": false
    },
@@ -1079,7 +1079,7 @@
   "annual_fee": 0,
   "categories": [
    {
-    "category": "Hotels, vacation rentals & rental cars, via Capital One Travel",
+    "category": "Hotels, vacation rentals, rental cars & activities, via Capital One Travel",
     "multiplier": "5%",
     "is_base": false
    },
@@ -1254,7 +1254,7 @@
   "annual_fee": 95,
   "categories": [
    {
-    "category": "Hotels, vacation rentals & rental cars, via Capital One Travel",
+    "category": "Hotels, vacation rentals, rental cars & activities, via Capital One Travel",
     "multiplier": "5×",
     "is_base": false
    },
@@ -1315,7 +1315,7 @@
     "is_base": false
    },
    {
-    "category": "Flights & vacation rentals, via Capital One Travel",
+    "category": "Flights, vacation rentals & activities, via Capital One Travel",
     "multiplier": "5×",
     "is_base": false
    },
@@ -1790,7 +1790,7 @@
   "points_pool_id": null,
   "points_pool_receiver": false,
   "rewards_redeemable": "anywhere",
-  "open_to_new_applicants": true
+  "open_to_new_applicants": false
  },
  {
   "id": "chase-southwest-rapid-rewards-plus",
@@ -2753,7 +2753,7 @@
   "annual_fee": 0,
   "categories": [
    {
-    "category": "Rotating quarterly categories, up to the quarterly maximum, once you activate",
+    "category": "Quarterly rotating category. This quarter (Q1): Grocery stores (excluding Walmart and Target), home improvement stores, department stores",
     "multiplier": "5%",
     "is_base": false
    },
@@ -2822,7 +2822,7 @@
   "annual_fee": 0,
   "categories": [
    {
-    "category": "Rotating quarterly categories, up to the quarterly maximum, once you activate",
+    "category": "Quarterly rotating category. This quarter (Q1): Grocery stores (excluding Walmart and Target), home improvement stores, department stores",
     "multiplier": "5%",
     "is_base": false
    },
@@ -2845,7 +2845,7 @@
   "annual_fee": 0,
   "categories": [
    {
-    "category": "Rotating quarterly categories, up to the quarterly maximum, once you activate",
+    "category": "Quarterly rotating category. This quarter (Q1): Grocery stores (excluding Walmart and Target), home improvement stores, department stores",
     "multiplier": "5%",
     "is_base": false
    },
@@ -3174,7 +3174,7 @@
     "is_base": false
    },
    {
-    "category": "Travel: airlines, hotels, car rentals, cruises, timeshares, campgrounds, travel agencies",
+    "category": "Travel: airlines, hotels, car rentals, cruises, timeshares, campgrounds, travel agencies, discount travel sites",
     "multiplier": "3×",
     "is_base": false
    },
@@ -3232,7 +3232,7 @@
     "is_base": false
    },
    {
-    "category": "Other travel: campgrounds, timeshares, cruises, travel agencies, car rentals",
+    "category": "Other travel: campgrounds, timeshares, cruises, travel agencies, discount travel sites, car rentals",
     "multiplier": "3×",
     "is_base": false
    },

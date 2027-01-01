@@ -7,7 +7,6 @@
   "accent_color": "#37474F",
   "annual_fee": 0,
   "effective_cost": "Free, with no annual fee, but no rewards program and a high ongoing APR",
-  "official_url": "https://creditcards.chase.com/credit-building-credit-cards/slate/edge",
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": true,
@@ -24,16 +23,16 @@
   "returned_check_fee": null,
   "verdict": {
     "status": "reconsider",
-    "text": "No rewards and a high APR; Freedom Rise is the better no-fee starter card",
-    "short_tag": "No Rewards"
+    "text": "No longer offered to new applicants; rates and fees unconfirmed",
+    "short_tag": "Not offered"
   },
   "earn_rates": [],
-  "earn_note": "Slate Edge has no cash back or points program of any kind. Chase's official page now shows a flat ~29% variable APR with no 0% intro period, a change from the intro-APR/rate-reduction mechanic this card originally launched with. If you want cash back on a no-fee, no-credit-history-required Chase starter card, use Freedom Rise instead.",
+  "earn_note": "Slate Edge has no cash back or points program of any kind. When Chase last published a page for it, in November 2026, it showed a flat ~29% variable APR with no 0% intro period, a change from the intro-APR/rate-reduction mechanic this card originally launched with. Chase no longer publishes a Slate Edge page or pricing table.",
   "points": {
     "currency": "No rewards program",
     "redemption_options": [],
     "per_100k": "$0, no rewards program",
-    "note": "This card has no points or cash-back program of any kind. Chase's official page shows a flat ~29% variable APR and no longer mentions any 0% intro period or the ongoing APR-reduction mechanic this card launched with in 2021."
+    "note": "This card has no points or cash-back program of any kind. Chase's last published page for it showed a flat ~29% variable APR, with no 0% intro period and no mention of the ongoing APR-reduction mechanic this card launched with in 2021."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -50,7 +49,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar). Separately, up to $10/quarter in statement credits on non-restaurant (grocery/retail) DoorDash orders through Dec 2029.",
+      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar). While you stay enrolled, you also get $10 off at checkout on one non-restaurant (grocery/retail) DoorDash order each calendar quarter. Plan on both ending Dec 31, 2027, the date on Chase's page for Slate Edge cardmembers.",
       "tips": [
         "Cancel DashPass before the 6-month free trial ends if you don't want to start paying for it.",
         "The $10/quarter non-restaurant credit is the only ongoing recurring value here."
@@ -99,10 +98,16 @@
   },
   "timeline": [
     {
+      "date": "Jan 1, 2027",
+      "type": "neutral",
+      "badge": "Not offered",
+      "text": "Chase stopped listing Slate Edge. Its page now opens the general card list, and Chase's list of cards shows Slate in its place. Chase hasn't announced anything, and the page for existing cardmembers is still up."
+    },
+    {
       "date": "Jul 2026",
       "type": "cut",
       "badge": "Benefit cut",
-      "text": "As of this check, Chase's official page shows a flat ~29% variable APR with no 0% intro period and no mention of the automatic APR-reduction mechanic the card launched with. The card remains open to new applicants, contrary to this dataset's earlier discontinued status."
+      "text": "Chase's page showed a flat ~29% variable APR, with no 0% intro period and no mention of the automatic APR-reduction mechanic the card launched with."
     },
     {
       "date": "Jul 19, 2021",
@@ -110,5 +115,6 @@
       "badge": "Launch",
       "text": "Chase introduces Slate Edge as a no-annual-fee card built around an interest rate that could go down over time with responsible use, rather than around rewards. Launched with a 12-month 0% intro APR and a $100 statement credit for spending $500 in the first 6 months."
     }
-  ]
+  ],
+  "open_to_new_applicants": false
 }

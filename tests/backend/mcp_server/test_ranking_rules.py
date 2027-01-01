@@ -123,6 +123,7 @@ def test_exactly_the_store_only_and_closed_cards_are_marked():
     assert {c.id for c in cards if c.rewards_redeemable == "store_only"} == STORE_ONLY
     assert {c.id for c in cards if not c.open_to_new_applicants} == {
         "amex-green",
+        "chase-slate-edge",
         "citi-exxonmobil-smart-card-plus",
         "us-bank-split",
     }

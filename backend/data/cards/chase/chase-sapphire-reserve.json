@@ -13,11 +13,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.24%",
-  "balance_transfer_apr": "19.74%-28.24%",
+  "variable_apr": "19.99%-28.49%",
+  "balance_transfer_apr": "19.99%-28.49%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -178,7 +178,7 @@
         "name": "World of Hyatt",
         "type": "hotel",
         "ratio": "1:1",
-        "notes": "CSR keeps the legacy 1:1 rate even after CSP's ratio drops to 4:3 in 2026."
+        "notes": "1:1 when last confirmed. Chase's public pages don't state the ratio, so check the transfer portal before moving points."
       },
       {
         "name": "Wyndham Rewards",
@@ -226,25 +226,24 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Semi-annual credit on ~1,400 luxury hotels via The Edit by Chase Travel. Breakfast for two + $100 property credit; upgrades/late checkout are availability-only (not guaranteed like FHR).",
+      "description": "Up to $250 back on each prepaid stay of 2+ nights at the ~1,400 luxury hotels in The Edit by Chase Travel, to a maximum of $500 per calendar year. Breakfast for two + $100 property credit; upgrades/late checkout are availability-only (not guaranteed).",
       "tips": [
         "Harder to spend than FHR: two-night minimum, smaller network, and prepaid-rate-only.",
-        "Separate from the Chase Travel Hotels Credit below: different hotel list, different booking flow, don't double-count them.",
+        "The separate $250 Chase Travel Hotels Credit ended with 2026.",
         "Set the slider to how many 2-night luxe stays you'll actually prepay."
       ]
     },
     {
       "id": "chase-travel-hotels",
-      "name": "Chase Travel Hotels Credit",
-      "subtitle": "$250 · 2-night min · thru 12/31/26",
+      "name": "Chase Travel Hotels Credit (ended Dec 31, 2026)",
+      "subtitle": "2026 only",
       "max_annual": 250,
       "default_value": 0,
       "tier": "plan",
-      "removed": false,
-      "description": "Statement credit through 12/31/26 on stays of 2+ nights booked via Chase Travel at IHG, Montage, Pendry, Omni, Virgin, Minor, and Pan Pacific hotels.",
+      "removed": true,
+      "description": "Ended on December 31, 2026, and Chase lists no replacement for 2027. It was a $250 statement credit on stays of 2+ nights booked via Chase Travel at IHG, Montage, Pendry, Omni, Virgin, Minor, and Pan Pacific hotels during 2026.",
       "tips": [
-        "Distinct from The Edit Hotel Credit above: different, more mainstream hotel brands, and it expires 12/31/26 rather than running on The Edit's ongoing schedule.",
-        "Confirm on Chase's site whether this has been extended past 12/31/26 before assuming it's gone the following year."
+        "It was separate from The Edit Hotel Credit: different, more mainstream hotel brands, and for 2026 only."
       ]
     },
     {
@@ -255,7 +254,7 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "Semi-annual credit, but ONLY at ~400 'Exclusive Tables' restaurants on OpenTable across ~26 cities.",
+      "description": "Semi-annual credit, but ONLY at ~400 'Exclusive Tables' restaurants on OpenTable across ~26 cities. Chase lists the benefit through Jun 30, 2030.",
       "tips": [
         "~400 restaurants vs. Amex Resy's 10,000+. Hard to spend outside major metros or with dietary limits.",
         "Vegas was gutted to one spot in mid-2026; re-check first.",
@@ -270,7 +269,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "Semi-annual credit toward concerts and events.",
+      "description": "Semi-annual credit toward concerts and events, through Dec 31, 2027.",
       "tips": [
         "Enroll, then apply it to an event you'd attend anyway.",
         "Compare against face value; resale markups can erase the 'credit.'"
@@ -279,7 +278,7 @@
     {
       "id": "doordash-promos",
       "name": "DoorDash Promos",
-      "subtitle": "$35/mo · thru 12/31/29",
+      "subtitle": "$35/mo · through Dec 31, 2029",
       "max_annual": 420,
       "default_value": 0,
       "tier": "plan",
@@ -292,7 +291,7 @@
     {
       "id": "lyft",
       "name": "Lyft Ride Credits",
-      "subtitle": "$10/mo · thru 9/30/27",
+      "subtitle": "$10/mo · through Sep 30, 2027",
       "max_annual": 120,
       "default_value": 0,
       "tier": "niche",
@@ -324,7 +323,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "Monthly credit toward a Peloton membership, plus 10× on equipment (up to 50k pts).",
+      "description": "Monthly credit toward a Peloton membership through Dec 31, 2027, plus 10× on equipment (up to 50k pts).",
       "tips": [
         "Only meaningful if you're a subscriber."
       ]
@@ -394,17 +393,17 @@
     {
       "name": "IHG One Rewards Platinum",
       "strength": 2,
-      "note": "Modest: some upgrades and bonus points; IHG elite is among the weakest hotel tiers."
+      "note": "Modest: some upgrades and bonus points; IHG elite is among the weakest hotel tiers. Chase lists it through Dec 31, 2027."
     },
     {
       "name": "$75k spend unlocks",
       "strength": 4,
-      "note": "IHG Diamond, World of Hyatt Explorist, Southwest A-List + $500 credit, $250 Shops at Chase. Valuable, but only if you'd spend $75k anyway, and Explorist is the weakest of the four: a 20% point bonus, 2pm checkout, and non-suite upgrades."
+      "note": "IHG Diamond, World of Hyatt Explorist, a $500 Southwest Airlines credit for Chase Travel, and $250 at The Shops at Chase. Southwest A-List status is no longer part of it. Valuable, but only if you'd spend $75k anyway, and Explorist is the weakest of the four: a 20% point bonus, 2pm checkout, and non-suite upgrades."
     },
     {
       "name": "Lounge access",
       "strength": 4,
-      "note": "Chase Sapphire Lounges + Priority Pass: Priority Pass includes 2 guests free. Since Aug 15, 2026 the Sapphire Lounges have shut out Priority Pass and LoungeKey members who got their membership from a non-Chase card, which should have cut the queues. Reserve access is untouched, and the connecting-flight arrival window widens from 3 hours to 5."
+      "note": "Chase Sapphire Lounges + Priority Pass: Priority Pass includes 2 guests free. Since Aug 15, 2026 the Sapphire Lounges have shut out Priority Pass and LoungeKey members who got their membership from a non-Chase card, which should have cut the queues. Reserve access is untouched, and the connecting-flight arrival window widens from 3 hours to 5. Cardmembers departing on a Star Alliance flight also get into Air Canada Maple Leaf Lounges with one guest."
     }
   ],
   "services": [
@@ -430,7 +429,7 @@
     },
     {
       "name": "Visa Infinite travel & roadside",
-      "detail": "Travel & emergency assistance services and roadside dispatch, plus no foreign transaction fees."
+      "detail": "Travel & emergency assistance services and roadside assistance covered up to $50 per event, four times a year, plus no foreign transaction fees."
     },
     {
       "name": "DoorDash DashPass",
@@ -476,6 +475,12 @@
       "type": "future",
       "badge": "Upcoming",
       "text": "Legacy 1.5\u00a2 redemption on pre-Oct-2025 points expires; after this, only Points Boost or 1\u00a2 remain."
+    },
+    {
+      "date": "Dec 31, 2026",
+      "type": "cut",
+      "badge": "Ended",
+      "text": "The $250 Chase Travel Hotels Credit for 2+ night stays at IHG, Montage, Pendry, Omni, Virgin, Minor and Pan Pacific hotels ended with 2026, and Chase lists no replacement for 2027."
     },
     {
       "date": "Aug 15, 2026",

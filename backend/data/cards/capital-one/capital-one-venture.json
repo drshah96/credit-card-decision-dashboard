@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%, based on creditworthiness",
-  "balance_transfer_apr": "19.74%-28.74%, based on creditworthiness",
+  "variable_apr": "19.99%, 24.99% or 28.99%, based on creditworthiness",
+  "balance_transfer_apr": "19.99%, 24.99% or 28.99%, based on creditworthiness",
   "balance_transfer_fee": "$0 at the standard Transfer APR, or 4% at any promotional APR Capital One may offer",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -23,7 +23,7 @@
   "returned_payment_fee": null,
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "75,000 miles, plus $300 toward hotels and vacation rentals through Capital One Travel in your first cardholder year",
+    "bonus": "75,000 miles",
     "requirement": "after you spend $4,000 in purchases in the first 3 months from account opening",
     "estimated_value": "$1,388"
   },
@@ -36,7 +36,7 @@
     {
       "emoji": "🏨",
       "multiplier": "5×",
-      "category": "Hotels, vacation rentals & rental cars, via Capital One Travel",
+      "category": "Hotels, vacation rentals, rental cars & activities, via Capital One Travel",
       "highlight": true,
       "is_base": false
     },

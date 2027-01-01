@@ -18,11 +18,11 @@
     "months": 15
   },
   "foreign_transaction_fee": false,
-  "variable_apr": "17.74%-27.74%",
-  "balance_transfer_apr": "17.74%-27.74%",
+  "variable_apr": "17.99%-27.99%",
+  "balance_transfer_apr": "17.99%-27.99%",
   "balance_transfer_fee": "3% for the first 60 days of account opening; 5% after",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.49%",
+  "cash_advance_apr": "29.74%",
   "penalty_apr": "Up to 29.99%, based on your creditworthiness",
   "penalty_apr_trigger": "Making a late payment; applies indefinitely once triggered",
   "pay_over_time_fee": "Monthly fee up to 1.72% of the purchase amount assigned to a BofA Custom Pay Plan",
@@ -147,7 +147,7 @@
       "date": "May 26, 2026",
       "type": "neutral",
       "badge": "Program change",
-      "text": "Preferred Rewards became BofA Rewards. The tiers were renamed, existing members moved over automatically, and a 10% Member tier was added. The card bonus is now 10% Member, 25% Preferred Plus, 50% Preferred Honors and 75% Premier. Cards earning a Preferred Rewards bonus before May 1, 2026 keep that bonus for at least six months. Preferred Honors and Premier also picked up subscription credits worth up to $96 and $180 a year."
+      "text": "Preferred Rewards became BofA Rewards. The tiers were renamed, existing members moved over automatically, and a 10% Member tier was added. The card bonus is now 10% Member, 25% Preferred Plus, 50% Preferred Honors and 75% Premier. Bank of America says accounts enrolled in Preferred Rewards before May 26, 2026 may keep some card benefits longer; it hasn't said how long. Preferred Honors and Premier also picked up subscription credits worth up to $96 and $180 a year."
     }
   ]
 }

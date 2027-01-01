@@ -17,11 +17,11 @@
     "months": 15
   },
   "foreign_transaction_fee": false,
-  "variable_apr": "18.74%-28.74%, based on creditworthiness",
-  "balance_transfer_apr": "18.74%-28.74%, based on creditworthiness",
+  "variable_apr": "18.99%, 24.99% or 28.99%, based on creditworthiness",
+  "balance_transfer_apr": "18.99%, 24.99% or 28.99%, based on creditworthiness",
   "balance_transfer_fee": "$0 at the standard Transfer APR; 3% during the 0% intro period, or 4% at any other promotional APR Capital One may offer",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -264,6 +264,7 @@
   ],
   "protection_note": "Capital One's Discover network guide names VentureOne and grants the same cover as Venture: purchase security, extended warranty, price protection, trip cancellation and interruption, travel accident, baggage delay and lost luggage. No trip delay, emergency medical or cell phone cover.",
   "rental_note": "Your personal auto insurance pays first at home, and this covers the gap (deductible, loss-of-use, towing) if you decline the rental counter's own CDW. Coverage is primary when you rent outside your country of residence.",
+  "lounge_access": "none",
   "status_perks": [
     {
       "name": "Hertz Five Star",

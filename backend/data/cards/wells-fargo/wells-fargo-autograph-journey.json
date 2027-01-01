@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%, 25.74%, or 28.74% (based on creditworthiness)",
-  "balance_transfer_apr": "19.74%, 25.74%, or 28.74% (based on creditworthiness)",
+  "variable_apr": "19.99%, 25.99%, or 28.99% (based on creditworthiness)",
+  "balance_transfer_apr": "19.99%, 25.99%, or 28.99% (based on creditworthiness)",
   "balance_transfer_fee": "Introductory fee of $5 or 3% of each transfer, whichever is greater, for 120 days from account opening; up to $5 or 5% after",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.74%",
+  "cash_advance_apr": "29.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -57,7 +57,7 @@
     {
       "emoji": "🚗",
       "multiplier": "3×",
-      "category": "Other travel: campgrounds, timeshares, cruises, travel agencies, car rentals",
+      "category": "Other travel: campgrounds, timeshares, cruises, travel agencies, discount travel sites, car rentals",
       "highlight": true,
       "is_base": false
     },
@@ -69,7 +69,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "The 5x hotel and 4x airline rates are uncapped and among the highest flat rates on a $95-fee card. 'Other travel' (campgrounds, timeshares, cruises, travel agencies, car rentals) earns the 3x rate alongside restaurants, not the airline or hotel rate.",
+  "earn_note": "The 5x hotel and 4x airline rates are uncapped and among the highest flat rates on a $95-fee card. 'Other travel' (campgrounds, timeshares, cruises, travel agencies, discount travel sites, car rentals) earns the 3x rate alongside restaurants, not the airline or hotel rate.",
   "points": {
     "currency": "Wells Fargo Rewards",
     "redemption_options": [
@@ -173,9 +173,9 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "One-time $50 statement credit applied automatically the first time you use the card for an airline purchase of at least $50 in a cardmember year.",
+      "description": "One $50 statement credit each year, applied automatically the first time you use the card for an airline purchase of at least $50. The first year runs from account opening. After that, each 12-month period starts on the first day of the month after your annual fee is charged. Charter and private jet flights don't count, and the credit can take up to 60 days to post.",
       "tips": [
-        "Any airline ticket purchase of $50 or more triggers it, so it takes no planning beyond booking one flight a year on this card."
+        "Any airline purchase of $50 or more triggers it, so it takes no planning beyond booking one flight a year on this card."
       ]
     }
   ],
@@ -191,13 +191,13 @@
       "level": "strong"
     },
     {
-      "coverage": "Baggage delay/loss",
+      "coverage": "Lost baggage",
       "detail": "Up to $3,000 per trip for lost or misdirected baggage",
       "level": "good"
     },
     {
       "coverage": "Cell phone protection",
-      "detail": "Up to $1,000 per claim against damage, theft, or involuntary separation when you pay your monthly cell phone bill with this card, minus a $25 deductible, max 2 claims per 12 months",
+      "detail": "Up to $1,000 per claim against damage, theft, or involuntary separation when you pay your monthly cell phone bill with this card, minus a $25 deductible, max 2 claims and $2,000 per 12 months",
       "level": "strong"
     },
     {

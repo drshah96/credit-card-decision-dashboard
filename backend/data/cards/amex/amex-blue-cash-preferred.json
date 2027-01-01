@@ -17,11 +17,11 @@
     "months": 12
   },
   "foreign_transaction_fee": true,
-  "variable_apr": "19.74%-28.74%",
-  "balance_transfer_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
+  "balance_transfer_apr": "19.99%-28.99%",
   "balance_transfer_fee": "Either $5 or 3% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": "2.7%",
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "0% during the first 12 months from account opening, then up to 1.33% per month of each purchase or amount moved into a Plan It plan",
@@ -125,13 +125,22 @@
       "coverage": "Return protection",
       "detail": "$300/item · $1,000/yr · within 90 days, when the merchant won't take it back",
       "level": "mid"
+    },
+    {
+      "coverage": "Rental car CDW",
+      "detail": "Secondary · not available in Australia, Italy or New Zealand",
+      "level": "mid"
     }
   ],
-  "protection_note": "This is a cash-back card, not a travel card: no trip delay and no trip cancellation coverage. What it does have (extended warranty, return protection, car rental loss and damage) is a step up from the fee-free Blue Cash Everyday.",
+  "protection_note": "This is a cash-back card, not a travel card: no trip delay and no trip cancellation coverage. What it does have is extended warranty, return protection, and secondary car rental loss and damage coverage.",
   "rental_note": "Car Rental Loss and Damage Insurance is included as secondary coverage. It does not apply in Australia, Italy or New Zealand.",
   "lounge_access": "none",
   "status_perks": [],
   "services": [
+    {
+      "name": "Global Assist Hotline",
+      "detail": "24/7 emergency assistance and coordination services when you travel. You pay any costs charged by third-party providers."
+    }
   ],
   "additional_cards": {
     "title": "Additional cards",

@@ -13,11 +13,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.49%-27.74%",
-  "balance_transfer_apr": "19.49%-27.74%",
+  "variable_apr": "19.74%-27.99%",
+  "balance_transfer_apr": "19.74%-27.99%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -204,7 +204,7 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "Statement credit automatically applied to hotel accommodations booked and paid for through Chase Travel, up to $100/year.",
+      "description": "Statement credit automatically applied to hotel accommodations booked and paid for through Chase Travel, up to $100 per account anniversary year. That first $100 of hotel purchases earns no points.",
       "tips": [
         "Only counts hotel stays booked via the Chase Travel portal, not hotels booked direct or through other OTAs.",
         "Raised from $50 to $100 in the Jun 2026 refresh."
@@ -226,32 +226,32 @@
     },
     {
       "id": "apple-tv",
-      "name": "Apple TV Credit",
-      "subtitle": "12 months free \u00b7 activate by Dec 31, 2026",
+      "name": "Apple TV Credit (closed to new activations)",
+      "subtitle": "activated by Dec 31, 2026 only",
       "max_annual": 180,
       "default_value": 0,
       "tier": "plan",
-      "removed": false,
-      "description": "A complimentary 12-month Apple TV subscription (not Apple Music, unlike the Reserve's version) if activated by December 31, 2026. If you already have a paid Apple One subscription in your name, activating this benefit gets you an $8/mo discount on it instead, for 12 months.",
+      "removed": true,
+      "description": "Closed to new activations after December 31, 2026, and Chase lists no replacement. It gave a complimentary 12-month Apple TV subscription (Apple TV only, no Apple Music), or $8/mo off an existing Apple One subscription for 12 months. Cardholders who activated in time keep it for their 12 months.",
       "tips": [
-        "One-time, limited-time offer, not an ongoing annual credit like the Reserve's Apple TV+/Music benefit.",
-        "Already pay for standalone Apple TV (not Apple One)? Do not cancel it. Chase suspends the paid subscription automatically and resumes it at the then-current price when the free year ends; cancelling forfeits that.",
-        "Already have Apple One? You get the $8/mo discount automatically once you activate on Chase.com or the app with the same Apple Account, not the free standalone subscription."
+        "It was a one-time, limited-time offer, not an ongoing annual credit.",
+        "If you activated while paying for standalone Apple TV, don't cancel it. Chase suspends the paid subscription and resumes it at the then-current price when the free year ends; cancelling forfeits that.",
+        "If you activated with an Apple One subscription, you get the $8/mo discount for your 12 months, not the free standalone subscription."
       ]
     },
     {
       "id": "dashpass",
       "name": "DoorDash DashPass",
-      "subtitle": "12 mo free + $10/mo promo",
+      "subtitle": "complimentary + $10/mo promo",
       "max_annual": 120,
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Complimentary DashPass membership for 12 months ($0 delivery fees), plus $10 off at checkout each calendar month on one qualifying non-restaurant (grocery/retail) DoorDash order. Activate by Dec 31, 2029; the promo runs through the same date. This figure counts the discount, not the membership.",
+      "description": "Complimentary DashPass membership ($0 delivery fees) from activation until Dec 31, 2029, or for 12 months if that is longer, plus $10 off at checkout each calendar month on one qualifying non-restaurant (grocery/retail) DoorDash order. Activate by Dec 31, 2029; the promo runs through the same date. This figure counts the discount, not the membership.",
       "tips": [
         "Activate DashPass through the Chase app before the deadline; it doesn't turn on automatically.",
         "The $10/mo grocery credit is use-it-or-lose-it each month.",
-        "DashPass reverts to a paid membership after 12 months unless you cancel it."
+        "Activating late doesn't cut it short: the membership runs to Dec 31, 2029 or 12 months from activation, whichever is later."
       ]
     }
   ],
@@ -268,7 +268,7 @@
     },
     {
       "coverage": "Trip delay",
-      "detail": "$500/person \u00b7 after 12 hrs",
+      "detail": "$500/person \u00b7 after 12 hrs or an overnight stay",
       "level": "mid"
     },
     {
@@ -360,6 +360,12 @@
   },
   "timeline": [
     {
+      "date": "Dec 31, 2026",
+      "type": "cut",
+      "badge": "Benefit cut",
+      "text": "The Apple TV offer closed to new activations. Cardholders who activated by the deadline keep their 12 months."
+    },
+    {
       "date": "Oct 1, 2026",
       "type": "cut",
       "badge": "Benefit cut",
@@ -369,7 +375,7 @@
       "date": "Jun 15, 2026",
       "type": "add",
       "badge": "Refresh",
-      "text": "3x expanded to gas, EV charging, and vacation rentals; hotel credit doubled to $100; Global Entry credit and Apple TV benefit added; new cardholders get a reduced 4:3 Hyatt transfer ratio."
+      "text": "3x expanded to gas, EV charging, and vacation rentals; hotel credit doubled to $100; Global Entry credit and Apple TV benefit added; new cardholders get a reduced 4:3 Hyatt transfer ratio. The 10% anniversary points bonus was discontinued, with earlier cardholders earning it on purchases through Oct 1, 2026."
     },
     {
       "date": "Jun 23, 2025",

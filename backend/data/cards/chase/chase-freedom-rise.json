@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": true,
-  "variable_apr": "18.49%-27.99%",
-  "balance_transfer_apr": "18.49%-27.99%",
-  "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
+  "variable_apr": "18.74%-28.24%",
+  "balance_transfer_apr": "18.74%-28.24%",
+  "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater. Chase says this account may not be eligible for balance transfers",
   "foreign_transaction_fee_rate": "3%",
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -47,7 +47,7 @@
       }
     ],
     "per_100k": "$1,000",
-    "note": "Technically Ultimate Rewards points, worth a flat 1\u00a2 each with no minimum redemption threshold. Cash back doesn't expire as long as the account stays open. No transfer value; this card is designed purely as a credit-building tool, not a points play."
+    "note": "Technically Ultimate Rewards points, worth a flat 1\u00a2 each. Cash back doesn't expire as long as the account stays open. Points can move to another Ultimate Rewards card of yours or of one household member, but this card has no transfer value of its own; it is designed purely as a credit-building tool, not a points play."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -78,7 +78,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar). Separately, up to $10/quarter in statement credits on non-restaurant (grocery/retail) DoorDash orders through Dec 2029.",
+      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar), which has to be activated for the first time by Dec 31, 2029. While you stay enrolled in DashPass, you also get $10 off at checkout on one non-restaurant (grocery/retail) DoorDash order each calendar quarter, through Dec 31, 2029. The discount doesn't roll over, and you have to pay with this card.",
       "tips": [
         "Cancel DashPass before the 6-month free trial ends if you don't want to start paying for it.",
         "The $10/quarter non-restaurant credit is the only ongoing recurring value here."
