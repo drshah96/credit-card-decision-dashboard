@@ -5,17 +5,13 @@ import {
   allRouteMeta,
   cardRouteMeta,
   CARDS_AUDITED,
-  CARDS_LAST_AUDITED,
   issuerRouteMeta,
-  LAST_AUDITED,
   maxCreditValue,
   pageTitle,
   STATIC_ROUTE_META,
   SEO_ISSUERS,
-  TERMS_AS_OF,
 } from "@/utils/routeMeta.js";
 import { ISSUERS } from "@/utils/cardTaxonomy";
-import { MAX_AGE_DAYS, termsAgeDays } from "../../scripts/check-terms-freshness.mjs";
 
 const CARDS_DIR = join(__dirname, "..", "..", "..", "backend", "data", "cards");
 
@@ -111,37 +107,7 @@ describe("routeMeta", () => {
   });
 });
 
-describe("TERMS_AS_OF", () => {
-  // Age is checked weekly by terms-freshness.yml, not here: the calendar alone must not fail CI.
-  it("is a month and year the freshness reminder can read", () => {
-    expect(termsAgeDays(TERMS_AS_OF, new Date("2026-11-06"))).not.toBeNaN();
-  });
-
-  it("measures age from the first of the month", () => {
-    expect(termsAgeDays("September 2026", new Date("2026-09-11T12:00:00Z"))).toBe(10);
-  });
-
-  it("rejects a value that is not a month and year", () => {
-    expect(() => termsAgeDays("soon")).toThrow(/month and year/);
-  });
-
-  it("marks the reminder threshold at about two months", () => {
-    expect(MAX_AGE_DAYS).toBe(75);
-  });
-});
-
-describe("LAST_AUDITED / CARDS_AUDITED", () => {
-  // The footer's audit-trail line names a date and a card count. Both are
-  // hand-maintained, so these lock them to reality the same way TERMS_AS_OF is
-  // locked to the clock.
-  //
-  // The count is pinned to the card-file count, which is only honest because
-  // the footer states the count and the date as separate claims. While they
-  // shared one sentence, this pin actively caused the lie it looks like it
-  // prevents: adding a card raised the count, and the sentence then asserted
-  // the new card had been re-verified on a date that predated it. If that copy
-  // is ever recombined, this pin has to become "cards the audit covered" and
-  // stop deriving from the file count.
+describe("CARDS_AUDITED", () => {
   const countCardFiles = () =>
     readdirSync(CARDS_DIR, { withFileTypes: true })
       .filter((issuer) => issuer.isDirectory() && issuer.name !== "staging")
@@ -154,19 +120,6 @@ describe("LAST_AUDITED / CARDS_AUDITED", () => {
 
   it("counts every card in the catalogue", () => {
     expect(CARDS_AUDITED).toBe(countCardFiles());
-  });
-
-  it("never claims the re-check covered more cards than exist", () => {
-    expect(CARDS_LAST_AUDITED).toBeGreaterThan(0);
-    expect(CARDS_LAST_AUDITED).toBeLessThanOrEqual(countCardFiles());
-  });
-
-  it("is a parseable date that is not in the future", () => {
-    const parsed = new Date(LAST_AUDITED);
-    expect(Number.isNaN(parsed.getTime())).toBe(false);
-    // Date-only strings parse as UTC midnight; allow a day of slack so a
-    // late-in-the-day audit in a behind-UTC timezone doesn't read as future.
-    expect(parsed.getTime() - Date.now()).toBeLessThan(86_400_000);
   });
 });
 

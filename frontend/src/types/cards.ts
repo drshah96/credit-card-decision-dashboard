@@ -205,6 +205,10 @@ export interface TimelineEvent {
 
 /** Returned by GET /api/cards/:id */
 export interface Card extends CardBase {
+  /** ISO day the card was last checked against issuer documents. Null when no
+   * check covers its current facts. Optional because the site can deploy a
+   * minute before the API does. */
+  last_checked_on?: string | null;
   official_url?: string | null;
   earn_rates: EarnRate[];
   earn_note: string;

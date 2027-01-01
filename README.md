@@ -19,10 +19,11 @@ plainly rather than padding the list.
 
 Every card in the catalog is hand-authored as JSON, sourced from the issuer's own
 cardmember agreement and pricing terms rather than from aggregators, and reviewed
-in git like code. 108 of the 109 cards were re-checked against issuer terms in
-November 2026. The other one, U.S. Bank Split, is no longer offered on
-usbank.com and its terms page is gone, so its rates and fees couldn't be
-re-checked.
+in git like code. 108 of the 109 cards were re-checked against issuer terms on
+December 31, 2026 and January 1, 2027. The other one, the American Express Green
+Card, is closed to new applicants and Amex no longer publishes its terms, so it
+keeps its check from November 2026. U.S. Bank Split is also no longer offered,
+so its rates and fees couldn't be confirmed.
 
 ### The four main pages
 

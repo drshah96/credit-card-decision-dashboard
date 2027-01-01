@@ -1472,7 +1472,8 @@ holds. Publishing "realistic" here would be false, and field names are one-way.
   branch, covers admins and blocks force pushes (read from the GitHub API on 2026-11-06), so
   `checksPass` would only repeat a check that already passed.
 - **`TERMS_AS_OF` age left CI.** A date passing 75 days failed the required `frontend` check
-  with no code change. `terms-freshness.yml` now opens an issue weekly instead.
+  with no code change. `terms-freshness.yml` opened an issue weekly instead, until 2027-01-01,
+  when each card's page began showing its own check date and the sitewide one was removed.
 
 **A15. Rankings use a best case, so the wording says so.** `best_cpp` is the value of the
 redemption option flagged as best, and the methodology page calls it the "best realistic
