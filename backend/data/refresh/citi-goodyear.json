@@ -1,18 +1,22 @@
 {
   "card_id": "citi-goodyear",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "39baae6b5e58a9d03c81abdbda98d135fd787c64573984541e69aada83d41346",
+    "facts_sha256": "2d70f2131f13f72333def2a2f112d67615b0c66d5f96ce4a69b9d5713b01c7a8",
     "documents": [
       {
         "kind": "rates_and_fees",
-        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./GY_Addendum_57_0126_vf-441670.pdf"
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./GY_Addendum_57_0126_vf-256090.pdf"
       },
       {
-        "kind": "product_page",
-        "url": "https://www.citi.com/credit-cards/goodyear-credit-cards"
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Goodyear_Just_Tires_Online_CMA_0625_vf-256090.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://citi.com/credit-cards/compare-credit-cards/CMA-PIT"
       },
       {
         "kind": "product_page",
@@ -20,8 +24,13 @@
       }
     ],
     "not_checked": [
-      "additional_cards"
+      "rates_and_fees",
+      "insurance",
+      "insurance_limits",
+      "perks",
+      "earn_rates",
+      "redemption"
     ],
-    "note": "First check, 2026-11-13, against Citi's filed pricing table and Citi's product pages, pricing as of 9/22/2026. Current APRs are Citi's filed margin plus the 7.00% Prime Rate (Federal Reserve H.15). Not checked: authorized-user terms."
+    "note": "Checked on 2027-01-01 against the CFPB-filed pricing table and agreement and Citi's card lists. Citi's product page for this card now returns page not found and its retail list omits the card, while its recent-agreements page still names it, so whether it takes applications is unconfirmed. The APR is worked out from the filed margin at 7.25% prime. Benefits and financing terms could not be read."
   }
 }

@@ -1,16 +1,36 @@
 {
   "card_id": "citi-aadvantage-mileup",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "f0e5d1bcb007f3f3bed393d1d5222d1e86e4b743fb56a7c91c85d5cf03d98d33",
-    "documents": [],
+    "facts_sha256": "91cf06418901421fcab571b47a3c8a85e7d5a14763905f26c50ff88bd270e925",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card/additional-information"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./American_Airlines_AAdvantage_Mileup_Pricing_and_Information_Table-256186.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://creditcards.aa.com/mileupterms/"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.aa.com/credit-cards/citi-mileup-card-american-airlines-direct/"
+      }
+    ],
     "not_checked": [
-      "redemption",
-      "transfer_partners",
+      "insurance",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages, Citi benefit documents and American Airlines pages. Not checked: redemption values, transfer partners, and insurance dollar limits. Citi fills in its rates in the browser, so they were read from Citi pages through a text renderer and matched to Citi documents."
+    "note": "Checked on 2027-01-01 against Citi's product page and its additional-information page, the CFPB-filed pricing table and agreement, American's card terms and product page, and the AAdvantage program terms. Not checked: insurance, because no Guide to Benefits for this card could be found. The pages list none, which is not proof that there is none."
   }
 }

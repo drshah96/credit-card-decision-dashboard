@@ -1,15 +1,44 @@
 {
   "card_id": "amex-delta-skymiles-blue",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "3b238e2ac81c6f7180bf8cfe6db890b3ddc23d04255265dec2c1001a5f85474e",
-    "documents": [],
+    "facts_sha256": "7a5722f4d5f6f10c6107c19631da0786f08a39b684e60ff8c01c3ad1a1f5094c",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://www.americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/dal/blue-delta-skymiles-credit-card/ep-dal-42953?print=false"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/delta-skymiles-blue-09-30-2026.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/deltablue/uncover-your-benefits"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/car-rental-loss-and-damage-insurance-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/purchase-protection-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/extended-warranty-terms.html"
+      }
+    ],
     "not_checked": [
       "transfer_partners",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners and insurance dollar limits."
+    "note": "Checked on 2027-01-01 against Amex's application disclosure for this card (APRs accurate as of 01/01/27), the Card Member Agreement as of 09/30/2026, Amex's benefit page and policy pages, and Delta's card page. Not checked: whether rental cover is secondary and the extended warranty's 5-year condition, which the policy pages do not state, and transfers into SkyMiles."
   }
 }

@@ -1,15 +1,40 @@
 {
   "card_id": "chase-united-quest",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:485c9af69a5d2d6dc41fc2d8c41dcaee7944ecd5",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "14e5cde507b6822d63bb89175748e84dd4161381e3a1331bdaaaff4c004be838",
-    "documents": [],
-    "not_checked": [
-      "redemption",
-      "transfer_partners"
+    "facts_sha256": "c2f581544c60062299efa0a72a953d334df220f991b64e8edba428af7a782f63",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65756.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/offerdetails/emob/united"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0278_Web.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/united/united-quest-card/travel-benefits"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/united/united-quest-card/travel-protection"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: redemption values and transfer partners."
+    "not_checked": [
+      "insurance_limits",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the product page, the United offer details page, the Rewards Program Agreement dated 01/09/2026 and Chase's benefit and protection pages for this card. Not checked: the insurance limits that only a Guide to Benefits would give, which is not linked, roadside assistance, and the authorized user fee."
   }
 }

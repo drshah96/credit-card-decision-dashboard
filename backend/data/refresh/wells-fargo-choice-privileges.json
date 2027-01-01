@@ -1,14 +1,32 @@
 {
   "card_id": "wells-fargo-choice-privileges",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "6aaab32e53be1f6f6a563e755b161a2318bf3119371cec475bb83cc88c8df583",
-    "documents": [],
+    "facts_sha256": "edb85510cb1cdbed4ce4a6c18ac89a72af6a44d1f50884b8db8c51b6e2f7df56",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.wellsfargo.com/choice-hotel-privileges-mastercard/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/choice/terms/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.wellsfargo.com/credit-cards/agreements/choice-agreement/"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/choice/guide-to-benefits/"
+      }
+    ],
     "not_checked": [
+      "redemption",
       "transfer_partners"
     ],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits. Not checked: transfer partners."
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% prime as of 01/01/2027), the product page, the agreement as of August 4, 2026 and the Guide to Benefits in effect 09/01/2026. Not checked: how Choice Privileges points redeem and whether they transfer to airlines, because choicehotels.com refuses automated reads."
   }
 }

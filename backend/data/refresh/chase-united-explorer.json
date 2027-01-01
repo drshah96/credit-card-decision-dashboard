@@ -1,15 +1,41 @@
 {
   "card_id": "chase-united-explorer",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:485c9af69a5d2d6dc41fc2d8c41dcaee7944ecd5",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "358115e3f2f6c7bb6c005b579ae17a1917155682e1b32b24a6b1163d14663331",
-    "documents": [],
-    "not_checked": [
-      "redemption",
-      "transfer_partners"
+    "facts_sha256": "376c3df92d4a9972b1ad675705de252e22e3e7ffe0a0da785e8c624be4b95a9b",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63218.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/offerdetails/emob/united"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0480_Web.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/united/united-explorer-card/travel-protection"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.united.com/en/us/fly/mileageplus/premier/qualify.html"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: redemption values and transfer partners."
+    "not_checked": [
+      "transfer_partners",
+      "insurance_limits",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the product page, the United offer details page, the Rewards Program Agreement dated 01/09/2026, Chase's benefit and protection pages and United's Premier page. Not checked: transfers in, the insurance limits a Guide to Benefits would give, roadside assistance, and the authorized user fee."
   }
 }

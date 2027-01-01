@@ -1,14 +1,45 @@
 {
   "card_id": "amex-delta-skymiles-reserve",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "8f45cdb40ed43d897591b2036028825aab24b08be7f768001d69856c55e8a6f0",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "20f63acc223a40d9cb12bf20e10d511f83c12f6fb3cfed13c69a46cef9a4eb51",
+    "documents": [
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/delta-reserve-09-30-2026.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/deltareserve/uncover-your-benefits"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/trip-delay.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/trip-cancellation-terms.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.delta.com/us/en/delta-sky-club/access"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners. Rental coverage and some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "not_checked": [
+      "redemption",
+      "transfer_partners",
+      "insurance_limits"
+    ],
+    "note": "Checked on 2027-01-01 against the Card Member Agreement as of 09/30/2026, Amex's benefit pages, policies and product page, and Delta's Sky Club and card pages. APRs are worked out from the agreement's margins at 7.25% prime, not read. Not checked: point values, and the rental and baggage coverage limits, whose policy pages list the card but give no figures."
   }
 }

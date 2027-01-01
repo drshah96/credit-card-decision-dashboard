@@ -1,14 +1,41 @@
 {
   "card_id": "amex-delta-skymiles-platinum",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "5f2cc2fc1e9f857effd0c51d39eec351f38723ec4729579c0c6cbe7a44dfa879",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "35d29bb3501ebb45ea4d61a891d758cf43b60cf47fc5dd6457a21c6dd2f1d98d",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://www.americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/dal/platinum-delta-skymiles-credit-card/ep-dal-50977?print=false"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/delta-skymiles-platinum-09-30-2026.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/deltaplatinum/uncover-your-benefits"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/trip-delay.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/baggage-insurance-plan-terms.html"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners. Some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "not_checked": [
+      "insurance_limits",
+      "transfer_partners",
+      "redemption"
+    ],
+    "note": "Checked on 2027-01-01 against Amex's application disclosure for this card (APRs accurate as of 01/01/27), the Card Member Agreement as of 09/30/2026, Amex's benefit and policy pages, Delta's card page and Capital One's partner list. Not checked: the baggage and purchase protection limits, which Amex does not publish, the Membership Rewards transfer ratio, and point values."
   }
 }

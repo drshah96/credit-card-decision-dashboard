@@ -1,14 +1,38 @@
 {
   "card_id": "wells-fargo-choice-privileges-select",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "f2b2f5d860194777843e932e3c6c5b8c4168c5510b114d1302f9235486495462",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "cc9f7f3af43ac6c07b551e83cf402548bc659658a7178fddb5b998c347345802",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.wellsfargo.com/choice-hotels-privileges-select-mastercard/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/choice-select/terms/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.wellsfargo.com/credit-cards/agreements/choice-select-agreement/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.wellsfargo.com/credit-cards/documents/choice-select-terms/?subproduct_code=CE&tabularIndicator=N"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/documents/choice-select-benefits/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits. Not checked: transfer partners."
+    "not_checked": [
+      "redemption",
+      "transfer_partners",
+      "additional_cards",
+      "perks"
+    ],
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% prime as of 01/01/2027), the product page, the agreement, the rewards terms and the Guide to Benefits. Wells Fargo's own pages disagree on the Elite Qualifying Nights: 20 each calendar year, or 10 at opening and 10 each January 1. Not checked: redemption and airline transfers, on choicehotels.com, which refuses automated reads."
   }
 }

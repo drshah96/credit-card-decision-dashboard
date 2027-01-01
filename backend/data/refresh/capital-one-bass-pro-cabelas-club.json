@@ -1,31 +1,11 @@
 {
   "card_id": "capital-one-bass-pro-cabelas-club",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "68ea354f7ae1285dec0f0828dc659a250bf793e65010408c30bfc18abafc5324",
+    "facts_sha256": "2c040d4a41ab8e5003a3451e7d74ea9444e72d7d21285f438529107d52e073a6",
     "documents": [
-      {
-        "kind": "cardmember_agreement",
-        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-bass-pro-shops-club-cards-in-capital-one-n.a.pdf"
-      },
-      {
-        "kind": "cardmember_agreement",
-        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-cabelas-club-cards-in-capital-one-n.a.pdf"
-      },
-      {
-        "kind": "guide_to_benefits",
-        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/world-mastercard-for-cabelas-club-2021.pdf"
-      },
-      {
-        "kind": "guide_to_benefits",
-        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/world-enhanced-mastercard-for-cabelas-and-bass-pro-shops-pro-club-2021.pdf"
-      },
-      {
-        "kind": "guide_to_benefits",
-        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/world-elite-mastercard-for-cabelas-and-bass-pro-shops-pro-club-2021.pdf"
-      },
       {
         "kind": "product_page",
         "url": "https://www.capitalone.com/credit-cards/bass-pro-shops/"
@@ -33,13 +13,25 @@
       {
         "kind": "product_page",
         "url": "https://www.capitalone.com/credit-cards/cabelas/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-bass-pro-shops-club-cards-in-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/world-mastercard-for-cabelas-club-2021.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://help.basspro.com/club-mastercard-outdoor-rewards-loyalty-programs-5a99132c/howwhere-can-i-earn-club-points-48d67daf"
       }
     ],
     "not_checked": [
-      "earn_rates",
       "redemption",
-      "additional_cards"
+      "additional_cards",
+      "perks"
     ],
-    "note": "First check, 2026-11-13, against both Q3 2026 agreements, all three Guides to Benefits and the product pages. Not checked: the 1% base rate, tier rules and point value (basspro.com blocks fetches), and authorized-user terms."
+    "note": "Checked on 2027-01-01 against Capital One's two product pages, the agreement as of September 30, 2026, whose printed APRs these are, the Guides to Benefits and Bass Pro's help pages. The agreement resets rates from the December 25 prime for January billing periods, so expect a quarter point more. Not checked: the CLUB tier rules and point value, on pages that block automated reads."
   }
 }

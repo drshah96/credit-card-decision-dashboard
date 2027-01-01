@@ -1,15 +1,44 @@
 {
   "card_id": "amex-hilton-honors-aspire",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "23355d1ecdf971644605d972ad2ee327a34bbac16de0e5d0481e93424b7704ae",
-    "documents": [],
-    "not_checked": [
-      "redemption",
-      "transfer_partners"
+    "facts_sha256": "ddafc5b64b9c1054fce1826889611bb630724d9640169361309b091c954b374a",
+    "documents": [
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/hilton-honors-american-express-aspire-card-09-30-2026.pdf"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://www.americanexpress.com/us/credit-cards/card-application/apply/member/terms/hilton-honors-aspire-credit-card/36182-11-0"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/hiltonaspire/travel-benefits"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/trip-delay.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/cell-phone-protection.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.hilton.com/en/hilton-honors/member-benefits/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: redemption values and transfer partners. Some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "not_checked": [
+      "transfer_partners",
+      "insurance_limits"
+    ],
+    "note": "Checked on 2027-01-01 against Amex's terms page for existing Card Members (APRs accurate as of 01/01/27), the Card Member Agreement as of 09/30/2026, the product page, Amex's benefit pages and policies, and Hilton's benefits page. Not checked: Hilton's airline transfer ratios, which Hilton does not publish, and the rental coverage day limit."
   }
 }

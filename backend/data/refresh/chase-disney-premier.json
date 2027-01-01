@@ -1,15 +1,39 @@
 {
   "card_id": "chase-disney-premier",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "0472a8078704e4b6e0808d7740204496dde7d3e4400541e9bcce6904d946e051",
-    "documents": [],
+    "facts_sha256": "c4cf8d79ed2efaa194bda02b2cac4066cf0c1cae076dd9776d3f8a28c6a8b904",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/rewards-credit-cards/disney/premier"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC63172.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPC0044_0474_0553.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11359_v2.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://disneyrewards.com/parks-and-vacations/vacation-financing/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.disneyrewards.com/parkperks"
+      }
+    ],
     "not_checked": [
-      "transfer_partners",
       "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: transfer partners and authorized-user terms."
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the product page, the Disney Rewards terms dated 05/22/2026, the Guide to Benefits effective 10/01/24 and Disney's financing and park perks pages. Not checked: the authorized user fee and protections. The dining discount's 'most days' wording appears on no page read."
   }
 }

@@ -1,11 +1,19 @@
 {
   "card_id": "capital-one-key-rewards",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "66b77faa6b123b2fe88404a561a28d81ef81cfd60cab764b1db5f4d6196a2cdd",
+    "facts_sha256": "c75af9b36329d9aebeed8521deb6f769859c079ef0b0aebb464684e7b0370fe6",
     "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/thekeyrewards/"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/williams-sonoma/"
+      },
       {
         "kind": "cardmember_agreement",
         "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-key-rewards-visa-in-capital-one-n.a.pdf"
@@ -16,14 +24,13 @@
       },
       {
         "kind": "product_page",
-        "url": "https://www.capitalone.com/credit-cards/thekeyrewards/"
+        "url": "https://www.williams-sonoma.com/m/pages/the-key-rewards/"
       }
     ],
     "not_checked": [
       "redemption",
-      "transfer_partners",
-      "additional_cards"
+      "transfer_partners"
     ],
-    "note": "First check, 2026-11-13, against the card's Q3 2026 agreement, its Guide to Benefits and the product page, which shows the current 29.49% APR. Not checked: certificate terms (Williams-Sonoma sites block fetches), transfer options and authorized-user terms."
+    "note": "Checked on 2027-01-01 against Capital One's product pages, Williams Sonoma's card page, which prints 29.49% as of 11/1/26, the agreement as of 9/30/2026 and the Guide to Benefits. The rate resets from the December 25 prime for billing cycles ending in February 2027, so expect 29.74% then. Not checked: the certificate size, its expiry and where rewards redeem, on a terms page that blocks reads."
   }
 }
