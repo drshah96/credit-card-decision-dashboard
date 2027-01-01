@@ -142,23 +142,22 @@ def test_earlier_dates_never_shorten_a_check():
 @pytest.mark.parametrize(
     ("card_id", "verified", "due"),
     [
-        # The rotating quarter ends on the same day the card's 90 days do.
+        # The rotating quarter ends on March 31. An end date is never moved to the 1st.
         ("chase-freedom-flex", "2026-12-31", "2027-03-31"),
-        # A fee or a $100 credit: 30 days.
-        ("chase-ihg-one-rewards-premier", "2026-12-31", "2027-01-30"),
-        ("chase-ihg-one-rewards-traveler", "2026-12-31", "2027-01-30"),
-        ("amex-platinum", "2026-12-31", "2027-01-30"),
-        ("bilt-obsidian", "2026-12-31", "2027-01-30"),
-        ("bilt-palladium", "2026-12-31", "2027-01-30"),
-        ("amex-gold", "2027-01-01", "2027-01-31"),
-        ("chase-sapphire-reserve", "2027-01-01", "2027-01-31"),
-        # No fee, but an intro APR or a small credit: 90 days.
-        ("us-bank-altitude-connect", "2027-01-01", "2027-04-01"),
-        # Neither: 180 days.
-        ("us-bank-split", "2027-01-01", "2027-06-30"),
-        ("bilt-blue", "2026-12-31", "2027-06-29"),
-        # The quarter ends one day before this card's 90 days.
         ("discover-it-cash-back", "2027-01-01", "2027-03-31"),
+        # A fee or a $100 credit: 30 days, then the first of the month.
+        ("chase-ihg-one-rewards-premier", "2026-12-31", "2027-02-01"),
+        ("chase-ihg-one-rewards-traveler", "2026-12-31", "2027-02-01"),
+        ("amex-platinum", "2026-12-31", "2027-02-01"),
+        ("bilt-obsidian", "2026-12-31", "2027-02-01"),
+        ("bilt-palladium", "2026-12-31", "2027-02-01"),
+        ("amex-gold", "2027-01-01", "2027-02-01"),
+        ("chase-sapphire-reserve", "2027-01-01", "2027-02-01"),
+        # No fee, but an intro APR or a small credit: 90 days, which lands on a 1st already.
+        ("us-bank-altitude-connect", "2027-01-01", "2027-04-01"),
+        # Neither: 180 days, then the first of the month.
+        ("us-bank-split", "2027-01-01", "2027-07-01"),
+        ("bilt-blue", "2026-12-31", "2027-07-01"),
         # A financing offer "valid through May 1, 2027" cuts 180 days short.
         ("citi-wayfair", "2027-01-01", "2027-05-01"),
     ],
@@ -187,7 +186,7 @@ async def test_review_overdue_is_worked_out_per_request(snapshot, monkeypatch, t
     assert flex["provenance"]["review_due_on"] == "2027-03-31"
     assert flex["provenance"]["review_overdue"] is overdue
     assert found["cards"][0]["provenance"]["review_overdue"] is overdue
-    assert plain["provenance"]["review_due_on"] == "2027-06-30"
+    assert plain["provenance"]["review_due_on"] == "2027-07-01"
     assert plain["provenance"]["review_overdue"] is False
 
 

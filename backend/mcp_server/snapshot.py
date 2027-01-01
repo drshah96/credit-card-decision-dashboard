@@ -5,7 +5,7 @@ import json
 import re
 from collections.abc import Mapping
 from dataclasses import dataclass
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 from backend.mcp_server import contract
@@ -115,11 +115,21 @@ def review_interval_days(card: Card) -> int:
     return contract.REVIEW_DAYS_OTHERWISE
 
 
+def first_of_month_on_or_after(day: date) -> date:
+    """The day itself if it is a 1st, otherwise the 1st of the next month. Review dates then line
+    up: a check on Dec 31 and one on Jan 1 both come due on Feb 1, not on Jan 30 and Jan 31."""
+    if day.day == 1:
+        return day
+    return date(day.year + (day.month == 12), day.month % 12 + 1, 1)
+
+
 def review_due_on(state: VerificationState, card: Card):
-    """The card's review interval after the check, or sooner if a term in its served text ends
-    first."""
+    """The first of the month once the card's review interval has run out, or sooner if a term in
+    its served text ends first. An end date is never moved later: the check can't vouch for a
+    term after it ends."""
     if state.last_verified_ok_at is None:
         return None
-    due = state.last_verified_ok_at + timedelta(days=review_interval_days(card))
+    interval = timedelta(days=review_interval_days(card))
+    due = first_of_month_on_or_after(state.last_verified_ok_at + interval)
     ends = earliest_end(card, state.last_verified_ok_at)
     return min(due, ends) if ends is not None else due

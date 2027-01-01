@@ -43,7 +43,7 @@ async def test_output_validates_against_its_published_schema(snapshot, tool, arg
     data = structured(result)
     jsonschema.validate(data, published[tool].output_schema)
     assert text_of(result) == json.dumps(data, separators=(",", ":"), ensure_ascii=False)
-    assert data["meta"]["contract_version"] == "1.3.0"
+    assert data["meta"]["contract_version"] == "1.3.1"
     assert data["meta"]["catalog_digest"] == snapshot.digest
     assert data["meta"]["disclaimer"]
 
@@ -192,7 +192,7 @@ async def test_list_tools_expose_the_gaps_that_a_status_alone_would_hide(snapsho
     ):
         assert provenance["verification_status"] == "partially_verified"
         assert provenance["not_checked"] == ["transfer_partners", "insurance_limits"]
-        assert provenance["review_due_on"] == "2027-03-31"
+        assert provenance["review_due_on"] == "2027-04-01"
 
 
 async def test_a_card_with_no_recorded_check_is_not_verified(unverified_snapshot):
@@ -412,6 +412,6 @@ async def test_amex_greens_closure_is_backed_by_the_owners_dated_check(snapshot)
     provenance = green["provenance"]
     assert provenance["verification_status"] == "partially_verified"
     assert provenance["verified_on"] == "2026-11-08"
-    assert provenance["review_due_on"] == "2027-05-07"
+    assert provenance["review_due_on"] == "2027-06-01"
     assert "confirmed in a browser" in provenance["note"]
     assert provenance["evidence_url"].endswith("/commit/8025eabaa8e639abc9c20e96ee7d0c37f5ad2f8a")
