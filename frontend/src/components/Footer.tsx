@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { CARDS_AUDITED, CARDS_LAST_AUDITED, LAST_AUDITED, TERMS_AS_OF } from "../utils/routeMeta";
+import { CARDS_AUDITED } from "../utils/routeMeta";
 
 export function Footer() {
   return (
@@ -14,23 +14,15 @@ export function Footer() {
           textAlign: "center",
         }}
       >
-        Card terms, fees, and credits shown here reflect issuer offers as of {TERMS_AS_OF}, but
-        banks change pricing, credits, and benefits without notice. Always confirm current
+        Banks change pricing, credits, and benefits without notice. Always confirm current
         terms on the issuer's official site before applying. This dashboard is for
         informational purposes only and isn't financial advice.
-        {/* Separate from TERMS_AS_OF above on purpose: that line is the freshness
-            disclaimer about the offers, this one is the audit trail. Readers asking
-            "when did someone actually check this?" want a date, not a month.
-
-            Two sentences rather than one, because a single sentence spending both
-            values claimed every card in the catalogue had been re-verified on that
-            date. CARDS_AUDITED is pinned to the card-file count, so adding a card
-            silently backdated its verification. The count and the date are true
-            independently; together they were not. */}
+        {/* No date here on purpose. A sitewide one was kept by hand, went stale
+            after a refresh, and could never be true of every card. Each card's
+            page shows its own, read from its check record. */}
         <div style={{ marginTop: 10 }}>
-          All {CARDS_AUDITED} cards here are sourced from the issuer's own terms. The last
-          issuer-by-issuer re-check finished {LAST_AUDITED} and covered {CARDS_LAST_AUDITED} of
-          them.
+          All {CARDS_AUDITED} cards here are sourced from the issuer's own terms. Each card's page
+          shows when it was last checked.
         </div>
         {/* Framed as "spotted something wrong" rather than a generic "contact us":
             the corrections this invites are the ones worth having on a site whose
