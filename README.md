@@ -194,9 +194,12 @@ The answers are built so an agent can't mistake a gap for a fact:
   checked against issuer documents, and the areas that check could not confirm. A
   card with no recorded check says `not_verified` rather than borrowing a date.
 - **A check expires on time:** each card has a date after which its check
-  shouldn't be relied on. That's 180 days after the check, or sooner if a rate or
-  credit in the card's data ends or changes first, such as a quarterly category.
-  Once that date passes, the card is flagged `review_overdue`.
+  shouldn't be relied on. That's 30 days after the check for a card with an annual
+  fee or a credit worth $100 or more a year, 90 days for a no-fee card with an
+  intro APR or a smaller credit, and 180 days for the rest, including any card
+  closed to new applicants. It comes sooner if a
+  rate or credit in the card's data ends or changes first, such as a quarterly
+  category. Once that date passes, the card is flagged `review_overdue`.
 - **Unknown is never "none":** a rate or fee missing from the catalog comes back as
   `not_recorded`, not as a blank an agent could read as zero.
 - **It says when a card can't be got or spent:** `open_to_new_applicants` is
