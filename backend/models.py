@@ -1,3 +1,4 @@
+from datetime import date
 from typing import Literal
 
 from pydantic import BaseModel, Field, model_validator
@@ -250,6 +251,14 @@ class Card(BaseModel):
     # daily or weekly, so it's never served: excluded here so no API response can
     # carry it, and not on the site or the MCP server. None = not yet audited.
     welcome_bonus: WelcomeBonus | None = Field(default=None, exclude=True)
+
+
+class CardDetail(Card):
+    """What the card endpoints return. The date lives in backend/data/refresh, not in a card file
+    or the database, so it stays off Card, which both of those are read through."""
+
+    # None when no check is recorded, or when the card's facts changed after the last one.
+    last_checked_on: date | None = None
 
 
 class EarnCategorySummary(BaseModel):

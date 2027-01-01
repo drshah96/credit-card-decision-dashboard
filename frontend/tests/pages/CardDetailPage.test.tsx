@@ -216,6 +216,19 @@ beforeEach(() => {
 
 describe("CardDetailPage", () => {
   describe("loading state", () => {
+    it("shows the day the card was last checked", async () => {
+      vi.mocked(fetchCard).mockResolvedValue(makeCard({ last_checked_on: "2027-01-01" }));
+      renderPage();
+      expect(await screen.findByText("January 1, 2027")).toHaveAttribute("datetime", "2027-01-01");
+    });
+
+    it.each([null, undefined])("shows no check line when the date is %s", async (day) => {
+      vi.mocked(fetchCard).mockResolvedValue(makeCard({ last_checked_on: day }));
+      renderPage();
+      await screen.findByRole("heading", { level: 1 });
+      expect(screen.queryByText(/last checked/i)).toBeNull();
+    });
+
     it("shows a loading skeleton while the query is pending", () => {
       // Never resolves — query stays in loading state
       vi.mocked(fetchCard).mockReturnValue(new Promise(() => {}));

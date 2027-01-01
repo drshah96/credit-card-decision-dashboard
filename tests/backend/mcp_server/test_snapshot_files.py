@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from backend.mcp_server.snapshot import CARDS_DIR, _read_facts_digests
+from backend.refresh.catalog import CARDS_DIR, read_facts_digests
 
 
 def _a_real_card() -> dict:
@@ -16,7 +16,7 @@ def test_the_real_catalog_is_read_in_full():
         p for p in CARDS_DIR.glob("**/*.json") if "staging" not in p.relative_to(CARDS_DIR).parts
     ]
     assert live
-    assert len(_read_facts_digests()) == len(live)
+    assert len(read_facts_digests()) == len(live)
 
 
 def test_a_parent_folder_named_staging_does_not_hide_the_catalog(tmp_path):
@@ -27,7 +27,7 @@ def test_a_parent_folder_named_staging_does_not_hide_the_catalog(tmp_path):
     (cards_dir / "staging" / "draft.json").write_text(
         json.dumps({**card, "id": "a-draft"}), encoding="utf-8"
     )
-    assert set(_read_facts_digests(cards_dir)) == {card["id"]}
+    assert set(read_facts_digests(cards_dir)) == {card["id"]}
 
 
 def test_card_files_are_read_as_utf8_whatever_the_locale(tmp_path, monkeypatch):
@@ -40,5 +40,5 @@ def test_card_files_are_read_as_utf8_whatever_the_locale(tmp_path, monkeypatch):
         return original(self, *args, **kwargs)
 
     monkeypatch.setattr(Path, "read_text", spy)
-    _read_facts_digests(tmp_path)
+    read_facts_digests(tmp_path)
     assert encodings == ["utf-8"]

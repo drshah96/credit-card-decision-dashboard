@@ -11,6 +11,7 @@ import { ISSUERS, getIssuerBySlug, parseMultiplierValue } from "../utils/cardTax
 import { recordPageView } from "../utils/sessionTracking";
 import { CARD_IMAGES } from "../utils/cardImages";
 import { useSeo, cardRouteMeta } from "../utils/seo";
+import { formatIsoDay } from "../utils/dates";
 import type {
   Card,
   Credit,
@@ -945,11 +946,19 @@ function CardDetail({ card }: { card: Card }) {
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",
                 color: "var(--muted)",
-                margin: "0 0 14px",
+                margin: card.last_checked_on ? "0 0 4px" : "0 0 14px",
               }}
             >
               {card.points_program} · {card.network}
             </p>
+            {/* "Checked", not "verified": most checks leave some area
+            unconfirmed, and the label must not promise more than they did. */}
+            {card.last_checked_on && (
+              <p style={{ fontSize: 12.5, color: "var(--muted)", margin: "0 0 14px" }}>
+                Last checked{" "}
+                <time dateTime={card.last_checked_on}>{formatIsoDay(card.last_checked_on)}</time>
+              </p>
+            )}
 
             {/* Fee stat row */}
             <div style={{ display: "flex", flexWrap: "wrap", gap: 20, margin: "4px 0 0" }}>

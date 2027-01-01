@@ -6,7 +6,6 @@ import re
 from collections.abc import Mapping
 from dataclasses import dataclass
 from datetime import timedelta
-from pathlib import Path
 
 from backend.mcp_server import contract
 from backend.mcp_server.end_dates import earliest_end
@@ -19,11 +18,10 @@ from backend.mcp_server.ranking import (
 )
 from backend.mcp_server.schemas import Meta
 from backend.models import Card, CardSummary
-from backend.refresh.state import VerificationState, facts_digest, load_all
-from backend.scripts.seed_catalog import is_staged
+from backend.refresh.catalog import read_facts_digests
+from backend.refresh.state import VerificationState, load_all
 from backend.services.cards import get_card_summaries, get_cards
 
-CARDS_DIR = Path(__file__).resolve().parent.parent / "data" / "cards"
 _MARKS = re.compile("[®™℠]")
 
 
@@ -44,16 +42,6 @@ class CatalogSnapshot:
     digest: str
 
 
-def _read_facts_digests(cards_dir: Path = CARDS_DIR) -> dict[str, str]:
-    digests = {}
-    for path in cards_dir.glob("**/*.json"):
-        # Relative, so a parent folder named staging cannot hide the whole catalog.
-        if not is_staged(str(path.relative_to(cards_dir))):
-            card = json.loads(path.read_text(encoding="utf-8"))
-            digests[card["id"]] = facts_digest(card)
-    return digests
-
-
 def _catalog_digest(summaries, cards, verification) -> str:
     payload = {
         "summaries": [s.model_dump(mode="json") for s in summaries],
@@ -68,7 +56,7 @@ def build_snapshot() -> CatalogSnapshot:
     summaries = sorted(get_card_summaries(), key=lambda s: s.id)
     cards = sorted(get_cards([s.id for s in summaries]), key=lambda c: c.id)
     ids = [s.id for s in summaries]
-    verification = load_all(ids, _read_facts_digests())
+    verification = load_all(ids, read_facts_digests())
     digest = _catalog_digest(summaries, cards, verification)
 
     inputs = {s.id: RankInput.from_summary(s) for s in summaries}
