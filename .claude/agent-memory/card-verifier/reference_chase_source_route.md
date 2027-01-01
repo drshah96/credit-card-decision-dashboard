@@ -113,3 +113,16 @@ Freedom card's empty transfer block is confirmable.
   not a statement credit.
 - Dates written as "12/31/26" in card copy are not read by the due-date parser, which is how
   the Reserve's ended credit went unflagged. Write "Dec 31, 2026".
+
+**Co-brand re-read 2027-01-01.** Every co-brand product page links a pricing table
+(`LGCxxxxx.html`, dated 12/15/2026 at a 7.25% prime) while the page itself still printed the older
+rate, so take rates from the table. Partner-program pages that settled things:
+- Southwest's 2027 changes: `southwest.com/rapid-rewards/2027/faq/`, `/2027/help/` and
+  `/2027/companion-pass-changes/`. Chase's own Southwest pages still carried the old tier-point
+  copy next to the new terms.
+- United: `chase.com/personal/credit-cards/offerdetails/emob/united` holds the credit terms for all
+  three cards (booking channel, yearly rideshare opt-in, anniversary versus calendar years).
+- Marriott's airline chart lists 37 partners although the page text says 38.
+- Hyatt's pages refuse automated reads, so Hyatt transfer ratios and status benefits stay unchecked.
+The Visa Signature guide `BGC11359_v2` covers the Southwest Premier and Priority, Amazon and Disney
+cards. The Southwest Plus page links no guide.

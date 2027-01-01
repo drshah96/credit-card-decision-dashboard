@@ -134,3 +134,17 @@ Q3 2026 versions; charge cards sit under `cps-charge/`, lending cards under `cps
 7.25% prime. Intro APR offers and welcome offers could not be read at all. Benefit terms with
 end dates are at `americanexpress.com/en-us/account/get-started/{card}/explore-benefits`, and
 the Membership Rewards terms PDF is dated by month in its file name.
+
+**Co-brand re-read 2027-01-01.** Live APRs are readable after all, on two kinds of page, both
+stamped "Variable APRs are accurate as of 01/01/27":
+- The member terms page, `americanexpress.com/us/credit-cards/card-application/apply/member/terms/{card-slug}/36182-11-0`
+  (worked for the three Hilton cards; the form code does not seem to be checked). Its welcome offer
+  is the existing-member version and can differ from the public one.
+- The partner print page that `delta.com/{blue|gold|plat}ratesandfees` and `...benefitterms` redirect
+  to, `americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/dal/...?print=false`
+  (Marriott's cards use `/mar/`). It carries rates, offer terms and the full benefit terms.
+The `explore-benefits` pages now return 404. Use `.../account/get-started/{slug}/uncover-your-benefits`
+or `/travel-benefits`, with slugs like `deltareserve`, `deltagold`, `hiltonaspire`, `marriottbevy`.
+The policy pages list which cards a benefit covers, so a card missing from a list is evidence it
+lacks that cover, but they print no dollar limits for most co-brand cards. Amex's Venue Collection
+credit ended 12/31/2026. Hilton publishes no airline transfer ratios.
