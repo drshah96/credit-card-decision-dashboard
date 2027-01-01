@@ -116,3 +116,27 @@ months for Double Cash, Simplicity, Diamond Preferred and Strata. **New-applican
 can differ from the CFPB filing**: Double Cash was filed at Prime plus 10.74% to 20.74% but
 offered at Prime plus 11.49% to 21.74%, so margin plus Prime from a filing is a fallback,
 not the offer.
+
+**Re-read 2026-12-31, and what changed in the route.** The displayterms link no longer
+loads by any route: the token rotates, a direct fetch returns only the title "Citibank
+Online", and a rendered fetch lands on the citi.com homepage. So there was no Citi-printed
+Prime Rate line this time. What did work:
+
+- **The product page, rendered.** Double Cash showed 18.74% to 28.99% and Simplicity 17.99%
+  to 28.74%, both exactly November's margins at the 7.25% Prime Rate in force since
+  2026-12-10. Search the render for the old values too; finding none is part of the proof.
+- **The product page, fetched directly, is worth reading for its words.** The numbers are
+  empty `<span data-id="name-NNN">` slots, but every sentence around them is there, and the
+  slot names show which sentences share a value. On Simplicity the balance transfer
+  deadline ("must be completed in the first __ months") and the intro fee window use the
+  same slot, `lastDateOfTransferMonthDuration`, so one rendered value settles both.
+- **CFPB filings open with `pdftotext -layout`** despite being encrypted. Q2 2026 was still
+  the newest Citi filing. The agreement gives the fee tiers ($30, then $41 for a repeat
+  within 6 billing periods) and the penalty APR rules; the pricing table gives margins.
+- **Prime Rate dates:** the Federal Reserve H.15 release, or `fred.stlouisfed.org/data/DPRIME.txt`.
+
+Double Cash is no longer on the balance transfer compare page. The citi.com PDF
+`PIT_PID142-DoubleCashADA-2.pdf` is a November 2025 version, so take no current rate from
+it. The 2022 ThankYou terms for Double Cash on thankyou.com say nothing about transfers to
+travel partners, and no readable Citi page settles whether this card can transfer on its
+own, so that still needs a signed-in look at thankyou.com.
