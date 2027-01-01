@@ -728,10 +728,10 @@ def test_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> None:
     "card_id,variable_apr,balance_transfer_apr",
     [
         # Confirmed identical purchase/BT ranges.
-        ("chase-freedom-unlimited", "18.49%-27.99%", "18.49%-27.99%"),
+        ("chase-freedom-unlimited", "18.74%-28.24%", "18.74%-28.24%"),
         # Re-checked 2026-12-31 against a pricing table dated 12/15/2026 (Prime 7.25%).
         ("chase-freedom-flex", "18.74%-28.24%", "18.74%-28.24%"),
-        ("chase-amazon-prime-visa", "18.99%-27.74%", "18.99%-27.74%"),
+        ("chase-amazon-prime-visa", "19.24%-27.99%", "19.24%-27.99%"),
         # Re-verified 2026-08-03 against Chase's current Pricing & Terms pages:
         # every one of these previously had a genuinely distinct BT APR range
         # (the whole reason this field isn't just derived from variable_apr) —
@@ -739,11 +739,11 @@ def test_variable_apr_and_fee_fields_are_detail_only_not_on_summary() -> None:
         # My Chase Loan/Balance Transfer APR under one range for all of them.
         # Kept as their own group since a future audit could easily find this
         # has reverted, unlike the cards above which were never distinct.
-        ("chase-sapphire-reserve", "19.74%-28.24%", "19.74%-28.24%"),
+        ("chase-sapphire-reserve", "19.99%-28.49%", "19.99%-28.49%"),
         # Re-checked 2026-12-31 against a pricing table dated 12/15/2026 (Prime 7.25%).
         ("chase-ihg-one-rewards-premier", "19.74%-28.24%", "19.74%-28.24%"),
-        ("chase-marriott-bonvoy-boundless", "19.49%-27.99%", "19.49%-27.99%"),
-        ("chase-united-club-infinite", "19.99%-28.49%", "19.99%-28.49%"),
+        ("chase-marriott-bonvoy-boundless", "19.74%-28.24%", "19.74%-28.24%"),
+        ("chase-united-club-infinite", "20.24%-28.74%", "20.24%-28.74%"),
     ],
 )
 def test_chase_variable_and_balance_transfer_apr(
@@ -919,8 +919,8 @@ def test_capital_one_premium_travel_cards_have_no_intro_offer() -> None:
         detail = client.get(f"/api/cards/{card_id}").json()
         assert detail["intro_apr_purchases"] is None
         assert detail["intro_apr_balance_transfers"] is None
-        # The product page prints this as a range; the middle tier isn't shown.
-        assert detail["variable_apr"] == "19.74%-28.74%, based on creditworthiness"
+        # Capital One's application terms print three tiers; the product page shows only the range.
+        assert detail["variable_apr"] == "19.99%, 24.99% or 28.99%, based on creditworthiness"
 
 
 def test_capital_one_kohls_no_longer_has_an_intro_offer() -> None:
@@ -1219,8 +1219,8 @@ def test_wells_fargo_autograph_has_no_balance_transfer_intro_offer() -> None:
     detail = client.get("/api/cards/wells-fargo-autograph").json()
     assert detail["intro_apr_purchases"] == {"rate": "0%", "months": 12}
     assert detail["intro_apr_balance_transfers"] is None
-    assert detail["variable_apr"] == "18.74%, 24.74%, or 28.74% (based on creditworthiness)"
-    assert detail["balance_transfer_apr"] == "18.74%, 24.74%, or 28.74% (based on creditworthiness)"
+    assert detail["variable_apr"] == "18.99%, 24.99%, or 28.99% (based on creditworthiness)"
+    assert detail["balance_transfer_apr"] == "18.99%, 24.99%, or 28.99% (based on creditworthiness)"
 
 
 @pytest.mark.parametrize(

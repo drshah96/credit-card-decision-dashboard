@@ -17,11 +17,11 @@
     "months": 15
   },
   "foreign_transaction_fee": false,
-  "variable_apr": "17.74%-27.74%",
-  "balance_transfer_apr": "17.74%-27.74%",
+  "variable_apr": "17.99%-27.99%",
+  "balance_transfer_apr": "17.99%-27.99%",
   "balance_transfer_fee": "5% of each transfer amount, $5 minimum",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "30.74%",
+  "cash_advance_apr": "30.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": "A monthly fee up to 1.60% of the original principal amount, for U.S. Bank ExtendPay Plan or Loan balances",
@@ -189,6 +189,10 @@
     {
       "name": "U.S. Bank ExtendPay Plan",
       "detail": "Pay off up to 50% of your credit line in fixed installments with a $0 fee offer for plans opened in the first 60 days."
+    },
+    {
+      "name": "Visa Signature services",
+      "detail": "Visa Signature Concierge, Roadside Dispatch for towing and locksmith referrals in the U.S. and Canada, and Travel and Emergency Assistance Services."
     }
   ],
   "additional_cards": {

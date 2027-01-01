@@ -1,30 +1,37 @@
 {
   "card_id": "citi-wayfair",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "e5da666b5d3e33f80c9ba0dcb60c7575d79cb2e5b9e297eaeedf35e2f6fa44a3",
+    "facts_sha256": "a1e0741ba067c64a81b8e18971c375db13e186f3b0420f83f1647579a84f5083",
     "documents": [
-      {
-        "kind": "rates_and_fees",
-        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./WF_MC_Addendum_102_0226_vf-256070.pdf"
-      },
       {
         "kind": "product_page",
         "url": "https://www.citi.com/credit-cards/wayfair-credit-cards"
       },
       {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./WF_MC_Addendum_102_0226_vf-256070.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Wayfair_MC_Online_CMA_0226_vf-256070.pdf"
+      },
+      {
         "kind": "other_issuer_document",
-        "url": "https://www.wayfair.com/terms?section=wayfair-rewards-program-terms"
+        "url": "https://www.wayfair.com/wayfaircard"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.wayfair.com/wayfair-rewards"
       }
     ],
     "not_checked": [
       "insurance",
       "insurance_limits",
-      "perks",
       "additional_cards"
     ],
-    "note": "First check, 2026-11-13, against Citi's filed pricing table, Citi's product page and the Wayfair Rewards terms. Current APRs are Citi's filed margin plus the 7.00% Prime Rate (Federal Reserve H.15). Not checked: insurance (no Guide to Benefits found), lounge access and authorized-user fee."
+    "note": "Checked on 2027-01-01 against Wayfair's card page, which prints 33.99% for new accounts as of 12/15/2026, Citi's product page, and the CFPB-filed pricing table and agreement. Citi says financed orders earn 5%, while a footer on Wayfair's page says they earn nothing; the file follows Citi. Not checked: insurance, since no Guide to Benefits was found, and the authorized user fee."
   }
 }

@@ -1,6 +1,6 @@
 """The published identity of the server. Changing the surface needs a new version entry."""
 
-CONTRACT_VERSION = "1.2.0"
+CONTRACT_VERSION = "1.3.0"
 
 # Maps each published version to the SHA-256 of its canonical tools/list surface.
 PUBLISHED_SURFACES: dict[str, str] = {
@@ -11,6 +11,10 @@ PUBLISHED_SURFACES: dict[str, str] = {
     # Adds the phone-internet category, narrows utilities and home-improvement, and keeps
     # store-only, closed-card and rotating rates out of whole-catalog rankings (ADR 0003 A28).
     "1.2.0": "305f63fe259894453862ac092ce935bd7c9dcd04d7e9730510ac90d32877626d",
+    # No tool or field changes. review_due_on comes sooner: 30, 90 or 180 days by what the card
+    # carries, where it was always 180, and dates written as "12/31/26" or "by <date>" now
+    # count as end dates (ADR 0003 A29).
+    "1.3.0": "9e6d046a8c200c8b6254b0b0b5a171ef8536377e5983d9e0e41f1d39ee7e99f2",
 }
 
 SERVER_NAME = "thewalletaudit"
@@ -20,7 +24,12 @@ METHODOLOGY_URL = f"{SITE_URL}/methodology"
 REPO_URL = "https://github.com/drshah96/credit-card-decision-dashboard"
 MARKET = "US"
 CURRENCY = "USD"
-REVIEW_INTERVAL_DAYS = 180
+# How long a check of a card is relied on, by what the card carries (ADR 0003 A29). Issuers
+# change fees and large credits most often, so those cards are re-read monthly.
+REVIEW_DAYS_WITH_A_FEE_OR_LARGE_CREDIT = 30
+REVIEW_DAYS_WITH_AN_INTRO_APR_OR_SMALL_CREDIT = 90
+REVIEW_DAYS_OTHERWISE = 180
+LARGE_CREDIT_DOLLARS = 100
 
 DISCLAIMER = (
     "Informational data, not financial advice. Confirm current terms with the issuer before "

@@ -1,16 +1,42 @@
 {
   "card_id": "citi-aadvantage-platinum-select",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "531e99ccef8e39cf99e074223ad7685449924447e39ed8be83cc3d1a87fd9877",
-    "documents": [],
+    "facts_sha256": "e3ccca1c7a7514f609ee7f66d9b678e003c1184fd7e96543690a618fa1a91395",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard/additional-information"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://creditcards.aa.com/card-benefits/platinum-terms"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./AAdvantage_Platinum_Select_World_Elite_Pricing_and_Information_Table-256182.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.aa.com/i18n/aadvantage-program/aadvantage-program-updates.html"
+      }
+    ],
     "not_checked": [
       "redemption",
       "transfer_partners",
+      "insurance",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages, Citi benefit documents and American Airlines pages. Not checked: redemption values, transfer partners, and insurance dollar limits. Citi fills in its rates in the browser, so they were read from Citi pages through a text renderer and matched to Citi documents."
+    "note": "Checked on 2027-01-01 against Citi's product and additional-information pages, American's card and terms pages, the CFPB-filed pricing table and agreement, and American's program updates. The changes announced for Jan 24, 2027 appear on none of them yet; all still show $99 and $125. Not checked: insurance, since no guide exists for this card, point values and transfers in."
   }
 }

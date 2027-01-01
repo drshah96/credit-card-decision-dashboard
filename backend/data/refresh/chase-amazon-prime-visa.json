@@ -1,12 +1,35 @@
 {
   "card_id": "chase-amazon-prime-visa",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "b63fa67fe764b98663f34b9ada392baa8da95bc9ccd53cd1d598aa5f4b11734f",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits."
+    "facts_sha256": "2ef64bc3c4ac066b297321dfcae2f49f346ca9c5c6626af4d9bdb665bfea61ab",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC59341.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0441_0510_Web.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11359_v2.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.chase.com/rewardscategoryfaqs"
+      }
+    ],
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the product page, the Amazon Rewards Program Agreement dated 01/09/2026 and the Guide to Benefits effective 10/01/24. Not checked: the authorized user fee and protections. Whether Audible still earns 5% and the price of Prime could not be confirmed, because Amazon's benefits page would not load."
   }
 }

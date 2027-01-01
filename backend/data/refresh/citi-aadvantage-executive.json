@@ -1,15 +1,40 @@
 {
   "card_id": "citi-aadvantage-executive",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "5a33e69e5890c5a0e3940bc5c96647616a07734c9d8f5297fc855ceb7b46e48e",
-    "documents": [],
-    "not_checked": [
-      "redemption",
-      "transfer_partners"
+    "facts_sha256": "ddd7ca1b77001b86074716d9051f588fbbcafb3dee67d1c76414b7a52fab5374",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard/additional-information"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/QCCA/CITIBANK_N.A/AAdvantage_Executive_World_Elite_Pricing_and_Information_Table-256184.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://cardbenefits.citi.com/-/media/CPP/Files/LegalDocs/SOAPI/PID93_AAEXEC_CRE119_GTPB_1026_TAGGED.PDF"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://creditcards.aa.com/execterms"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.aa.com/i18n/travel-info/clubs/admirals-club-membership.jsp"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages, Citi benefit documents and American Airlines pages. Not checked: redemption values and transfer partners. Citi fills in its rates in the browser, so they were read from Citi pages through a text renderer and matched to Citi documents."
+    "not_checked": [
+      "transfer_partners",
+      "redemption"
+    ],
+    "note": "Checked on 2027-01-01 against Citi's product page and its additional-information page, the CFPB-filed pricing table and agreement, Citi's Guide to Protection Benefits, American's card terms and its Admirals Club page. Not checked: the transfer partner claims and point values. Whether the Grubhub credit continues for older accounts could not be confirmed on a Citi or American page."
   }
 }

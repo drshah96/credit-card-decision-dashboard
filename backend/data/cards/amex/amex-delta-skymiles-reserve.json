@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -24,7 +24,7 @@
   "returned_check_fee": "$38",
   "welcome_bonus": {
     "bonus": "50,000 miles plus two round-trip Delta Comfort flight certificates",
-    "requirement": "after you spend $10,000 in purchases in the first 6 months of Card Membership; the offer runs to November 4, 2026 and welcome offers vary",
+    "requirement": "after you spend $10,000 in purchases in the first 6 months of Card Membership, as read in November 2026. Delta's page still showed the offer on January 1, 2027, but its spend terms could not be read, and welcome offers vary",
     "estimated_value": "$575 for the miles, plus whatever the two certificates are worth to you"
   },
   "verdict": {
@@ -86,7 +86,7 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "First checked bag free on Delta flights (you + up to 8 on the reservation); second bag free domestic.",
+      "description": "First checked bag free on Delta flights (you + up to 8 on the reservation). The second bag is free for the cardholder only, once per direction of travel, on Delta tickets that start and end in the United States. Codeshare flights don't count.",
       "tips": [
         "You don't need to pay for the flight with this card to get the free bag."
       ]
@@ -217,7 +217,7 @@
     {
       "name": "Centurion Lounge Access",
       "strength": 3,
-      "note": "Complimentary access on the same day as a Delta-marketed or Delta-operated flight booked on a U.S. issued American Express Card, narrower than the Amex Platinum's blanket Centurion access."
+      "note": "Complimentary access on the same day as a Delta-marketed or Delta-operated flight booked on a U.S. issued American Express Card, including Sidecar by The Centurion Lounge in the U.S. and Escape Lounges."
     },
     {
       "name": "Medallion head start",
@@ -229,6 +229,18 @@
     {
       "name": "Priority boarding & upgrade priority",
       "detail": "Zone 5 priority boarding, plus upgrade list placement above Gold/Platinum cardholders (below Medallion elites)."
+    },
+    {
+      "name": "TakeOff 15",
+      "detail": "At least 15% off the miles portion of award tickets booked on delta.com or in the Fly Delta app."
+    },
+    {
+      "name": "In-flight purchase credit",
+      "detail": "A 20% statement credit on eligible Delta in-flight food and beverage purchases."
+    },
+    {
+      "name": "Hertz President's Circle status",
+      "detail": "Complimentary Hertz President's Circle status with the card."
     }
   ],
   "additional_cards": {

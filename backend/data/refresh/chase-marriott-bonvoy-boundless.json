@@ -1,14 +1,40 @@
 {
   "card_id": "chase-marriott-bonvoy-boundless",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "d6b77a5fe2664ee69377b3bec6003ba77e6cad43467ce98b6d80c6a9385a6d2d",
-    "documents": [],
-    "not_checked": [
-      "redemption"
+    "facts_sha256": "286f5fe1e32fd2003d82334b1380b340026e1b894a101ff508c786d7543c7beb",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65195.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0513_Web.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11398_v2.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/credit-cards/chase-credit-cards"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/loyalty/redeem/travel/points-to-miles.mi"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: redemption values."
+    "not_checked": [
+      "redemption",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the Rewards Program Agreement dated 01/15/2026, the Guide to Benefits effective 10/01/24, the product page, and Marriott's card and airline chart pages. Not checked: Marriott's Cash + Points and free night redemption pages, and the authorized user fee, which no Chase page states."
   }
 }

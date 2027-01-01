@@ -1,12 +1,37 @@
 {
   "card_id": "wells-fargo-one-key-plus",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "2e62d7f24f231c78041d9964a63badbb526dc971da0a85e3f376733761a24b96",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits."
+    "facts_sha256": "9308c4e7ec77331bcc98641ad5f78c6b3b649339859b54990f2bfe4e7b88ae53",
+    "documents": [
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/terms/onekeyplus/?product_code=CC&subproduct_code=OF&sub_channel=WEB&vendor_code=WF"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.wellsfargo.com/credit-cards/documents/one-key-plus-agreement/?FPID=21271DIXP10000&subproduct_code=OF"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/documents/one-key-plus-benefits/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.wellsfargo.com/credit-cards/documents/one-key-plus-terms/?subproduct_code=OF&tabularIndicator=N"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.wellsfargo.com/credit-cards/agreements/"
+      }
+    ],
+    "not_checked": [
+      "redemption",
+      "transfer_partners",
+      "perks"
+    ],
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% prime as of 01/01/2027), the agreement, the Guide to Benefits in effect 09/01/2026 and the rewards terms. Wells Fargo's product page now redirects to its general card list, so whether the card still takes applications is unconfirmed. Not checked: One Key status benefits and OneKeyCash values, on Expedia pages that block automated reads."
   }
 }

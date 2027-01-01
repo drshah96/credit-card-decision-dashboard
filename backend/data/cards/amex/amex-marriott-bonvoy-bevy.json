@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "Up to $40",
   "returned_check_fee": "$38",
   "welcome_bonus": {
-    "bonus": "125,000 points plus a $150 statement credit",
-    "requirement": "after $5,000 in purchases in the first 6 months of Card Membership; Amex lists the offer as ending September 30, 2026",
-    "estimated_value": "$1,000 for the points, plus the $150 credit as cash"
+    "bonus": "150,000 points plus a $250 statement credit",
+    "requirement": "after $5,000 in purchases in the first 6 months of Card Membership; the offer ends January 13, 2027",
+    "estimated_value": "$1,200 for the points, plus the $250 credit as cash"
   },
   "verdict": {
     "status": "reconsider",
@@ -62,7 +62,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "Restaurants and U.S. supermarkets share one combined $15,000/yr cap at 4×, then drop to the 2× base rate, so it's easy to blow through if you use both heavily. The Brilliant has no supermarket bonus at all.",
+  "earn_note": "Restaurants and U.S. supermarkets share one combined $15,000/yr cap at 4×, then drop to the 2× base rate, so it's easy to blow through if you use both heavily. The Brilliant has no supermarket bonus at all. Superstores, convenience stores, warehouse clubs and meal-kit services don't count as supermarkets.",
   "points": {
     "currency": "Marriott Bonvoy",
     "redemption_options": [
@@ -292,7 +292,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "One free night award earned after spending $15,000 on the card in a calendar year, redeemable at hotels with a redemption level at or under 50,000 Marriott Bonvoy points.",
+      "description": "One free night award earned after spending $15,000 on the card in a calendar year, redeemable at hotels with a redemption level at or under 50,000 Marriott Bonvoy points. The award expires one year after it is issued.",
       "tips": [
         "A real spend threshold, not a renewal-based freebie like the Brilliant's; don't count this unless you're already going to hit $15,000/yr.",
         "$250 here is a conservative mid-range estimate for a capped-value redemption."
@@ -333,10 +333,14 @@
     {
       "name": "Marriott Bonvoy Gold Elite Status",
       "strength": 3,
-      "note": "Complimentary with the card: 25% bonus points on stays and space-available upgrades where available. One tier below the Brilliant's Platinum status. Plus 15 Elite Night Credits/year toward the next tier."
+      "note": "Complimentary with the card: 25% bonus points on stays and space-available upgrades where available. One tier below the Brilliant's Platinum status. Plus 15 Elite Night Credits/year toward the next tier, posted by March 1."
     }
   ],
   "services": [
+    {
+      "name": "1,000 bonus points per stay",
+      "detail": "Earn 1,000 Marriott Bonvoy bonus points on each paid eligible stay booked directly with Marriott and paid with the card. Basic Card Member only."
+    }
   ],
   "additional_cards": {
     "title": "Additional Cards",

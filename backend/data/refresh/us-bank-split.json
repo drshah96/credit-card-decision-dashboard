@@ -1,22 +1,22 @@
 {
   "card_id": "us-bank-split",
-  "last_verified_ok_at": "2026-12-06",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:bad30b3ddb9eb355b62b450b7f839081efbf0901",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
     "facts_sha256": "d8788e879cfbb096911ee835b35d666a8419f88869e226cbf5007ac136ac747f",
     "documents": [
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.usbank.com/credit-cards.html"
+      },
       {
         "kind": "benefit_policy",
         "url": "https://rewards.usbank.com/benefits/card/SplitBenefits"
       },
       {
         "kind": "other_issuer_document",
-        "url": "https://www.usbank.com/credit-cards.html"
-      },
-      {
-        "kind": "other_issuer_document",
-        "url": "https://www.usbank.com/credit-cards/benefits.html"
+        "url": "https://www.usbank.com/customer-service/knowledge-base/KB0307947.html"
       },
       {
         "kind": "other_issuer_document",
@@ -26,10 +26,13 @@
     "not_checked": [
       "annual_fee",
       "rates_and_fees",
+      "earn_rates",
+      "redemption",
+      "transfer_partners",
       "insurance",
       "insurance_limits",
       "additional_cards"
     ],
-    "note": "Not offered on usbank.com as of Dec 6, 2026 (owner check): no apply link, and the Split Pricing and Terms page errors. U.S. Bank has announced nothing. Benefits checked against the U.S. Bank Benefits Center. Rates, fees and the annual fee could not be re-read; the fee and no-APR setup rest on the Nov 2025 launch release. Re-check by Jan 6, 2027."
+    "note": "Re-checked on 2027-01-01. Split is still absent from usbank.com's card list, its old pages open the general list, and its terms link errors while other cards' terms load, so it stays marked as not offered. No U.S. Bank document gives its fee, rates, plan rules or insurance, so none of those could be confirmed."
   }
 }

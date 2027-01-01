@@ -11,8 +11,8 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": true,
-  "variable_apr": "19.74%-29.74%",
-  "balance_transfer_apr": "19.74%-29.74%",
+  "variable_apr": "19.99%-29.99%",
+  "balance_transfer_apr": "19.99%-29.99%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": "3%",
   "cash_advance_apr": "29.99%",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "$30, or $41 if another returned payment occurs within 6 billing cycles",
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "15,000 AAdvantage miles",
+    "bonus": "15,000 AAdvantage miles plus a $100 statement credit",
     "requirement": "after you spend $500 in purchases in the first 3 months of account opening",
-    "estimated_value": "$210"
+    "estimated_value": "$210 for the miles, plus the $100 credit as cash"
   },
   "verdict": {
     "status": "situational",
@@ -55,7 +55,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "The only AAdvantage card with a grocery bonus category instead of dining/gas, useful if groceries are a bigger spend category for you than restaurants. No mileage cap. Unlike Platinum Select and Executive, MileUp includes no free checked bag or preferred boarding, so the miles are essentially the entire value proposition.",
+  "earn_note": "The only AAdvantage card with a grocery bonus category instead of dining/gas, useful if groceries are a bigger spend category for you than restaurants. No mileage cap. Unlike Platinum Select and Executive, MileUp includes no free checked bag or preferred boarding, so the miles are essentially the entire value proposition. Superstores and warehouse clubs don't count as grocery stores. The 2× American rate leaves out car rentals booked through aadvantagecars.com and hotels booked through aadvantagehotels.com.",
   "points": {
     "currency": "AAdvantage Miles",
     "redemption_options": [
@@ -76,7 +76,7 @@
       }
     ],
     "per_100k": "$1,000–$1,400",
-    "note": "AAdvantage has used dynamic pricing with no published award chart since 2016, so value swings by route and date. Miles don't expire as long as there's qualifying account activity at least once every 18 months."
+    "note": "AAdvantage has used dynamic pricing with no published award chart since 2016, so value swings by route and date. Miles don't expire as long as there's qualifying account activity at least once every 24 months."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -99,7 +99,7 @@
   "services": [
     {
       "name": "25% back on inflight purchases",
-      "detail": "25% savings on inflight food and beverage purchases on American Airlines flights."
+      "detail": "25% savings on inflight food and beverage purchases on American Airlines flights. Wi-Fi doesn't count, and neither do codeshare flights operated by another airline."
     },
     {
       "name": "No blackout dates",
@@ -108,6 +108,10 @@
     {
       "name": "No free checked bag",
       "detail": "Unlike every other AAdvantage co-brand credit card, MileUp does not include a free checked bag; that benefit starts at Platinum Select."
+    },
+    {
+      "name": "Mastercard ID Theft Protection",
+      "detail": "Mastercard's ID Theft Protection program, included with the card."
     }
   ],
   "additional_cards": {
@@ -136,6 +140,12 @@
     "note": "Free to add and their spend earns into your account, but there's no bag benefit to extend since MileUp doesn't include one for the primary cardholder either."
   },
   "timeline": [
+    {
+      "date": "May 4, 2027",
+      "type": "future",
+      "badge": "Upcoming",
+      "text": "American says primary AAdvantage cardmembers get Silverbird status from this date, with Group 5 boarding and 25% off Preferred Seats, for as long as the card account stays open."
+    },
     {
       "date": "Apr 2026",
       "type": "neutral",

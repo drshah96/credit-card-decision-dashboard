@@ -1,30 +1,26 @@
 {
   "card_id": "us-bank-altitude-connect",
-  "last_verified_ok_at": "2026-12-06",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:bad30b3ddb9eb355b62b450b7f839081efbf0901",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "398415710958f1d7c9e1eaf762fb6eaa6d06a5cafa80c3869c2e9f21662b9722",
+    "facts_sha256": "51b8b30c5b920e4f66602db07ff6e9383aa165815508a9bd1d8b043d0862b409",
     "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+      },
       {
         "kind": "rates_and_fees",
         "url": "https://applications.usbank.com/oad/termsSimpleApply.controller?offerId=8BB5BD89H1&locationCode=18569&sourceCode=88416"
       },
       {
         "kind": "guide_to_benefits",
-        "url": "https://mycardgtb.com/altitudeconnect"
-      },
-      {
-        "kind": "product_page",
-        "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
-      },
-      {
-        "kind": "benefit_policy",
-        "url": "https://rewards.usbank.com/benefits/card/AltitudeConnectBenefits/program-rules"
+        "url": "https://mycardgtb.com/altitudeconnect/"
       },
       {
         "kind": "other_issuer_document",
-        "url": "https://www.gigsky.com/visa-usb-ac"
+        "url": "https://rewards.usbank.com/benefits/card/AltitudeConnectBenefits/program-rules"
       }
     ],
     "not_checked": [
@@ -32,6 +28,6 @@
       "insurance",
       "additional_cards"
     ],
-    "note": "Re-checked on 2026-12-06 against U.S. Bank's Pricing and Terms (12/2026), the Guide to Benefits effective 3/1/26, the product page and the Program Rules. GigSky confirms the data plan ended December 1. Not checked: cents-per-point values, authorized-user terms, and zero fraud liability, which no document reviewed mentions."
+    "note": "Checked on 2027-01-01 against U.S. Bank's pricing page (accurate as of 01/2027), the Guide to Benefits effective 3/1/26, the program rules and the product page. Not checked: point values, which U.S. Bank does not state, the zero fraud liability row, and authorized-user terms."
   }
 }

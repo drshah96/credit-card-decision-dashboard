@@ -1634,6 +1634,37 @@ purpose, and contract 1.1.0.
   The owner confirmed it in a browser on 2026-11-08 (missing from the personal card list, and
   its page redirects there), and its record now cites that check.
 
+**A29. Review dates follow what the card carries.** Contract 1.3.0, 2027-01-01.
+
+- **The interval is 30, 90 or 180 days, read from the card.** It was 180 days for every card
+  (A3), which left Sapphire Reserve vouched for until June while a $250 hotel credit that ran
+  only through 2026 sat in its data. The owner set the rule: 30 days with any annual fee or a
+  live credit worth $100 or more a year, 90 days with no fee but an intro APR or a smaller live
+  credit, 180 days otherwise. A removed credit counts for nothing. `review_interval_days` in
+  `snapshot.py` computes it from the card on every build, so nothing is stored and an edit that
+  adds a fee shortens the card's own interval. Today that is 41, 29 and 39 cards, about 696
+  checks a year where the flat rule asked for about 221. ADR 0001's Decision 3 proposed the same
+  shape with a $250 fee threshold; the owner chose any fee.
+- **A card closed to new applicants stays at 180 days, on the owner's call.** Nobody can apply
+  for it and its issuer no longer publishes terms to re-read. Without this, Amex Green would
+  have come due on 2026-12-08 and shown as overdue after: it carries a $150 fee, and its only
+  check is the owner's, in a browser, on 2026-11-08. Slate Edge, Split and the ExxonMobil card
+  are the other three closed cards.
+- **Two phrasings the parser could not read now count as end dates.** "through 12/31/26" has a
+  two-digit year, and "activate by December 31, 2026" leads with "by". Both were on Chase cards
+  whose benefits ended unflagged. `end_dates.py` reads a short year in a numeric date, and a
+  date after "by" or "to" when a month and a year follow it at once. It also reads "ending" and
+  a day written "31st". A date that can't exist, such as 2/30, is no date and no longer raises.
+  The guard that the unread-wording test uses is looser than the parser, so a deadline written
+  some other way, such as "12-31-27", fails the build until it is reworded or the parser
+  learns it.
+- **A prime-rate move gets its own reminder.** Nearly every APR is prime plus a margin, so one
+  Fed move makes them all stale whatever each card's review date says. `backend/data/prime_rate.json`
+  records the rate the APRs were last checked at, and a weekly workflow compares it with the
+  Fed's daily series and opens an issue when they differ. It never fails a build.
+- **No tool or field changed**, so only the version in the surface moves. Clients see earlier
+  `review_due_on` dates, which is why the contract goes to 1.3.0 and not a patch.
+
 **Defaults taken while owner decisions are open.** Each can change before release:
 
 - **Hosting:** free tier, as in D1.

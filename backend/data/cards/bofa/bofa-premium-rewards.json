@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-27.74%",
-  "balance_transfer_apr": "19.74%-27.74%",
+  "variable_apr": "19.99%-27.99%",
+  "balance_transfer_apr": "19.99%-27.99%",
   "balance_transfer_fee": "5% of the amount of each transaction",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.49%",
+  "cash_advance_apr": "29.74%",
   "penalty_apr": "Up to 29.99%, based on your creditworthiness",
   "penalty_apr_trigger": "Making a late payment; applies indefinitely once triggered",
   "pay_over_time_fee": "Monthly fee up to 1.72% of the purchase amount assigned to a BofA Custom Pay Plan",
@@ -88,7 +88,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Up to $100 annually in statement credits for qualifying airline incidental purchases: seat upgrades, baggage fees, in-flight services, and airline lounge day-pass fees.",
+      "description": "Up to $100 each calendar year in statement credits for qualifying airline incidental purchases on flights that start in the U.S.: seat upgrades, baggage fees, ticket change and cancellation fees, in-flight services, and airline lounge day-pass fees. Purchases with Allegiant Air, Spirit Airlines and Sun Country Airlines don't qualify.",
       "tips": [
         "Covers one-off airline lounge day passes, but this card doesn't include a lounge membership the way Premium Rewards Elite does."
       ]
@@ -202,7 +202,7 @@
       "date": "May 26, 2026",
       "type": "neutral",
       "badge": "Program change",
-      "text": "Preferred Rewards became BofA Rewards. The tiers were renamed, existing members moved over automatically, and a 10% Member tier was added. The card bonus is now 10% Member, 25% Preferred Plus, 50% Preferred Honors and 75% Premier. Cards earning a Preferred Rewards bonus before May 1, 2026 keep that bonus for at least six months. Preferred Honors and Premier also picked up subscription credits worth up to $96 and $180 a year."
+      "text": "Preferred Rewards became BofA Rewards. The tiers were renamed, existing members moved over automatically, and a 10% Member tier was added. The card bonus is now 10% Member, 25% Preferred Plus, 50% Preferred Honors and 75% Premier. Bank of America says accounts enrolled in Preferred Rewards before May 26, 2026 may keep some card benefits longer; it hasn't said how long. Preferred Honors and Premier also picked up subscription credits worth up to $96 and $180 a year."
     }
   ]
 }

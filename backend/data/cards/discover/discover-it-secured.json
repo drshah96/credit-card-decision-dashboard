@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "29.24%",
-  "balance_transfer_apr": "29.24%",
+  "variable_apr": "29.49%",
+  "balance_transfer_apr": "29.49%",
   "balance_transfer_fee": "5% on transfers posted at a promotional APR, none at the standard Transfer APR",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.24%",
+  "cash_advance_apr": "29.49%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -36,7 +36,7 @@
     {
       "emoji": "🔄",
       "multiplier": "5%",
-      "category": "Rotating quarterly categories, up to the quarterly maximum, once you activate",
+      "category": "Quarterly rotating category. This quarter (Q1): Grocery stores (excluding Walmart and Target), home improvement stores, department stores",
       "highlight": true,
       "is_base": false
     },
@@ -48,7 +48,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "Unusually for a secured card the rewards are real: the same 5% rotating categories and 1% base as the flagship. The 5% still needs activating, and Discover's category calendar has been offline since August 2026. The point here is payment history, not rewards.",
+  "earn_note": "Unusually for a secured card the rewards are real: the same 5% rotating categories and 1% base as the flagship. The 5% applies to up to $1,500 of combined purchases a quarter and still needs activating. For January 1 through March 31, 2027 the categories are grocery stores (excluding Walmart and Target), home improvement stores and department stores. Capital One now announces each quarter in its newsroom, since Discover's own category calendar has been offline since August 2026. The point here is payment history, not rewards.",
   "points": {
     "currency": "Cashback Bonus",
     "redemption_options": [
@@ -128,7 +128,7 @@
     },
     {
       "name": "CreditWise",
-      "detail": "Your FICO Score 8 from TransUnion on your statement and in the app, with the factors moving it. Genuinely useful on a credit-building card, since it lets you watch the thing you are trying to move."
+      "detail": "Capital One's free credit monitoring service, with your FICO Score 8 from TransUnion and the factors moving it. Genuinely useful on a credit-building card, since it lets you watch the thing you are trying to move."
     },
     {
       "name": "Social Security number alerts",

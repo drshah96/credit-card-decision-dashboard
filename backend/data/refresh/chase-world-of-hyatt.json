@@ -1,15 +1,37 @@
 {
   "card_id": "chase-world-of-hyatt",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "9c24cc25beff82a24eb6766215822b793bea536c8282eb247ee22ebccf56a9f1",
-    "documents": [],
-    "not_checked": [
-      "redemption",
-      "transfer_partners"
+    "facts_sha256": "025ef9b88936ccbf33aa6d9494f922451428f6a929b30383c98a5dd048349a62",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC61032.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0456_Web.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/hyatt/world-hyatt/travel-protection"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/offerdetails/hyatt"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: redemption values and transfer partners."
+    "not_checked": [
+      "transfer_partners",
+      "insurance_limits",
+      "perks"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the Rewards Program Agreement dated 01/15/2026, the offer details page, Chase's protection pages and the product page. Not checked: Hyatt's transfer partners and ratios and what Discoverist status includes, because hyatt.com refuses automated reads, and insurance limits, since no Guide to Benefits was found."
   }
 }

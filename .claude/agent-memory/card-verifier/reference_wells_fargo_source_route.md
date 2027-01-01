@@ -33,3 +33,25 @@ back unverified on any card with a rewards programme.
 **Sibling cards genuinely differ, so do not sweep.** On 2026-09-05 Active Cash
 carried an introductory 3% transfer fee for 120 days then up to 5%, while Reflect
 carried a flat 5% with no intro tier. Same field, same issuer, both correct.
+
+**Re-read 2027-01-01. Everything needed is public, under one URL pattern per card.**
+`wellsfargo.com/credit-cards/{slug}/terms/` printed "As of 01/01/2027, the U.S. Prime Rate is
+7.25%" with each APR tier and its margin, and "correct as of December 2026".
+`.../{slug}/guide-to-benefits/` gives the limits, and `wellsfargo.com/credit-cards/agreements/`
+lists the agreements. Slugs: `autograph-journey-visa`, `autograph-visa`, `active-cash`,
+`reflect-visa` (not `reflect`).
+
+- Cell phone protection has an annual cap the product pages leave out: $1,200 per 12 months
+  on Autograph, Active Cash and Reflect, $2,000 on Autograph Journey.
+- No public page lists transfer partners. Each partner has a release on `newsroom.wf.com`
+  under `/news-releases/news-details/{year}/`; the older `/English/` URL form returns a shell.
+- The rewards terms at `consumercard.wellsfargorewards.com` are a script-only app and give no
+  value per point.
+
+**Co-brand re-read 2027-01-01.** Terms pages for the partner cards print the 01/01/2027 prime:
+`wellsfargo.com/credit-cards/choice/terms/`, `/choice-select/terms/`, and the One Key pages, which
+load only with their full query string (the bare path gives an error page). Guides and rewards
+terms sit under `/credit-cards/documents/{slug}-benefits/` and `{slug}-terms/`. The One Key+
+product page and the One Key compare page now serve the general card list, which names only the
+One Key Card; no closure notice was found, and Expedia's pages refuse automated reads.
+choicehotels.com also refuses them, so Choice redemption and transfers stay unchecked.

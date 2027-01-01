@@ -1,14 +1,33 @@
 {
   "card_id": "wells-fargo-autograph",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "6e4811737926e4f2498335ccb6983bd22a8a586bd997f5b697a2e512ef8060a2",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "7a4a10a1bf5b186fc798e2c3bbd8b0e82fae7c82d06256dbfbea7f9485b0d8a7",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/autograph-visa/terms/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.wellsfargo.com/credit-cards/agreements/autograph-visa-agreement"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/autograph-visa/guide-to-benefits/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits. Not checked: transfer partners."
+    "not_checked": [
+      "redemption",
+      "transfer_partners",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% Prime Rate as of 01/01/2027), the agreement's pricing addendum, the Guide to Benefits in effect 09/15/2025 and the product page. Not checked: seven of the ten transfer partners, which no public Wells Fargo page lists, redemption values, and authorized-user terms."
   }
 }

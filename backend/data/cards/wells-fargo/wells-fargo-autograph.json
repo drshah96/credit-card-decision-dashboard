@@ -14,11 +14,11 @@
   },
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "18.74%, 24.74%, or 28.74% (based on creditworthiness)",
-  "balance_transfer_apr": "18.74%, 24.74%, or 28.74% (based on creditworthiness)",
+  "variable_apr": "18.99%, 24.99%, or 28.99% (based on creditworthiness)",
+  "balance_transfer_apr": "18.99%, 24.99%, or 28.99% (based on creditworthiness)",
   "balance_transfer_fee": "3% of each transfer (minimum $5) within the first 120 days of account opening; up to 5% (minimum $5) after",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.74%",
+  "cash_advance_apr": "29.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -46,7 +46,7 @@
     {
       "emoji": "✈️",
       "multiplier": "3×",
-      "category": "Travel: airlines, hotels, car rentals, cruises, timeshares, campgrounds, travel agencies",
+      "category": "Travel: airlines, hotels, car rentals, cruises, timeshares, campgrounds, travel agencies, discount travel sites",
       "highlight": true,
       "is_base": false
     },
@@ -185,12 +185,12 @@
   "insurance": [
     {
       "coverage": "Cell phone protection",
-      "detail": "Up to $600 per claim against damage, theft, or involuntary separation when you pay your monthly cell phone bill with this card, minus a $25 deductible, max 2 claims per 12 months",
+      "detail": "Up to $600 per claim against damage, theft, or involuntary separation when you pay your monthly cell phone bill with this card, minus a $25 deductible, max 2 claims and $1,200 per 12 months",
       "level": "good"
     },
     {
       "coverage": "Rental car CDW",
-      "detail": "$50,000 · secondary in the US, primary abroad",
+      "detail": "$50,000 · secondary in the US, primary abroad · up to 15 days in the US, 31 abroad",
       "level": "mid"
     },
     {

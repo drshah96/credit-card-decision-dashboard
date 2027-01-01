@@ -1,15 +1,32 @@
 {
   "card_id": "amex-blue-cash-everyday",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "1724d594ebe39c61bc8854207f7c06dd7bb99161233eaa45a31690ac0f289e57",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners",
-      "insurance_limits"
+    "facts_sha256": "0c56101fa5f15fcbaaf8859c6514cc96772ce572ee0be5d7456c4915ba937eab",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/blue-cash-everyday-09-30-2026.pdf"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://americanexpress.com/us/credit-cards/card-application/apply/supplementary/terms/blue-cash-everyday-credit-card/36182-9-0"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/car-rental-loss-and-damage-insurance-terms.html"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners and insurance dollar limits."
+    "not_checked": [
+      "rates_and_fees",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against the Card Member Agreement as of 09/30/2026, the product page and Amex's benefit policy pages. Ongoing APRs are worked out from the agreement's margins at 7.25% prime, not read. Not checked: the intro APR offer and intro plan fee, because the application terms pages would not load, and what additional cards get."
   }
 }

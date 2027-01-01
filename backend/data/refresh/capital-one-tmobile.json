@@ -1,19 +1,11 @@
 {
   "card_id": "capital-one-tmobile",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "09407fa78d4347dbfa4b63b4f756cf0341ffbc4a7a1be2193e35dc847c1d26de",
+    "facts_sha256": "d0fe1ee550b3007ef2cc4c7edfc88290f2523e59de6275e141841ce5c90447fe",
     "documents": [
-      {
-        "kind": "cardmember_agreement",
-        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-t-mobile-visa-in-capital-one-n.a.pdf"
-      },
-      {
-        "kind": "guide_to_benefits",
-        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/visa-signature-for-t-mobile.pdf"
-      },
       {
         "kind": "product_page",
         "url": "https://www.capitalone.com/credit-cards/t-mobile/"
@@ -23,13 +15,25 @@
         "url": "https://www.t-mobile.com/cards/visa-credit-rewards"
       },
       {
-        "kind": "other_issuer_document",
+        "kind": "product_page",
         "url": "https://www.t-mobile.com/cards/visa-credit-rewards/faqs"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-t-mobile-visa-in-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/visa-signature-for-t-mobile.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.t-mobile.com/benefits/dining"
       }
     ],
     "not_checked": [
       "additional_cards"
     ],
-    "note": "First check, 2026-11-13, against the Q3 2026 agreement, the T-Mobile-specific Guide to Benefits (no insurance) and T-Mobile's card page, rates as of 10/30/2026. The two documents disagree on the balance transfer fee; both are stated. Not checked: authorized-user fee."
+    "note": "Checked on 2027-01-01 against Capital One's agreement as of September 30, 2026, its product page and Guide to Benefits, and T-Mobile's card and FAQ pages. APRs are the ones T-Mobile's page prints as of 10/30/2026. Capital One resets them from the December 25 prime for billing cycles ending in February 2027, so expect a quarter point more then. Not checked: the authorized user fee."
   }
 }

@@ -418,6 +418,143 @@ CITI_2026_12: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
+# The 52 issuer-brand cards (the site's "Proprietary Cards") that the Dec 31 pass did not cover, bar
+# Amex Green, which keeps its owner check. The owner found Sapphire Reserve still listing a hotel
+# credit that ran only through 2026, so each was re-read in full. Nearly every APR had moved 0.25
+# points with the prime rate.
+PROPRIETARY_2027_01: dict[str, tuple[str, frozenset[str]]] = {
+    "73a03c408fc4a54237ff0b97c8dce5675dd45ad6": (
+        "2027-01-01",
+        frozenset(
+            {
+                "amex-blue-cash-everyday",
+                "amex-blue-cash-preferred",
+                "amex-gold",
+                "bofa-bankamericard",
+                "bofa-bankamericard-secured",
+                "bofa-cash-rewards-secured",
+                "bofa-customized-cash-rewards",
+                "bofa-premium-rewards",
+                "bofa-premium-rewards-elite",
+                "bofa-travel-rewards",
+                "bofa-travel-rewards-secured",
+                "bofa-unlimited-cash-rewards",
+                "bofa-unlimited-cash-rewards-secured",
+                "capital-one-platinum",
+                "capital-one-platinum-secured",
+                "capital-one-quicksilver",
+                "capital-one-quicksilver-one",
+                "capital-one-quicksilver-secured",
+                "capital-one-savor",
+                "capital-one-savor-one",
+                "capital-one-venture",
+                "capital-one-venture-one",
+                "capital-one-venture-x",
+                "chase-freedom-rise",
+                "chase-freedom-unlimited",
+                "chase-sapphire-preferred",
+                "chase-sapphire-reserve",
+                "chase-slate-edge",
+                "citi-diamond-preferred",
+                "citi-secured",
+                "citi-strata",
+                "citi-strata-elite",
+                "citi-strata-premier",
+                "discover-it-cash-back",
+                "discover-it-chrome",
+                "discover-it-miles",
+                "discover-it-secured",
+                "discover-it-student-cash-back",
+                "discover-it-student-chrome",
+                "us-bank-altitude-connect",
+                "us-bank-altitude-go",
+                "us-bank-altitude-go-secured",
+                "us-bank-cash-plus",
+                "us-bank-cash-plus-secured",
+                "us-bank-secured",
+                "us-bank-shield",
+                "us-bank-smartly",
+                "us-bank-split",
+                "wells-fargo-active-cash",
+                "wells-fargo-autograph",
+                "wells-fargo-autograph-journey",
+                "wells-fargo-reflect",
+            }
+        ),
+    ),
+}
+
+# The 47 co-brand cards (airline, hotel and store), bar the two IHG cards re-read on Dec 31. Re-read
+# in full before the review interval is shortened for fee-carrying cards, so none starts overdue.
+# Southwest's program changed on Jan 1, 2027, and Capital One's partner cards keep their printed
+# rates until the February reset.
+COBRAND_2027_01: dict[str, tuple[str, frozenset[str]]] = {
+    "0cbf05e18e22a695604a0b03cc685c93aeee9f63": (
+        "2027-01-01",
+        frozenset(
+            {
+                "amex-delta-skymiles-blue",
+                "amex-delta-skymiles-gold",
+                "amex-delta-skymiles-platinum",
+                "amex-delta-skymiles-reserve",
+                "amex-hilton-honors",
+                "amex-hilton-honors-aspire",
+                "amex-hilton-honors-surpass",
+                "amex-marriott-bonvoy-bevy",
+                "amex-marriott-bonvoy-brilliant",
+                "capital-one-bass-pro-cabelas-club",
+                "capital-one-bjs-one",
+                "capital-one-bjs-one-plus",
+                "capital-one-key-rewards",
+                "capital-one-kohls-rewards",
+                "capital-one-rei-co-op",
+                "capital-one-tmobile",
+                "chase-amazon-prime-visa",
+                "chase-disney-premier",
+                "chase-marriott-bonvoy-bold",
+                "chase-marriott-bonvoy-boundless",
+                "chase-southwest-rapid-rewards-plus",
+                "chase-southwest-rapid-rewards-premier",
+                "chase-southwest-rapid-rewards-priority",
+                "chase-united-club-infinite",
+                "chase-united-explorer",
+                "chase-united-quest",
+                "chase-world-of-hyatt",
+                "citi-aadvantage-executive",
+                "citi-aadvantage-globe",
+                "citi-aadvantage-mileup",
+                "citi-aadvantage-platinum-select",
+                "citi-att-points-plus",
+                "citi-best-buy-visa",
+                "citi-bloomingdales",
+                "citi-costco-anywhere-visa",
+                "citi-dillards",
+                "citi-exxonmobil-smart-card-plus",
+                "citi-goodyear",
+                "citi-home-depot-consumer",
+                "citi-llbean",
+                "citi-macys",
+                "citi-tractor-supply",
+                "citi-wayfair",
+                "wells-fargo-choice-privileges",
+                "wells-fargo-choice-privileges-select",
+                "wells-fargo-one-key",
+                "wells-fargo-one-key-plus",
+            }
+        ),
+    ),
+}
+
+# The REI card held "lounge_access" twice after the co-brand refresh: the checked "none", and
+# below it an older null that won. Removing the null changed a served fact, so the card is
+# recorded again against the commit that fixed it. The check is the same one, on 2027-01-01.
+COBRAND_2027_01_REI: dict[str, tuple[str, frozenset[str]]] = {
+    "2ec73e73c304186d9caa565caf3aadab93d912aa": (
+        "2027-01-01",
+        frozenset({"capital-one-rei-co-op"}),
+    ),
+}
+
 LEDGER = {
     **BACKFILL,
     **NOVEMBER_2026,
@@ -427,6 +564,9 @@ LEDGER = {
     **US_BANK_2026_12,
     **YEAR_END_2026,
     **CITI_2026_12,
+    **PROPRIETARY_2027_01,
+    **COBRAND_2027_01,
+    **COBRAND_2027_01_REI,
 }
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.

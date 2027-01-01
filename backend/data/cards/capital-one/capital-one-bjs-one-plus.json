@@ -51,7 +51,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "The 5%/2% rate requires a BJ's Club+ membership ($120/yr, the club's premium tier); with a BJ's Club membership you get the lesser BJ's One card instead (3%/1.5%). Club+ on its own pays 2% back on most BJ's purchases, capped at $500 in rewards a year, but cardholders earn under the card's terms instead, with no cap. Gas at BJ's Gas is a 15¢/gal discount at the pump, not rewards, and BJ's Gas purchases don't earn. Eye exams, tax, bottle deposits, alcohol, tobacco, lottery, gift cards and propane don't earn, and neither do same-day delivery and pickup fees, BJ's Gas, or purchases through PayPal and other third-party wallets.",
+  "earn_note": "The 5%/2% rate requires a BJ's Club+ membership ($120/yr, the club's premium tier); with a BJ's Club membership you get the lesser BJ's One card instead (3%/1.5%). Club+ on its own pays 2% back on most BJ's purchases, capped at $500 in rewards a year, but cardholders earn under the card's terms instead, with no cap. Gas at BJ's Gas is a 15¢/gal discount at the pump, not rewards. To get it you pay with the card and scan your membership card. Capital One's list of purchases that don't earn: eye exams, shipping, sales tax, bottle deposits, alcohol, tobacco, lottery tickets, gift cards, propane, BJ's Gas, online optical purchases, membership fees and add-ons, warranties and protection plans, services that third parties provide for BJ's such as BJ's Travel, and BJ's B2B and Global Sales transactions.",
   "points": {
     "redeemable": "store_only",
     "currency": "BJ's Rewards (cash back)",
@@ -99,7 +99,7 @@
       "level": "none"
     }
   ],
-  "protection_note": "No purchase protection, extended warranty, or travel coverage documented in the cardholder agreement: identical thin protection profile to the base BJ's One. The higher earn rate is the entire pitch; there's no insurance upside to holding the '+' version.",
+  "protection_note": "No purchase protection, extended warranty, or travel coverage in the card's Guide to Benefits: identical thin protection profile to the base BJ's One. The higher earn rate is the entire pitch; there's no insurance upside to holding the '+' version.",
   "rental_note": "No rental car coverage of any kind.",
   "status_perks": [],
   "services": [

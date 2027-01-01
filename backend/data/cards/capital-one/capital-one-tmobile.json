@@ -23,8 +23,8 @@
   "returned_payment_fee": null,
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "One-time $50 T-Mobile wireless bill credit",
-    "requirement": "approval for a new T-Mobile Visa opened through an official T-Mobile channel showing the offer by 11/18/2026; one per wireless account, account open and in good standing when the credit applies",
+    "bonus": "Up to $125 in T-Mobile Rewards",
+    "requirement": "$25 for opening a new T-Mobile Visa account, plus $100 after spending $500 outside of T-Mobile on net purchases in the first 90 days; valid through January 4, 2027, one promotional offer per T-Mobile login",
     "estimated_value": null
   },
   "verdict": {
@@ -60,7 +60,7 @@
       }
     ],
     "per_100k": "$1,000 toward a T-Mobile bill or device, no other redemption exists",
-    "note": "A closed-loop currency, not cash back: there's no statement credit, gift card, or Capital One redemption option. Rewards don't expire just because you leave T-Mobile, but you lose access to the redemption options that need an active T-Mobile account."
+    "note": "A closed-loop currency, not cash back: there's no statement credit, gift card, or Capital One redemption option. Rewards don't expire just because you leave T-Mobile, but you lose access to the redemption options that need an active T-Mobile account. Rewards can't be used for recurring payments."
   },
   "transfer_partners": {
     "airline_count": 0,

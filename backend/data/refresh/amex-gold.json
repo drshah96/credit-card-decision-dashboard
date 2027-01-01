@@ -1,14 +1,32 @@
 {
   "card_id": "amex-gold",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "852eca3574f1994235e87a62b709eb88b252d4b6658dc0d1d779d551dbdfb472",
-    "documents": [],
+    "facts_sha256": "9796f2844e96cd17e938d00dd907a9f83b517c807c6a24548dd37e7059008c84",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-charge/american-express-gold-card-09-30-2026.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/gold/explore-benefits"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/content/dam/amex/us/rewards/membership-rewards/mr-terms-conditions-november-2026.pdf"
+      }
+    ],
     "not_checked": [
+      "redemption",
       "transfer_partners"
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners. Some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "note": "Checked on 2027-01-01 against the Card Member Agreement as of 09/30/2026, Amex's benefit terms, the Membership Rewards terms (November 2026) and the product page. APRs are worked out from the agreement's margins at 7.25% prime, not read, because the application terms page returns 403. Not checked: point values and the transfer partner list, which sit behind a login."
   }
 }

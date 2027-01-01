@@ -1,16 +1,29 @@
 {
   "card_id": "capital-one-platinum",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:93b8c86d046b1478ff85c14da6d4582c3938a1c9",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "3409f07507354f84f9369840ec6a2d7cd1f1e658a3c67120bb4fcfcd6ab400a6",
-    "documents": [],
-    "not_checked": [
-      "rates_and_fees",
-      "insurance",
-      "insurance_limits"
+    "facts_sha256": "98237979b415ac01b1b5a36704e017ba556452f6f6f916e71299f7af8d686c82",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/platinum/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43579.en-US.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/credit-cards/compare/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: some rates and fees, insurance benefits, and insurance dollar limits."
+    "not_checked": [
+      "insurance",
+      "insurance_limits",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Capital One's application terms for Platinum and the product and compare pages. Rates and fees were read this time. Not checked: the protections, because no Capital One guide names this card or its network, and the authorized-user fee."
   }
 }

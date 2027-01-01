@@ -1,14 +1,39 @@
 {
   "card_id": "capital-one-venture",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "8b76fac2f5f85f5c613687b8b6a8698db8380e7f8d7a4a2de4167b00ea563b69",
-    "documents": [],
-    "not_checked": [
-      "rates_and_fees"
+    "facts_sha256": "0f5c86b9f2759a93ab36085a57844b9293cb14b76fb5f00b0c6a66c6a54892f0",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/venture/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43814.en-US.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/discover-benefits-guides/discover-english.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.capitalone.com/credit-cards/disclosures/additional-benefit-terms/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.capitalone.com/credit-cards/lounges/"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: some rates and fees. The cash advance APR is worked out from the Prime Rate change, not read."
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Capital One's application terms for Venture, the product page, the benefit terms, the Guide to Benefits in effect 02/01/2026, the transfer partner page (Nov 2, 2026) and the lounge page. Rates and fees were read this time. Not checked: what authorized users get, and which network new accounts are issued on."
   }
 }

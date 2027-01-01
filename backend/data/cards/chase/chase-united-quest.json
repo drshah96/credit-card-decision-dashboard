@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.99%-28.49%",
-  "balance_transfer_apr": "19.99%-28.49%",
+  "variable_apr": "20.24%-28.74%",
+  "balance_transfer_apr": "20.24%-28.74%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "Up to $40",
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "60,000 miles + 500 Premier qualifying points",
-    "requirement": "after you spend $4,000 in purchases in the first 3 months from account opening (plus another 10,000 miles for adding an authorized user in the same window, up to 70,000 miles total)",
-    "estimated_value": "$780 for the miles alone, per this card's best redemption cpp"
+    "bonus": "80,000 miles + 500 Premier qualifying points",
+    "requirement": "after you spend $4,000 in purchases in the first 3 months from account opening (plus another 10,000 miles for adding an authorized user in the same window, up to 90,000 miles total)",
+    "estimated_value": "$1,040 for the miles alone, per this card's best redemption cpp"
   },
   "verdict": {
     "status": "situational",
@@ -121,7 +121,7 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "$200 in United TravelBank cash, deposited automatically at account opening and again each account anniversary; no spend threshold required.",
+      "description": "$200 in United TravelBank cash, deposited automatically at account opening and again each account anniversary; no spend threshold required. The anniversary deposit lands within 4 weeks and expires 12 months after it is issued.",
       "tips": [
         "The easiest credit on this card: it lands automatically and TravelBank cash can be used toward almost any United ticket."
       ]
@@ -148,7 +148,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Statement credits on prepaid stays booked through United's Renowned Hotels portal.",
+      "description": "Statement credits on prepaid stays booked through United's Renowned Hotels portal, counted per account anniversary year.",
       "tips": [
         "Requires prepaying through the Renowned Hotels portal, not a direct hotel booking."
       ]
@@ -161,9 +161,9 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "Monthly U.S. rideshare statement credit after enrollment, with a bumped December credit.",
+      "description": "Monthly U.S. rideshare statement credit, with a bumped December credit. It runs from the day after you enroll to the end of that calendar year, so you enroll again each year.",
       "tips": [
-        "Enroll once, then a monthly rideshare habit captures it automatically."
+        "Enroll each year, then a monthly rideshare habit captures it automatically."
       ]
     },
     {
@@ -174,7 +174,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "$40 in United TravelBank cash, up to $80 per anniversary year, on your 1st and 2nd Avis or Budget rental booked through cars.united.com and paid with this card.",
+      "description": "$40 in United TravelBank cash, up to $80 per anniversary year, on your 1st and 2nd Avis or Budget rental of at least 2 days booked through mileageplustravel.united.com and paid with this card.",
       "tips": [
         "Only useful if you already rent from Avis/Budget specifically."
       ]
@@ -187,7 +187,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "Statement credit on bookings with JSX, a semi-private hop-on jet service in limited U.S. markets.",
+      "description": "Statement credit per account anniversary year on flights bought directly from JSX, a semi-private hop-on jet service in limited U.S. markets.",
       "tips": [
         "Irrelevant unless JSX flies a route you'd actually use."
       ]
@@ -200,7 +200,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "Combined monthly Instacart statement credits, plus a 3-month complimentary Instacart+ trial (then 50% off the annual rate through 12/31/27).",
+      "description": "Combined monthly Instacart statement credits through Dec 31, 2027, plus a 3-month complimentary Instacart+ trial (then 50% off the annual rate through Dec 31, 2027). After that the membership renews at $99 a year.",
       "tips": [
         "Monthly, no rollover; needs recurring Instacart orders to capture in full."
       ]
@@ -273,7 +273,7 @@
     {
       "name": "Premier Qualifying Points",
       "strength": 3,
-      "note": "1,000 PQP bonus annually plus 1 PQP per $20 spent, capped at 18,000/yr, a real dent toward Premier Silver/Gold if you already fly United a lot."
+      "note": "1,000 PQP bonus annually plus 1 PQP per $20 spent, capped at 18,000/yr, a real dent toward Premier Silver/Gold if you already fly United a lot. The 1,000 PQP bonus needs the account open on Dec 31 of the prior year and sits outside the 18,000 cap."
     },
     {
       "name": "Global Economy Plus upgrades",

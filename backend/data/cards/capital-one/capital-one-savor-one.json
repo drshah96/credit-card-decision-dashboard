@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "29.24%",
-  "balance_transfer_apr": "29.24%",
+  "variable_apr": "29.49%",
+  "balance_transfer_apr": "29.49%",
   "balance_transfer_fee": "$0 at the standard Transfer APR, or 4% at any promotional APR Capital One may offer",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.24%",
+  "cash_advance_apr": "29.49%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -79,12 +79,12 @@
       "is_base": true
     }
   ],
-  "earn_note": "The rates match the no-fee Savor card, including 5% on Capital One Travel bookings and 8% on Capital One Entertainment. It charges $39/yr and targets fair credit rather than excellent credit. It exists as an approval path, not a better rewards card.",
+  "earn_note": "The rates match the no-fee Savor card, including 5% on Capital One Travel bookings and 8% on Capital One Entertainment. It charges $39/yr and targets fair credit rather than excellent credit. It exists as an approval path, not a better rewards card. The grocery rate also leaves out warehouse clubs and discount stores, and groceries bought at a gas station or convenience store earn 1%.",
   "points": {
     "currency": "Cash Back",
     "redemption_options": [
       {
-        "method": "Statement credit / check / gift card / Amazon / PayPal",
+        "method": "Statement credit / check / gift card / Amazon / PayPal (if enrolled before Nov 24, 2026)",
         "cpp": 1.0,
         "best": true
       }
@@ -95,7 +95,7 @@
   "transfer_partners": {
     "airline_count": 0,
     "hotel_count": 0,
-    "highlight": "Cash back isn't transferable. Redeem it as a statement credit or check, for gift cards, or through Capital One Travel or Entertainment.",
+    "highlight": "Cash back can't go to airline or hotel partners, though Capital One may let you move it between certain Capital One rewards accounts. Redeem it as a statement credit or check, for gift cards, or through Capital One Travel or Entertainment.",
     "recent_changes": "Not applicable."
   },
   "credits": [],
@@ -191,6 +191,12 @@
     "note": "No cost to add trusted users: an easy way to consolidate household dining/grocery spend onto the flat 3% categories."
   },
   "timeline": [
+    {
+      "date": "Nov 24, 2026",
+      "type": "neutral",
+      "badge": "Paused",
+      "text": "Capital One paused new enrollments in PayPal Pay with Rewards. Cards enrolled before this date can still spend cash back at PayPal checkout."
+    },
     {
       "date": "2025",
       "type": "add",

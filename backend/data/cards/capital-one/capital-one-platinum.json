@@ -12,11 +12,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "29.24%",
-  "balance_transfer_apr": "29.24%",
+  "variable_apr": "29.49%",
+  "balance_transfer_apr": "29.49%",
   "balance_transfer_fee": "$0 at the standard Transfer APR, or 4% at any promotional APR Capital One may offer",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.24%",
+  "cash_advance_apr": "29.49%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -35,7 +35,7 @@
     "currency": "No rewards program",
     "redemption_options": [],
     "per_100k": "$0, no rewards program",
-    "note": "This card has no points or cash-back program of any kind. Its entire value proposition is credit access: reporting to all three credit bureaus and an automatic review for a higher credit line after 6 months of on-time payments."
+    "note": "This card has no points or cash-back program of any kind. Its entire value proposition is credit access: reporting to the major credit bureaus and an automatic review for a higher credit line in as little as 6 months."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -52,15 +52,15 @@
   "services": [
     {
       "name": "No annual fee",
-      "detail": "$0/year, with a variable 29.24% APR on purchases and cash advances and no introductory 0% period."
+      "detail": "$0/year, with a variable 29.49% APR on purchases and cash advances and no introductory 0% period."
     },
     {
       "name": "Automatic credit line review",
-      "detail": "Capital One automatically considers cardholders for a higher credit line after 6 months of on-time payments, the core reason this card exists."
+      "detail": "Capital One automatically considers cardholders for a higher credit line in as little as 6 months, the core reason this card exists."
     },
     {
       "name": "Credit bureau reporting",
-      "detail": "Reports payment activity to all three major credit bureaus, which is the entire point of holding this card."
+      "detail": "Reports payment activity to the major credit bureaus, which is the entire point of holding this card."
     },
     {
       "name": "Security & account tools",

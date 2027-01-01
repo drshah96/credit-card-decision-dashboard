@@ -361,6 +361,13 @@ drops to 30 days regardless (no automated change signal means the human check is
 the only signal), and a card with no source at all gets 30 days for the same
 reason (see `amex-green` in Decision 5).
 
+**Update, 2027-01-01.** The intervals are now live in the MCP server's
+`review_due_on`, with one change the owner made to the table above: the 30-day
+condition is any annual fee, not `annual_fee >= 250`. The 90-day row is then a
+no-fee card with an intro APR or a credit under $100. A card closed to new
+applicants stays at 180 days, which reverses the second override above for
+`amex-green`. See ADR 0003, A29. The rest of this ADR remains a proposal.
+
 **Computed every run, never stored.** No `interval_days` field exists in the
 sidecar, and this is load-bearing rather than incidental. The scheduler reads the
 card JSON and evaluates the rules fresh on each run, so the interval self-corrects

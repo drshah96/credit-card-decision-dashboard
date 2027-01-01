@@ -1,12 +1,40 @@
 {
   "card_id": "amex-marriott-bonvoy-brilliant",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "544e830d6f8de889227c655df3a5940a1efeb59956a397b608f8aefddc9794d9",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "facts_sha256": "5ac48c837e88ed7e1bfa4815eaaf6f9aca63a12ca1e1f7b8639ad24b093fedd2",
+    "documents": [
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/bonvoy-brilliant-amex-card-09-30-2026.pdf"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/TCI_f7502_a11y.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/credit-cards/marriott-bonvoy-brilliant-american-express-card.mi"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/loyalty/redeem/travel/points-to-miles.mi"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://choice-benefit.marriott.com/brilliant"
+      }
+    ],
+    "not_checked": [
+      "insurance_limits",
+      "redemption"
+    ],
+    "note": "Checked on 2027-01-01 against the Card Member Agreement as of 09/30/2026, Amex's product page and benefit policies, and Marriott's card, airline chart and Earned Choice pages. APRs are worked out from the agreement's margins at 7.25% prime, not read. Not checked: the dollar limits on rental, baggage and warranty cover, which no page states, and point values."
   }
 }

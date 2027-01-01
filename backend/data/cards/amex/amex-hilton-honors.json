@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -69,7 +69,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "Unusually strong base rate for a no-fee card: 3× on everything else is higher than most paid cards' catch-all rate. The 5× dining/grocery/gas categories have no stated annual cap.",
+  "earn_note": "Unusually strong base rate for a no-fee card: 3× on everything else is higher than most paid cards' catch-all rate. The 5× dining/grocery/gas categories have no stated annual cap. Superstores, warehouse clubs, convenience stores and meal kits don't count as supermarkets, and gas bought at a supermarket, superstore or warehouse club doesn't count as gas. Those earn the 3× base rate.",
   "points": {
     "currency": "Hilton Honors",
     "redemption_options": [
@@ -134,18 +134,18 @@
     },
     {
       "coverage": "Purchase protection",
-      "detail": "90 days from purchase",
+      "detail": "$1,000/purchase · $50,000/yr · 90 days from purchase",
       "level": "mid"
     }
   ],
   "protection_note": "Almost no travel insurance: no trip delay, trip cancellation or baggage coverage. Car rental loss and damage is the exception. This is a free card built for earning Hilton points, not for protecting trips.",
-  "rental_note": "Car Rental Loss and Damage Insurance covers up to $50,000 per rental agreement for up to 30 consecutive days. Not available to New York State residents.",
+  "rental_note": "Car Rental Loss and Damage Insurance covers up to $50,000 per rental agreement for up to 30 consecutive days. Not available to New York State residents, or for vehicles rented in Australia, Italy or New Zealand.",
   "lounge_access": "none",
   "status_perks": [
     {
       "name": "Hilton Honors Gold via spend",
       "strength": 3,
-      "note": "Spend $20,000 on the card in a calendar year and Hilton upgrades you to Gold, which is where the free breakfast and room upgrades start."
+      "note": "Spend $20,000 on the card in a calendar year and Hilton upgrades you to Gold, which is where the free breakfast and room upgrades start. The upgrade lasts through the end of the next calendar year."
     },
     {
       "name": "Hilton Honors Silver Status",
@@ -154,6 +154,10 @@
     }
   ],
   "services": [
+    {
+      "name": "Global Assist Hotline",
+      "detail": "Coordinates medical, legal and travel help when you are more than 100 miles from home. You pay for any services it arranges."
+    }
   ],
   "additional_cards": {
     "title": "Additional cards",
