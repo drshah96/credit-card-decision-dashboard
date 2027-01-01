@@ -37,6 +37,11 @@ def _cards() -> list[Card]:
         ("when your balance reaches 130,000 TQPs by Dec 31, 2027", date(2027, 12, 31)),
         ("reach it by 12/31/27", date(2027, 12, 31)),
         ("apply by March 2027", date(2027, 3, 31)),
+        ("Plan on both ending Dec 31, 2027", date(2027, 12, 31)),
+        ("runs from activation to Dec 31, 2029", date(2029, 12, 31)),
+        ("activated 09/01/2026 to 12/31/2027", date(2027, 12, 31)),
+        ("through December 31st, 2027", date(2027, 12, 31)),
+        ("activate by December 31st, 2027", date(2027, 12, 31)),
         ("Partner perks (through 2027)", date(2027, 12, 31)),
         ("running through the Dec 31, 2027 promo window", date(2027, 12, 31)),
         ("Redeemable through Nov 30, 2026.", date(2026, 11, 30)),
@@ -67,6 +72,9 @@ def test_text_without_an_end_date_has_none():
     assert dates_in("unlocked by spending $15,000 in 2027", CHECKED) == []
     assert dates_in("They post by March 1 each year", CHECKED) == []
     assert dates_in("issued by Citi since 2024", CHECKED) == []
+    # "to" counts only the same way, so a range of rates is not a range of dates.
+    assert dates_in("the rate went from 3× to 4× in 2025", CHECKED) == []
+    assert dates_in("up to $500 a year through statement credits", CHECKED) == []
 
 
 def test_past_quarters_in_freedom_flexs_real_note_never_make_it_overdue():
@@ -86,6 +94,24 @@ def test_the_sapphire_reserve_wording_that_went_unread_is_read_now():
     assert dates_in("activate by December 31, 2026", CHECKED) == [date(2026, 12, 31)]
     for phrase in ("through 12/31/26", "by December 31, 2026", "by 12/31/26"):
         assert DATED_PHRASE.search(phrase), phrase
+
+
+@pytest.mark.parametrize("text", ["thru 13/31/26", "by February 30, 2027", "through Feb 30, 2027"])
+def test_a_date_that_cannot_exist_is_no_date_and_never_raises(text):
+    """A typo like this in a card used to raise inside every response that served the card."""
+    assert dates_in(text, CHECKED) == []
+    assert DATED_PHRASE.search(text), "the wording test would still name the card"
+
+
+@pytest.mark.parametrize(
+    "text",
+    ["through 12-31-27", "thru 12/31/'27", "through 12/31", "by December 31 of 2027"],
+)
+def test_the_guard_flags_dated_wording_the_parser_cannot_read(text):
+    """The guard is looser than the parser. If it only matched what the parser reads, the test
+    built on it could never fail."""
+    assert dates_in(text, CHECKED) == []
+    assert DATED_PHRASE.search(text)
 
 
 def test_no_dated_wording_in_served_text_escapes_the_parser():
