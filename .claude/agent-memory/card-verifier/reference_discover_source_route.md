@@ -59,3 +59,19 @@ calendar exists anywhere).
   every current card page.
 - There is no first-late-fee waiver in the current agreements. It appears only in
   legacy Discover Bank agreements.
+
+**Re-read 2027-01-01.**
+- Per-card rates are public after all: the "Rates And Fees Information" block on category pages
+  such as `discover.com/credit-cards/no-annual-fee-credit-cards/` and
+  `.../student-credit-card/` prints each card's purchase, transfer and cash advance APR. The
+  agreement (index at `capitalone.com/credit-cards/lp/credit-card-agreements/`, still the
+  Q3 2026 version) gives only line-wide ranges. A guessed q4-2026 URL returns 403.
+- **Quarterly 5% categories are announced in Capital One's newsroom**, not on Discover's
+  calendar page, which still shows an error. The Q1 2027 release is dated December 1, 2026 and
+  names Discover it, Discover it Student, Discover it Secured Cash Back and Discover More, with
+  a $1,500 combined cap. It gives no last day to activate.
+- Capital One's migration page says primary cardholders keep their account number while
+  authorized users and joint holders get a new one. No current page dates the migration.
+- CreditWise is Capital One's service. No page says the score appears on the statement.
+- Discover it Cash Back advertises a $200 bonus after $500 in 3 months, on top of the Match,
+  which does not double it.

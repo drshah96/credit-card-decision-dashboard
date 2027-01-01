@@ -60,3 +60,22 @@ entries stay unverified and absence never proves a card lacks a coverage.
 
 **Offer terms route, found 2026-11-07:**
 `secure.bankofamerica.com/apply-now-services/credit-cards/rest/get-disclosures/v1/usa/show-in-browser?cId={campaignid}&poCd={code}&locale=en_US&isMobile=true`
+
+**Re-read 2027-01-01.** The offer disclosure route above still works and is the only current
+source of rates: it printed "As of 12/31/2026 the index was 7.25%", while the card index, the
+product pages and the sample agreements (Prime as of 09/30/2026) still showed rates 0.25 points
+lower. Take the campaign ID and offer code from the card's Terms & Conditions link on
+`bankofamerica.com/credit-cards/`. WebFetch saves the PDF and the Read tool opens it.
+
+- Product pages returned "this page is temporarily unavailable" all day, sometimes with the
+  old copy still rendered underneath. Do not take rates from them.
+- Benefit lists with limits are public for the two premium cards only:
+  `/credit-cards/premium-benefits/` (Premium Rewards) and `/credit-cards/premium-elite-benefits/`
+  (Elite). For every other card the disclosure says only "Details accompany new account
+  materials", so insurance rows stay unconfirmed.
+- The BofA Rewards page now says accounts enrolled in Preferred Rewards before May 26, 2026
+  "may be eligible for an extended card benefit", with no duration. The older "before May 1,
+  keep it for at least six months" wording is gone.
+- Airline incidental credits exclude Allegiant, Spirit and Sun Country and run per calendar year.
+- Secured cards: the disclosure gives a second way to get the deposit back, by paying in full
+  and closing, "up to two billing cycles plus ten days".
