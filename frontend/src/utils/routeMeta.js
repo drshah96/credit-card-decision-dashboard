@@ -8,41 +8,10 @@
 export const SITE_URL = "https://thewalletaudit.com";
 
 /**
- * The freshness claim the footer makes ("offers as of ..."). One place, on
- * purpose: the footer's hand-written copy went stale within a day of the
- * month changing (issue #154). A weekly workflow opens an issue when this falls
- * 75+ days behind, asking for a data re-verification before it is bumped.
- */
-export const TERMS_AS_OF = "November 2026";
-
-/**
- * The date the last issuer-by-issuer re-verification finished, as opposed to
- * TERMS_AS_OF's month-level claim about the offers themselves. Kept separate
- * because the two answer different questions: TERMS_AS_OF is the freshness
- * disclaimer, this is the audit trail. Bump it only when every issuer has
- * actually been re-checked against official sources, not on incidental edits
- * to a single card. Update CARDS_LAST_AUDITED with it.
- */
-export const LAST_AUDITED = "November 13, 2026";
-
-/**
- * How many cards that re-check really covered. The November pass checked 89
- * cards on November 7 and the 19 retail co-brands on November 13. It could not
- * read U.S. Bank Split, whose page is gone.
- */
-export const CARDS_LAST_AUDITED = 108;
-
-/**
  * How many cards are in the catalogue. Hardcoded because the Footer renders in
  * the app shell with no card data in scope, and fetching the catalogue just to
  * print a number in a disclaimer isn't worth a network dependency. A test
  * counts the card JSON files and fails if this drifts.
- *
- * It deliberately does not mean "how many cards the last audit covered". The
- * footer used to spend this number and LAST_AUDITED in one sentence, which made
- * adding a card assert that the new card had been re-verified on a date that
- * predated it. The two are separate claims in the copy now, so this can track
- * the file count honestly.
  */
 export const CARDS_AUDITED = 109;
 export const SITE_NAME = "The Wallet Audit";

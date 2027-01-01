@@ -6,6 +6,7 @@ from fastapi.testclient import TestClient
 
 from backend.main import app
 from backend.models import Card
+from backend.refresh import catalog
 from backend.services.cards import _has_lounge_access
 
 client = TestClient(app)
@@ -1319,3 +1320,26 @@ def test_small_responses_are_not_gzipped() -> None:
 
     assert response.status_code == 200
     assert "content-encoding" not in response.headers
+
+
+def test_card_detail_serves_the_day_each_card_was_last_checked():
+    """From the same records, and by the same rule, as the MCP server's verified_on."""
+    records = Path(__file__).parents[2] / "backend" / "data" / "refresh"
+    ids = [card["id"] for card in client.get("/api/cards").json()]
+    served = client.get("/api/cards/detail", params={"ids": ",".join(ids)}).json()
+    assert len(served) == len(ids) == 109
+    for card in served:
+        record = json.loads((records / f"{card['id']}.json").read_text())
+        assert card["last_checked_on"] == record["last_verified_ok_at"], card["id"]
+    assert client.get("/api/cards/amex-green").json()["last_checked_on"] == "2026-11-08"
+
+
+def test_a_card_edited_since_its_check_serves_no_date(monkeypatch):
+    digests = catalog.read_facts_digests() | {"amex-gold": "edited"}
+    monkeypatch.setattr(catalog, "read_facts_digests", lambda: digests)
+    catalog.last_checked_dates.cache_clear()
+    try:
+        assert client.get("/api/cards/amex-gold").json()["last_checked_on"] is None
+        assert client.get("/api/cards/amex-platinum").json()["last_checked_on"] == "2026-12-31"
+    finally:
+        catalog.last_checked_dates.cache_clear()

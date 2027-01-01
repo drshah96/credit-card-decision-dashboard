@@ -1472,7 +1472,8 @@ holds. Publishing "realistic" here would be false, and field names are one-way.
   branch, covers admins and blocks force pushes (read from the GitHub API on 2026-11-06), so
   `checksPass` would only repeat a check that already passed.
 - **`TERMS_AS_OF` age left CI.** A date passing 75 days failed the required `frontend` check
-  with no code change. `terms-freshness.yml` now opens an issue weekly instead.
+  with no code change. `terms-freshness.yml` opened an issue weekly instead, until 2027-01-01,
+  when each card's page began showing its own check date and the sitewide one was removed.
 
 **A15. Rankings use a best case, so the wording says so.** `best_cpp` is the value of the
 redemption option flagged as best, and the methodology page calls it the "best realistic
@@ -1650,6 +1651,12 @@ purpose, and contract 1.1.0.
   have come due on 2026-12-08 and shown as overdue after: it carries a $150 fee, and its only
   check is the owner's, in a browser, on 2026-11-08. Slate Edge, Split and the ExxonMobil card
   are the other three closed cards.
+- **Review dates land on the first of the month, on the owner's call.** Contract 1.3.1, the
+  same day. Once a card's interval has run out, its date moves to the next 1st, so the cards
+  checked on December 31 and January 1 all come due on February 1, not on January 30 and 31.
+  An interval can therefore run up to a month long. A date set by a term ending or changing
+  is left exact, because moving it later would vouch for the term after it ended: the four
+  cards with a quarterly category still come due on March 31.
 - **Two phrasings the parser could not read now count as end dates.** "through 12/31/26" has a
   two-digit year, and "activate by December 31, 2026" leads with "by". Both were on Chase cards
   whose benefits ended unflagged. `end_dates.py` reads a short year in a numeric date, and a

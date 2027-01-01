@@ -1,6 +1,6 @@
 """The published identity of the server. Changing the surface needs a new version entry."""
 
-CONTRACT_VERSION = "1.3.0"
+CONTRACT_VERSION = "1.3.1"
 
 # Maps each published version to the SHA-256 of its canonical tools/list surface.
 PUBLISHED_SURFACES: dict[str, str] = {
@@ -15,6 +15,9 @@ PUBLISHED_SURFACES: dict[str, str] = {
     # carries, where it was always 180, and dates written as "12/31/26" or "by <date>" now
     # count as end dates (ADR 0003 A29).
     "1.3.0": "9e6d046a8c200c8b6254b0b0b5a171ef8536377e5983d9e0e41f1d39ee7e99f2",
+    # No tool or field changes. Once a card's interval runs out, review_due_on moves to the
+    # first of the month, so checks made a day apart come due together. End dates stay exact.
+    "1.3.1": "e6cd7e9176052b3f594ab2d07a73c3a11637a3247c81a2621c9a82d9eded8866",
 }
 
 SERVER_NAME = "thewalletaudit"

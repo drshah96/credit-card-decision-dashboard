@@ -19,10 +19,11 @@ plainly rather than padding the list.
 
 Every card in the catalog is hand-authored as JSON, sourced from the issuer's own
 cardmember agreement and pricing terms rather than from aggregators, and reviewed
-in git like code. 108 of the 109 cards were re-checked against issuer terms in
-November 2026. The other one, U.S. Bank Split, is no longer offered on
-usbank.com and its terms page is gone, so its rates and fees couldn't be
-re-checked.
+in git like code. 108 of the 109 cards were re-checked against issuer terms on
+December 31, 2026 and January 1, 2027. The other one, the American Express Green
+Card, is closed to new applicants and Amex no longer publishes its terms, so it
+keeps its check from November 2026. U.S. Bank Split is also no longer offered,
+so its rates and fees couldn't be confirmed.
 
 ### The four main pages
 
@@ -194,12 +195,13 @@ The answers are built so an agent can't mistake a gap for a fact:
   checked against issuer documents, and the areas that check could not confirm. A
   card with no recorded check says `not_verified` rather than borrowing a date.
 - **A check expires on time:** each card has a date after which its check
-  shouldn't be relied on. That's 30 days after the check for a card with an annual
-  fee or a credit worth $100 or more a year, 90 days for a no-fee card with an
-  intro APR or a smaller credit, and 180 days for the rest, including any card
-  closed to new applicants. It comes sooner if a
-  rate or credit in the card's data ends or changes first, such as a quarterly
-  category. Once that date passes, the card is flagged `review_overdue`.
+  shouldn't be relied on. A check lasts 30 days for a card with an annual fee or
+  a credit worth $100 or more a year, 90 days for a no-fee card with an intro APR
+  or a smaller credit, and 180 days for the rest, including any card closed to
+  new applicants. The date is the first of the month once that time has run out.
+  It comes sooner if a rate or credit in the card's data ends or changes first,
+  such as a quarterly category. Once that date passes, the card is flagged
+  `review_overdue`.
 - **Unknown is never "none":** a rate or fee missing from the catalog comes back as
   `not_recorded`, not as a blank an agent could read as zero.
 - **It says when a card can't be got or spent:** `open_to_new_applicants` is

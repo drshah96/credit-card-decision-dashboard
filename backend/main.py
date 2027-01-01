@@ -14,7 +14,8 @@ from starlette.routing import Route
 
 from backend.db import engine
 from backend.mcp_server import mcp_endpoint
-from backend.models import Card, CardFeedbackIn, CardSummary, ClientErrorIn, EventIn
+from backend.models import Card, CardDetail, CardFeedbackIn, CardSummary, ClientErrorIn, EventIn
+from backend.refresh.catalog import last_checked_dates
 from backend.services.cards import get_card, get_card_summaries, get_cards
 from backend.services.errors import record_client_error
 from backend.services.events import record_page_view
@@ -161,8 +162,12 @@ def list_cards() -> list[CardSummary]:
     return get_card_summaries()
 
 
-@app.get("/api/cards/detail", response_model=list[Card])
-def list_card_details(ids: str = "") -> list[Card]:
+def _with_last_checked(card: Card) -> CardDetail:
+    return CardDetail(**card.model_dump(), last_checked_on=last_checked_dates().get(card.id))
+
+
+@app.get("/api/cards/detail", response_model=list[CardDetail])
+def list_card_details(ids: str = "") -> list[CardDetail]:
     """Full detail for multiple cards in one request, given a comma-separated
     `ids` query param. Registered above /api/cards/{card_id} — as a literal
     path, it has to be matched before that param route, or "detail" would be
@@ -170,16 +175,16 @@ def list_card_details(ids: str = "") -> list[Card]:
     lineup (e.g. an issuer's full set) fetch them all in one round trip
     instead of fanning out into a separate request per card."""
     card_ids = [i for i in ids.split(",") if i]
-    return get_cards(card_ids)
+    return [_with_last_checked(card) for card in get_cards(card_ids)]
 
 
-@app.get("/api/cards/{card_id}", response_model=Card)
-def get_card_detail(card_id: str) -> Card:
+@app.get("/api/cards/{card_id}", response_model=CardDetail)
+def get_card_detail(card_id: str) -> CardDetail:
     """Return full detail for a single card."""
     card = get_card(card_id)
     if card is None:
         raise HTTPException(status_code=404, detail=f"Card '{card_id}' not found.")
-    return card
+    return _with_last_checked(card)
 
 
 def _referrer_host(referrer: str | None) -> str | None:
