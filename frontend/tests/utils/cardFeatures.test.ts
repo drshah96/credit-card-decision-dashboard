@@ -99,8 +99,9 @@ describe("availableFeatures against real cards", () => {
     expect(LIKED_FEATURE_LABELS.intro_apr_purchases).not.toBe(
       LIKED_FEATURE_LABELS.intro_apr_balance_transfer,
     );
-    // "0%" is false on five cards (three Bilt at 10%, two Discover student at
-    // 10.99%), so neither label claims a rate.
+    // An intro rate is not always 0%: three Bilt cards ran at 10% until late
+    // 2026 and two Discover student cards at 10.99%. No card carries one today,
+    // but the labels still claim no rate so the next one doesn't make them wrong.
     for (const label of Object.values(LIKED_FEATURE_LABELS))
       expect(label).not.toContain("0%");
   });

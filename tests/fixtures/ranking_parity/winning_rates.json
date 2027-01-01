@@ -122,7 +122,6 @@
   "amex-blue-cash-preferred": "6% | Select U.S. streaming subscriptions",
   "capital-one-savor": "3% | Popular streaming services: Netflix, Hulu, Disney+",
   "capital-one-savor-one": "3% | Popular streaming services: Netflix, Hulu, Disney+",
-  "chase-ihg-one-rewards-traveler": "3× | Select streaming services, through Dec 31, 2026 (then 2×)",
   "chase-marriott-bonvoy-bold": "2× | Select streaming services",
   "chase-sapphire-preferred": "3× | Select streaming services",
   "chase-united-quest": "2× | Select streaming",
@@ -135,12 +134,10 @@
   "wells-fargo-autograph": "3× | Popular streaming services"
  },
  "utilities": {
-  "chase-ihg-one-rewards-traveler": "3× | Utilities, through Dec 31, 2026 (then 2×)",
   "us-bank-cash-plus": "5% | Two categories you choose each quarter: fast food, home utilities, TV, internet and streaming, department stores, cell phone, electronics stores, sporting goods, furniture stores, movie theaters, ground transportation, gyms/fitness centers, or select clothing stores (first $2,000 combined, then 1%)",
   "us-bank-cash-plus-secured": "5% | Two categories you choose each quarter: fast food, home utilities, TV, internet and streaming, department stores, cell phone, electronics stores, sporting goods, furniture stores, movie theaters, ground transportation, gyms/fitness centers, or select clothing stores (first $2,000 combined, then 1%)"
  },
  "phone-internet": {
-  "chase-ihg-one-rewards-traveler": "3× | Internet, cable & phone, through Dec 31, 2026 (then 2×)",
   "chase-marriott-bonvoy-bold": "2× | Internet, cable & phone services",
   "us-bank-cash-plus": "5% | Two categories you choose each quarter: fast food, home utilities, TV, internet and streaming, department stores, cell phone, electronics stores, sporting goods, furniture stores, movie theaters, ground transportation, gyms/fitness centers, or select clothing stores (first $2,000 combined, then 1%)",
   "us-bank-cash-plus-secured": "5% | Two categories you choose each quarter: fast food, home utilities, TV, internet and streaming, department stores, cell phone, electronics stores, sporting goods, furniture stores, movie theaters, ground transportation, gyms/fitness centers, or select clothing stores (first $2,000 combined, then 1%)",
@@ -177,7 +174,7 @@
   "chase-amazon-prime-visa": "5% | Chase Travel purchases, with Prime membership",
   "chase-freedom-flex": "5% | Chase Travel portal",
   "chase-freedom-unlimited": "5% | Chase Travel portal",
-  "chase-ihg-one-rewards-premier": "5× | Travel through Dec 31, 2026, then only airline tickets booked direct and car rentals",
+  "chase-ihg-one-rewards-premier": "5× | Airline tickets bought directly from the airline, and car rental agencies",
   "chase-sapphire-preferred": "5× | Chase Travel portal",
   "chase-sapphire-reserve": "8× | Chase Travel portal",
   "chase-united-quest": "2× | Other travel (airfare, trains, transit, cruises, hotels, cars, rideshare, tolls)",
@@ -234,7 +231,6 @@
  "car-rentals": {
   "amex-gold": "2× | Prepaid car rentals & cruises, via Amex Travel",
   "amex-hilton-honors-aspire": "7× | Select car rentals",
-  "amex-platinum": "2× | Prepaid car rentals & cruises, via Amex Travel",
   "bilt-blue": "3× | Hotels, booked on the Bilt Travel Portal",
   "bilt-obsidian": "4× | Hotels, booked on the Bilt Travel Portal",
   "bilt-palladium": "4× | Hotels, booked on the Bilt Travel Portal",
@@ -249,7 +245,7 @@
   "chase-amazon-prime-visa": "5% | Chase Travel purchases, with Prime membership",
   "chase-freedom-flex": "5% | Chase Travel portal",
   "chase-freedom-unlimited": "5% | Chase Travel portal",
-  "chase-ihg-one-rewards-premier": "5× | Travel through Dec 31, 2026, then only airline tickets booked direct and car rentals",
+  "chase-ihg-one-rewards-premier": "5× | Airline tickets bought directly from the airline, and car rental agencies",
   "chase-sapphire-preferred": "5× | Chase Travel portal",
   "chase-sapphire-reserve": "8× | Chase Travel portal",
   "citi-aadvantage-executive": "12× | Hotels & car rentals, via AAdvantage portals",
@@ -289,7 +285,6 @@
   "chase-amazon-prime-visa": "5% | Chase Travel purchases, with Prime membership",
   "chase-freedom-flex": "5% | Chase Travel portal",
   "chase-freedom-unlimited": "5% | Chase Travel portal",
-  "chase-ihg-one-rewards-premier": "5× | Travel through Dec 31, 2026, then only airline tickets booked direct and car rentals",
   "chase-sapphire-preferred": "5× | Chase Travel portal",
   "chase-sapphire-reserve": "8× | Chase Travel portal",
   "chase-united-club-infinite": "2× | Other travel",

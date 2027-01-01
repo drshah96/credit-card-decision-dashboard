@@ -53,3 +53,48 @@ Freedom card's empty transfer block is confirmable.
   `chase-freedom-unlimited`; suspected on `chase-freedom-flex` and any other Chase
   card with an intro BT period. Re-check with:
   `grep -l '5% of the amount of each transfer' backend/data/cards/chase/*.json`
+
+**Updates from the 2026-12-31 run** (`chase-freedom-flex` and both IHG cards):
+
+- **The Rewards Program Agreement does parse**, correcting the dead-end line above.
+  The product page's "Rewards Program Agreement" link 301s to
+  `asset.chase.com/content/dam/card/rulesregulations/en/RPA{NNNN}_Web.pdf`. WebFetch
+  returns garbage for it but saves the binary, and the Read tool's `pages` argument
+  renders it. It carries dated earn-rate blocks, which is where a phased rate change
+  is spelled out.
+- **The product page APR can lag its own LGC table.** On 2026-12-31 the Freedom Flex
+  page still showed 18.49%-27.99% while its linked table, dated 12/15/2026 at a 7.25%
+  prime, showed 18.74%-28.24%. One more reason to take rates only from the table.
+- **Freedom's 5% calendar is on the product page, but the activation deadline is not.**
+  The deadline is on `chase.com/personal/credit-cards/freedom/flex-learnmore`. The old
+  `freedomfive` URL 301s to the product page. Past quarters drop off the page, so last
+  year's calendar cannot be re-verified.
+- **Rental dollar limits for the Freedom family** are in
+  `.../education/chase-cards/what-to-know-about-chase-freedom-car-rental-insurance`,
+  not in the family benefits guide.
+- **Co-brand cards have `chase.com/personal/credit-cards/{family}/{card}/{card}-protection`
+  and `-perks` pages** with headline insurance limits. They give no rental cap.
+- **A network-tier Guide to Benefits can be cited when the card's own product page
+  links it.** The no-fee IHG card links BGC11364 (World and World Elite Mastercard),
+  which never names the card. A BGC PDF found by search is different: two turned out
+  to belong to other cards, so identify one from its first pages before using it.
+- **`balance_transfer_fee` on `chase-freedom-flex` does carry the intro tier**, so the
+  suspicion above no longer applies to that file.
+- **ihg.com returns 403 to WebFetch.** IHG has no single ratio table, but each partner
+  has its own page at `ihg.com/onerewards/content/us/en/earn-rewards/miles/{partner}`
+  with a "Convert existing points" ratio, and the tier benefits table is at
+  `/onerewards/content/us/en/tier-benefits`. A partner that has ended redirects to
+  `/deals/promotion-ended`. The list at `/earn-rewards/miles` is of partners you earn
+  with on stays, so it does not settle which ones take conversions.
+- **Second pass the same day:**
+  - IHG Premier's agreement is RPA0529 and the no-fee card's is RPA0306, both dated
+    07/03/2026. Each has a "Starting January 1, 2027" earn block, and the cut-over runs
+    by posting date.
+  - IHG Premier has no public Guide to Benefits, so its rental cap, purchase protection
+    account cap and 24-hour travel accident cover cannot be confirmed.
+  - The Freedom Flex Guide to Benefits is BGC11542 (effective 09/20/26), linked from the
+    product page.
+  - Chase's transfer education page names three cards that unlock transfers. The
+    Sapphire Reserve for Business agreement (RPA0544_0545) shows a fourth.
+  - Elite Night Credits are on both IHG product pages: 15 a year plus spend-based ones
+    on Premier, 5 a year on the no-fee card.

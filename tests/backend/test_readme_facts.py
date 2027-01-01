@@ -10,6 +10,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+import pytest
+
 REPO = Path(__file__).parent.parent.parent
 
 
@@ -41,3 +43,25 @@ def test_readme_issuer_table_matches_catalog() -> None:
     )
     assert total == sum(catalog.values())
     assert issuers == len(catalog)
+
+
+def _zero_default_credits() -> tuple[int, int]:
+    """(active credits whose default_value is 0, active credits) across the catalog."""
+    zero = active = 0
+    for p in (REPO / "backend" / "data" / "cards").glob("**/*.json"):
+        if "staging" in p.parts:
+            continue
+        for credit in json.loads(p.read_text())["credits"]:
+            if not credit.get("removed", False):
+                active += 1
+                zero += credit.get("default_value", 0) == 0
+    return zero, active
+
+
+@pytest.mark.parametrize("doc", ["README.md", "CLAUDE.md"])
+def test_the_zero_default_credit_count_matches_the_catalog(doc: str) -> None:
+    """Both files say how many active credits start at $0, and removing a credit moves the
+    count. It sat at "157 of 159" after the year-end refresh had made it 156 of 158."""
+    m = re.search(r"(\d+) of (?:the )?(\d+)\s+active credits", (REPO / doc).read_text())
+    assert m, f"{doc} no longer states 'N of M active credits'"
+    assert (int(m.group(1)), int(m.group(2))) == _zero_default_credits()
