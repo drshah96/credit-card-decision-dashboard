@@ -1,15 +1,41 @@
 {
   "card_id": "chase-ihg-one-rewards-traveler",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2026-12-31",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:c682d51644e6bcf3837a1273e4cd36bf0f6c4779",
     "evidence_scope": "card",
-    "facts_sha256": "b3d9736f67487dbbcd969ff51310d7022567b311a48e91a641ee99e3eb8133c2",
-    "documents": [],
+    "facts_sha256": "f37b22727c9e212c1b868c391e615f063d78d49be16704f7306e600ff121c138",
+    "documents": [
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC62162.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0306_Web.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11364_v2.pdf"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.chase.com/personal/credit-cards/ihg/traveler"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.chase.com/RewardsCategoryFAQs"
+      }
+    ],
     "not_checked": [
       "redemption",
-      "transfer_partners"
+      "transfer_partners",
+      "perks"
     ],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits. Not checked: redemption values and transfer partners."
+    "note": "Checked twice on 2026-12-31 against Chase's pricing table dated 12/15/2026, the Rewards Program Agreement dated 07/03/2026, the Guide to Benefits and the product page. Not checked: redemption values and transfer partners. The World Elite perks and early access to Reward Night sales were not found on any Chase page."
   }
 }

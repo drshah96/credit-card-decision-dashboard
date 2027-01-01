@@ -61,12 +61,13 @@ def test_text_without_an_end_date_has_none():
 
 
 def test_past_quarters_in_freedom_flexs_real_note_never_make_it_overdue():
-    """The note lists 2026's earlier quarters ("Q1 was Norwegian Cruise Line and dining"). None
-    may read as a date, or the card would show as overdue the day it was checked."""
+    """The note names the quarter just gone ("Q4 2026 was grocery stores...") and the ones still
+    to come. None may read as a date, or the card would show as overdue the day it was checked.
+    The only quarter that counts is the one in the earn rate, "This quarter (Q1)"."""
     card = next(c for c in _cards() if c.id == "chase-freedom-flex")
-    assert "Q1 was" in card.earn_note
+    assert "Q4 2026 was" in card.earn_note
     assert dates_in(card.earn_note, CHECKED) == []
-    assert earliest_end(card, CHECKED) == date(2026, 12, 31)
+    assert earliest_end(card, CHECKED) == date(2027, 3, 31)
 
 
 def test_no_dated_wording_in_served_text_escapes_the_parser():
@@ -97,14 +98,16 @@ def test_earlier_dates_never_shorten_a_check():
 @pytest.mark.parametrize(
     ("card_id", "verified", "due"),
     [
-        ("chase-freedom-flex", "2026-11-07", "2026-12-31"),
-        ("chase-ihg-one-rewards-premier", "2026-11-07", "2026-12-31"),
-        ("chase-ihg-one-rewards-traveler", "2026-11-07", "2026-12-31"),
-        ("us-bank-altitude-connect", "2026-11-13", "2026-11-30"),
-        ("amex-platinum", "2026-11-07", "2026-12-31"),
-        ("bilt-blue", "2026-11-07", "2027-01-01"),
-        ("bilt-obsidian", "2026-11-07", "2027-01-01"),
-        ("bilt-palladium", "2026-11-07", "2027-01-01"),
+        # The rotating quarter ends before the 180 days do.
+        ("chase-freedom-flex", "2026-12-31", "2027-03-31"),
+        ("chase-ihg-one-rewards-premier", "2026-12-31", "2027-06-29"),
+        ("chase-ihg-one-rewards-traveler", "2026-12-31", "2027-06-29"),
+        ("us-bank-altitude-connect", "2026-12-06", "2027-06-04"),
+        ("us-bank-split", "2026-12-06", "2027-01-06"),
+        ("amex-platinum", "2026-12-31", "2027-06-29"),
+        ("bilt-blue", "2026-12-31", "2027-06-29"),
+        ("bilt-obsidian", "2026-12-31", "2027-06-29"),
+        ("bilt-palladium", "2026-12-31", "2027-06-29"),
         ("amex-gold", "2026-11-07", "2027-05-06"),
     ],
 )
@@ -117,7 +120,7 @@ async def test_review_due_on_stops_at_the_first_served_end_date(snapshot, card_i
 
 @pytest.mark.parametrize(
     ("today", "overdue"),
-    [(date(2026, 11, 30), False), (date(2026, 12, 1), True)],
+    [(date(2027, 3, 31), False), (date(2027, 4, 1), True)],
 )
 async def test_review_overdue_is_worked_out_per_request(snapshot, monkeypatch, today, overdue):
     """The snapshot is built once at boot, and keep-warm can keep it alive for weeks, so the
@@ -126,13 +129,11 @@ async def test_review_overdue_is_worked_out_per_request(snapshot, monkeypatch, t
 
     monkeypatch.setattr(projections, "today", lambda: today)
     async with connect(snapshot) as client:
-        connect_card = structured(
-            await client.call_tool("get_card", {"card_id": "us-bank-altitude-connect"})
-        )
+        flex = structured(await client.call_tool("get_card", {"card_id": "chase-freedom-flex"}))
         gold = structured(await client.call_tool("get_card", {"card_id": "amex-gold"}))
-        found = structured(await client.call_tool("find_cards", {"query": "altitude connect"}))
-    assert connect_card["provenance"]["review_due_on"] == "2026-11-30"
-    assert connect_card["provenance"]["review_overdue"] is overdue
+        found = structured(await client.call_tool("find_cards", {"query": "freedom flex"}))
+    assert flex["provenance"]["review_due_on"] == "2027-03-31"
+    assert flex["provenance"]["review_overdue"] is overdue
     assert found["cards"][0]["provenance"]["review_overdue"] is overdue
     assert gold["provenance"]["review_overdue"] is False
 

@@ -1,10 +1,10 @@
 {
   "card_id": "us-bank-altitude-connect",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2026-12-06",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:bad30b3ddb9eb355b62b450b7f839081efbf0901",
     "evidence_scope": "card",
-    "facts_sha256": "81c0d811428ece779ae1f0a1107c51a1b1be7fcf4a81e60af07ff64f8fccd6d8",
+    "facts_sha256": "398415710958f1d7c9e1eaf762fb6eaa6d06a5cafa80c3869c2e9f21662b9722",
     "documents": [
       {
         "kind": "rates_and_fees",
@@ -23,18 +23,15 @@
         "url": "https://rewards.usbank.com/benefits/card/AltitudeConnectBenefits/program-rules"
       },
       {
-        "kind": "benefit_policy",
-        "url": "https://www.gigsky.com/visa/terms?tab=us-bank"
-      },
-      {
         "kind": "other_issuer_document",
         "url": "https://www.gigsky.com/visa-usb-ac"
       }
     ],
     "not_checked": [
       "redemption",
+      "insurance",
       "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-13 against U.S. Bank's Pricing and Terms, the Guide to Benefits effective 3/1/26, the Program Rules and GigSky's partner terms. Not checked: cents-per-point values and authorized-user terms."
+    "note": "Re-checked on 2026-12-06 against U.S. Bank's Pricing and Terms (12/2026), the Guide to Benefits effective 3/1/26, the product page and the Program Rules. GigSky confirms the data plan ended December 1. Not checked: cents-per-point values, authorized-user terms, and zero fraud liability, which no document reviewed mentions."
   }
 }

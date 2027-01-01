@@ -60,7 +60,6 @@ def _competing(category: str) -> set[str]:
 
 def test_only_utility_bills_compete_in_utilities():
     assert _competing("utilities") == {
-        "chase-ihg-one-rewards-traveler",
         "us-bank-cash-plus",
         "us-bank-cash-plus-secured",
     }
@@ -68,7 +67,6 @@ def test_only_utility_bills_compete_in_utilities():
 
 def test_phone_and_internet_rates_compete_in_their_own_category():
     assert _competing("phone-internet") == {
-        "chase-ihg-one-rewards-traveler",
         "chase-marriott-bonvoy-bold",
         "us-bank-cash-plus",
         "us-bank-cash-plus-secured",
@@ -86,11 +84,15 @@ def test_single_store_and_att_rates_compete_nowhere_but_wholesale():
 
 
 def test_a_rotating_quarterly_rate_counts_only_for_cards_someone_holds():
+    """Q1 2027 rotates to grocery stores and streaming. Dining left the rotation, so it earns
+    the card's fixed 3% whoever is asking."""
     flex = _card("chase-freedom-flex")
     assert _best_rate(flex, "groceries") is None
+    assert _best_rate(flex, "streaming") is None
     assert _best_rate(flex, "dining")[1] == "3%"
     assert _best_rate(flex, "groceries", own_cards=True)[1] == "5%"
-    assert _best_rate(flex, "dining", own_cards=True)[1] == "5%"
+    assert _best_rate(flex, "streaming", own_cards=True)[1] == "5%"
+    assert _best_rate(flex, "dining", own_cards=True)[1] == "3%"
 
 
 STORE_ONLY = {
@@ -122,6 +124,7 @@ def test_exactly_the_store_only_and_closed_cards_are_marked():
     assert {c.id for c in cards if not c.open_to_new_applicants} == {
         "amex-green",
         "citi-exxonmobil-smart-card-plus",
+        "us-bank-split",
     }
 
 

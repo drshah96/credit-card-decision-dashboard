@@ -18,11 +18,11 @@
     "months": 15
   },
   "foreign_transaction_fee": false,
-  "variable_apr": "18.49%-27.99%",
-  "balance_transfer_apr": "18.49%-27.99%",
+  "variable_apr": "18.74%-28.24%",
+  "balance_transfer_apr": "18.74%-28.24%",
   "balance_transfer_fee": "Intro fee of either $5 or 3% of the amount of each transfer, whichever is greater, on transfers made within 60 days of account opening. After that, either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "0% during the 0% intro Purchase APR period, then up to 1.72% per month of the amount selected to pay over time",
@@ -43,7 +43,7 @@
     {
       "emoji": "\ud83d\udd04",
       "multiplier": "5%",
-      "category": "Quarterly rotating category. This quarter (Q4): Grocery stores (excluding Walmart and Target), dining, American Red Cross",
+      "category": "Quarterly rotating category. This quarter (Q1): Grocery stores (excluding Walmart and Target), top streaming services",
       "highlight": true,
       "is_base": false
     },
@@ -76,7 +76,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "You need to opt in every quarter, and missing the activation window drops you back to the base 1%. Combined spend is capped at $1,500 per quarter, so the most you can get back is $75. Full 2026 calendar: Q1 was Norwegian Cruise Line and dining, Q2 was Amazon and Chase Travel, Q3 was gas stations and EV charging, public transit, select live entertainment, and United Way donations, and Q4 is grocery stores (excluding Walmart and Target), dining, and American Red Cross donations. The Q4 activation deadline is Dec 14, 2026. Q1 2027 is grocery stores (excluding Walmart and Target) and top streaming services.",
+  "earn_note": "You need to opt in every quarter, and missing the activation window drops you back to the base 1%. Combined spend is capped at $1,500 per quarter, so the most you can get back is $75. Chase's 2027 calendar: Q1 is grocery stores (excluding Walmart and Target) and top streaming services, with a Mar 14, 2027 activation deadline. Q2 is gas stations, public transit, EV charging and live entertainment. Q3 and Q4 had not been announced as of December 31, 2026. The grocery category also leaves out wholesale clubs, warehouse clubs and discount stores. Streaming only counts at the services Chase lists, which include Netflix, Hulu, Disney+, Max, Spotify and YouTube TV. Q4 2026 was grocery stores (excluding Walmart and Target), dining, and American Red Cross donations.",
   "points": {
     "currency": "Ultimate Rewards (cash back)",
     "redemption_options": [
@@ -87,7 +87,7 @@
       }
     ],
     "per_100k": "$1,000",
-    "note": "Technically Ultimate Rewards points, not a distinct cash-back currency; on their own they're worth a flat 1\u00a2 each. Pairing this account with a Chase Sapphire or Ink Business card lets the combined points inherit that card's full redemption value, including airline/hotel transfers."
+    "note": "Technically Ultimate Rewards points, not a distinct cash-back currency; on their own they're worth a flat 1\u00a2 each. Pairing this account with a Sapphire Preferred, Sapphire Reserve, Sapphire Reserve for Business or Ink Business Preferred lets the combined points inherit that card's full redemption value, including airline/hotel transfers."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -99,15 +99,15 @@
     {
       "id": "dashpass",
       "name": "DoorDash DashPass",
-      "subtitle": "6 mo free, then $10/quarter promo",
+      "subtitle": "6 mo free + $10 off one order a quarter",
       "max_annual": 40,
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar), which then auto-renews at the regular paid rate unless canceled. Separately, up to $10/quarter in statement credits on non-restaurant (grocery/retail) DoorDash orders through Dec 2029.",
+      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar), which then auto-renews at the regular paid rate unless canceled. It has to be activated for the first time by Dec 31, 2029. While you stay enrolled in DashPass, you also get $10 off at checkout on one non-restaurant (grocery/retail) DoorDash order each calendar quarter when you pay with this card, through Dec 31, 2029. Any part of the $10 you don't use on that order is forfeited.",
       "tips": [
         "Cancel DashPass before the 6-month free trial ends if you don't want to start paying for it; it auto-enrolls at the regular rate.",
-        "The $10/quarter non-restaurant credit is the only ongoing recurring value here; the free DashPass trial is one-time."
+        "The $10 a quarter only applies while you're a DashPass member, so once the free 6 months end you would be paying for DashPass to keep it."
       ]
     }
   ],
@@ -196,7 +196,13 @@
       "date": "Sep 30, 2027",
       "type": "future",
       "badge": "Upcoming",
-      "text": "The Lyft 2% total cash back bonus is scheduled to expire; the DoorDash $10/quarter non-restaurant credit expires Dec 31, 2029."
+      "text": "The Lyft 2% total cash back bonus is scheduled to expire."
+    },
+    {
+      "date": "Dec 31, 2029",
+      "type": "future",
+      "badge": "Upcoming",
+      "text": "Last day to activate the 6 months of complimentary DashPass for the first time, and the last day of the $10 quarterly DoorDash discount."
     },
     {
       "date": "Sep 15, 2020",

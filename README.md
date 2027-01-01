@@ -20,8 +20,9 @@ plainly rather than padding the list.
 Every card in the catalog is hand-authored as JSON, sourced from the issuer's own
 cardmember agreement and pricing terms rather than from aggregators, and reviewed
 in git like code. 108 of the 109 cards were re-checked against issuer terms in
-November 2026. The other one, U.S. Bank Split, has no recent check because its
-terms page is gone.
+November 2026. The other one, U.S. Bank Split, is no longer offered on
+usbank.com and its terms page is gone, so its rates and fees couldn't be
+re-checked.
 
 ### The four main pages
 
@@ -59,7 +60,7 @@ So every credit is sorted into one of three tiers:
 | **Niche** | Only worth anything if it happens to fit your life | A rideshare credit in a city you don't visit |
 
 Each credit carries two numbers: `max_annual`, the advertised ceiling, and
-`default_value`, where its slider starts. The default is $0 on 157 of the 159
+`default_value`, where its slider starts. The default is $0 on 156 of the 158
 active credits, because what you'd capture depends on your own situation. So a
 card's total starts low until you set your usage. On the card detail page you
 drag each slider to your own number and can move credits between tiers, because a

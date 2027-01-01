@@ -107,3 +107,23 @@ get missed: they are not in the page 1 rates table.
 Prime + 26.74% computes to 33.49% at a 6.75% prime, but the same document carries
 the cap, so 29.99% is the correct effective rate. Do not "correct" a stored
 29.99% upward from the margin arithmetic.
+
+**Updates from the 2026-12-31 run** (`amex-platinum`):
+
+- **Application-flow terms pages returned 403** for every card tried, so neither the
+  "APRs accurate as of" stamp nor the welcome offer could be read. When that happens,
+  compute APRs from the agreement's Prime + margin and a dated prime rate, and say so in
+  the verification record.
+- **Some insurance limits are reachable after all**, correcting the lines above. The
+  policy pages under `/us/credit-cards/features-benefits/policies/` link per-tier guides
+  for trip delay (TD500 or TD300), trip cancellation (TCI), cell phone
+  (`cell-phone-protection.html`) and return protection. The baggage and purchase
+  protection pages expose no guide link.
+- **`CRLDI_DOC_PLAT.pdf` is a 2005 form.** It lists six excluded countries and no dollar
+  cap, and the login-gated benefit page may supersede it, so do not overwrite a stored
+  rental value from it.
+- **The Membership Rewards terms PDF has a Compare Products table**, Amex's own statement
+  of each card's earn rates. It showed that Platinum's stored 2X car rental and cruise
+  row belonged to the Gold Card.
+- **Hotel and Airbnb credit terms** are readable at
+  `/en-us/travel/programs-and-benefits/terms-and-conditions/`.

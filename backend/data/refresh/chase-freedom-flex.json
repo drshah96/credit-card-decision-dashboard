@@ -1,12 +1,63 @@
 {
   "card_id": "chase-freedom-flex",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2026-12-31",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:c682d51644e6bcf3837a1273e4cd36bf0f6c4779",
     "evidence_scope": "card",
-    "facts_sha256": "11e68bff607326b91ace45380c9f212101a63ee4c353609702501d12d843762f",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits."
+    "facts_sha256": "8783cfc821e332e28150aadeb71aa4a0889cd2e06f328234750520b6b7736261",
+    "documents": [
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC60938.html"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.chase.com/personal/credit-cards/freedom/flex"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.chase.com/personal/credit-cards/freedom/flex-learnmore"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0534_Web.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/education/chase-cards/chase-freedom-benefits-guide"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/education/chase-cards/what-to-know-about-chase-freedom-car-rental-insurance"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.chase.com/personal/credit-cards/education/basics/what-does-chase-freedom-travel-insurance-cover"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.chase.com/personal/credit-cards/education/basics/how-to-transfer-chase-ultimate-rewards-points"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.chase.com/personal/credit-cards/chasepayovertime/faqs/after-purchase"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.chase.com/rewardscategoryfaqs"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://asset.chase.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11542.pdf"
+      }
+    ],
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked twice on 2026-12-31 against Chase's pricing table dated 12/15/2026, the product page with its 5% calendar, the Rewards Program Agreement and the Guide to Benefits effective 09/20/26. Not checked: authorized-user terms."
   }
 }

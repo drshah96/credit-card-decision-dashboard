@@ -136,7 +136,7 @@
   "insurance": [
     {
       "coverage": "Trip cancel/interrupt",
-      "detail": "Up to $2,000 per insured person for non-refundable common carrier fares · the entire trip cost must be on this card · covers you, a spouse or domestic partner, and dependent children",
+      "detail": "Up to $2,000 per insured person for non-refundable common carrier fares · the entire trip cost must be on this card · covers you, a spouse or domestic partner, dependent children, and authorized users on the account",
       "level": "mid"
     },
     {
@@ -187,10 +187,6 @@
   ],
   "services": [
     {
-      "name": "GigSky global data",
-      "detail": "A complimentary 5 GB, 15-day GigSky data plan usable in 175+ countries. There's no annual limit on plans, but a new one can't start until the last one's 15 days are up. The card has to be the default payment method in the GigSky app; register at gigsky.com/visa-usb-ac. Redeemable through Nov 30, 2026, after which GigSky says the benefit ends; a plan redeemed by then can be used within 12 months."
-    },
-    {
       "name": "U.S. Bank ExtendPay Plan",
       "detail": "Pay off up to 50% of your credit line in fixed installments with a $0 fee offer for plans opened in the first 60 days."
     }
@@ -222,10 +218,10 @@
   },
   "timeline": [
     {
-      "date": "Nov 30, 2026",
-      "type": "future",
-      "badge": "Ending",
-      "text": "Last day to redeem the complimentary GigSky global data plan. GigSky says the Altitude Connect benefit ends December 1, and plans redeemed before then can be used within 12 months."
+      "date": "Dec 1, 2026",
+      "type": "cut",
+      "badge": "Cut",
+      "text": "U.S. Bank ended the complimentary GigSky global data plan (5 GB for 15 days in 175+ countries). A plan redeemed before December 1 can still be activated within a year of redemption."
     }
   ]
 }
