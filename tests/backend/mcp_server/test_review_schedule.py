@@ -82,7 +82,7 @@ def test_a_card_closed_to_new_applicants_stays_at_180_days_whatever_it_carries(p
 
 def test_amex_green_is_closed_so_its_owner_check_is_not_overdue_after_30_days():
     """It carries a $150 fee and a $219 credit, and its only check is the owner's, in a browser,
-    on 2026-11-08. At 30 days it would have shown as overdue from 2026-12-08."""
+    on 2026-11-08. At 30 days it would have come due on 2026-12-08 and shown as overdue after."""
     green = _card("amex-green")
     assert green.annual_fee > 0 and not green.open_to_new_applicants
     assert review_interval_days(green) == 180

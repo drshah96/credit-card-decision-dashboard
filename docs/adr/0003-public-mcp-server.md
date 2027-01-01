@@ -1647,14 +1647,17 @@ purpose, and contract 1.1.0.
   shape with a $250 fee threshold; the owner chose any fee.
 - **A card closed to new applicants stays at 180 days, on the owner's call.** Nobody can apply
   for it and its issuer no longer publishes terms to re-read. Without this, Amex Green would
-  have shown as overdue from 2026-12-08: it carries a $150 fee, and its only check is the
-  owner's, in a browser, on 2026-11-08. Slate Edge, Split and the ExxonMobil card are the other
-  three closed cards.
+  have come due on 2026-12-08 and shown as overdue after: it carries a $150 fee, and its only
+  check is the owner's, in a browser, on 2026-11-08. Slate Edge, Split and the ExxonMobil card
+  are the other three closed cards.
 - **Two phrasings the parser could not read now count as end dates.** "through 12/31/26" has a
   two-digit year, and "activate by December 31, 2026" leads with "by". Both were on Chase cards
   whose benefits ended unflagged. `end_dates.py` reads a short year in a numeric date, and a
-  date after "by" when a month and a year follow it at once. The test that fails on unread
-  dated wording covers both.
+  date after "by" or "to" when a month and a year follow it at once. It also reads "ending" and
+  a day written "31st". A date that can't exist, such as 2/30, is no date and no longer raises.
+  The guard that the unread-wording test uses is looser than the parser, so a deadline written
+  some other way, such as "12-31-27", fails the build until it is reworded or the parser
+  learns it.
 - **A prime-rate move gets its own reminder.** Nearly every APR is prime plus a margin, so one
   Fed move makes them all stale whatever each card's review date says. `backend/data/prime_rate.json`
   records the rate the APRs were last checked at, and a weekly workflow compares it with the
