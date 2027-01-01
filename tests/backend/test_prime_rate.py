@@ -1,5 +1,7 @@
 """The prime-rate reminder reads the Fed's series correctly and never fails a run."""
 
+import csv
+import http.client
 import json
 from datetime import date
 from decimal import Decimal
@@ -55,15 +57,73 @@ def test_an_empty_series_is_an_error_not_a_silent_no_change():
         current_rate("observation_date,DPRIME\n")
 
 
-def test_a_series_that_cannot_be_read_never_fails_the_run(monkeypatch, capsys):
-    def unreachable():
-        raise OSError("network is down")
+@pytest.mark.parametrize(
+    "error",
+    [
+        OSError("network is down"),
+        http.client.IncompleteRead(b"observation_date,DPR"),
+        csv.Error("field larger than field limit"),
+        KeyError("rate"),
+        ValueError("the series has no prime rate observations"),
+    ],
+)
+def test_nothing_that_goes_wrong_fails_the_run(monkeypatch, capsys, error):
+    def broken():
+        raise error
 
-    monkeypatch.setattr(check_prime_rate, "fetch_series", unreachable)
+    monkeypatch.setattr(check_prime_rate, "fetch_series", broken)
     assert check_prime_rate.main() == 0
     out = capsys.readouterr()
     assert out.out.splitlines() == ["changed=false", "unreadable=true"]
-    assert "network is down" in out.err
+    assert "could not read the prime rate series" in out.err
+
+
+def test_a_malformed_record_is_reported_as_unreadable_not_raised(monkeypatch, capsys, tmp_path):
+    record = tmp_path / "prime_rate.json"
+    record.write_text('{"rate": "seven"}')
+    monkeypatch.setattr(check_prime_rate, "RECORD", record)
+    monkeypatch.setattr(check_prime_rate, "fetch_series", lambda: SERIES)
+    assert check_prime_rate.main() == 0
+    assert capsys.readouterr().out.splitlines() == ["changed=false", "unreadable=true"]
+
+
+def test_a_last_line_cut_short_is_dropped_not_read_as_a_new_rate():
+    cut = SERIES.rstrip("\n")[:-1]
+    assert cut.endswith("2026-12-14,7.2")
+    assert current_rate(cut) == (Decimal("7.25"), date(2026, 12, 10))
+    assert compare(Decimal("7.25"), cut)["changed"] == "false"
+
+
+def test_a_value_that_is_not_a_number_is_skipped():
+    assert current_rate(SERIES + "2026-12-15,NaN\n2026-12-16,Infinity\n")[0] == Decimal("7.25")
+
+
+def test_an_implausible_rate_is_an_error_not_a_reminder():
+    with pytest.raises(ValueError, match="not a plausible prime rate"):
+        current_rate(SERIES + "2026-12-15,725\n")
+
+
+def test_the_series_is_fetched_with_pythons_own_user_agent(monkeypatch):
+    """The server answered a custom agent with an empty body, so the reminder could never fire."""
+    seen = []
+
+    class Response:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_):
+            return False
+
+        def read(self):
+            return SERIES.encode()
+
+    def urlopen(target, timeout):
+        seen.append((target, timeout))
+        return Response()
+
+    monkeypatch.setattr(check_prime_rate.urllib.request, "urlopen", urlopen)
+    assert check_prime_rate.fetch_series() == SERIES
+    assert seen == [(check_prime_rate.SERIES_URL, 30)]
 
 
 def test_main_prints_one_line_per_output_the_workflow_reads(monkeypatch, capsys):

@@ -17,20 +17,28 @@ from pathlib import Path
 
 RECORD = Path(__file__).resolve().parents[1] / "data" / "prime_rate.json"
 SERIES_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPRIME"
+# The prime rate has stayed between 2% and 21.5% since 1947. Outside this, the download is wrong.
+PLAUSIBLE = (Decimal("1"), Decimal("25"))
 
 
 def observations(csv_text: str) -> list[tuple[date, Decimal]]:
-    """Every dated rate in the series. Holidays come as "." and are skipped."""
-    rows = csv.reader(io.StringIO(csv_text))
+    """Every dated rate in the series. A day with no rate, such as a holiday, is skipped, and so
+    is a last line the download cut short, which could otherwise read as a different rate."""
+    lines = csv_text.splitlines()
+    if csv_text and not csv_text.endswith("\n"):
+        lines = lines[:-1]
+    rows = csv.reader(io.StringIO("\n".join(lines)))
     next(rows, None)
     found = []
     for row in rows:
         if len(row) != 2:
             continue
         try:
-            found.append((date.fromisoformat(row[0]), Decimal(row[1])))
+            day, rate = date.fromisoformat(row[0]), Decimal(row[1])
         except (ValueError, InvalidOperation):
             continue
+        if rate.is_finite():
+            found.append((day, rate))
     return found
 
 
@@ -40,6 +48,8 @@ def current_rate(csv_text: str) -> tuple[Decimal, date]:
     if not rows:
         raise ValueError("the series has no prime rate observations")
     rate, since = rows[-1][1], rows[-1][0]
+    if not PLAUSIBLE[0] < rate < PLAUSIBLE[1]:
+        raise ValueError(f"{rate} is not a plausible prime rate")
     for day, value in reversed(rows):
         if value != rate:
             break
@@ -62,8 +72,8 @@ def recorded_rate() -> Decimal:
 
 
 def fetch_series() -> str:
-    request = urllib.request.Request(SERIES_URL, headers={"User-Agent": "prime-rate-check/1.0"})
-    with urllib.request.urlopen(request, timeout=30) as response:
+    """With Python's own user agent. The server answers a made-up one with nothing at all."""
+    with urllib.request.urlopen(SERIES_URL, timeout=30) as response:
         return response.read().decode("utf-8")
 
 
@@ -73,8 +83,8 @@ def main() -> int:
     red."""
     try:
         result = compare(recorded_rate(), fetch_series())
-    except (OSError, ValueError) as error:
-        print(f"could not read the prime rate series: {error}", file=sys.stderr)
+    except Exception as error:  # noqa: BLE001 - whatever breaks, the run stays green
+        print(f"could not read the prime rate series: {error!r}", file=sys.stderr)
         print("changed=false")
         print("unreadable=true")
         return 0

@@ -44,4 +44,4 @@ jobs:
           fi
           gh issue create --title "$TITLE" --body "The prime rate has been $CURRENT% since $SINCE. The catalog's APRs were last checked at $RECORDED%.
 
-          Nearly every APR in the catalog is the prime rate plus a margin, so they are all out of date by the difference, whatever each card's own review date says. Re-check the rates against issuer documents, then update backend/data/prime_rate.json. Don't change that file without a real check, because it records what the rates were verified against."
+          Nearly every APR in the catalog is the prime rate plus a margin, so they are all out of date by the difference, whatever each card's own review date says. Re-check the rates against issuer documents, then update backend/data/prime_rate.json. Don't change that file without a real check, because it records what the rates were verified against. Close this issue once the updated file is on main, since that is the copy this reminder reads."
