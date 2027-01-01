@@ -1,14 +1,14 @@
 {
   "card_id": "citi-simplicity",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2026-12-31",
   "verification": {
-    "evidence": "git:f178a339058589e7fb9f3d36e7f51a38ec4fe9e9",
+    "evidence": "git:9796227a2eaab5d76294e283b7f849dc505b8675",
     "evidence_scope": "card",
-    "facts_sha256": "0b6791bbb1b8d917ab97c2b31d56f2b8ff2eed1f955ed08b158d0ba2ac61b272",
+    "facts_sha256": "3af68de4c4464b73976836157b9b59e989ffd4b4978a5f987397bda2d8b99a83",
     "documents": [
       {
-        "kind": "rates_and_fees",
-        "url": "https://online.citi.com/US/nga/cards/displayterms?app=UNSOL&HKOP=a8f9e61b1d6f1ed013aea8c62ac7064b9a9049d15ecaf9be42b77494c28f84da"
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
       },
       {
         "kind": "rates_and_fees",
@@ -17,19 +17,11 @@
       {
         "kind": "cardmember_agreement",
         "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Simplicity_Cardmember_Agreement-256162.pdf"
-      },
-      {
-        "kind": "product_page",
-        "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
-      },
-      {
-        "kind": "other_issuer_document",
-        "url": "https://www.citi.com/credit-cards/compare/balance-transfer-credit-cards"
       }
     ],
     "not_checked": [
       "insurance_limits"
     ],
-    "note": "Rates, fees and intro periods re-read on 2026-11-13 from Citi's pricing table for new applicants at a 7.0% Prime Rate, with fee tiers from Citi's filed agreement. The balance transfer intro is now 18 months, not 21. The rest was last checked on 2026-11-07. Not checked: insurance dollar limits."
+    "note": "Re-checked on 2026-12-31. Rates and both 18-month intro periods come from Citi's product page, read through a page renderer because citi.com fills in its numbers by script. The APRs equal Citi's filed margins at a 7.25% Prime Rate. Fees come from Citi's filed pricing table and agreement. Not checked: insurance dollar limits."
   }
 }

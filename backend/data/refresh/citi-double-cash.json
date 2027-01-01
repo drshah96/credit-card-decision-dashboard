@@ -1,10 +1,10 @@
 {
   "card_id": "citi-double-cash",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2026-12-31",
   "verification": {
-    "evidence": "git:f178a339058589e7fb9f3d36e7f51a38ec4fe9e9",
+    "evidence": "git:9796227a2eaab5d76294e283b7f849dc505b8675",
     "evidence_scope": "card",
-    "facts_sha256": "669c75ead31c4b8732836a68499f1efef93bc8e7aaf1685f471b55031acc8d65",
+    "facts_sha256": "ca858f0e7c35ae79893807baa188b09fd470cb51e73534cdc49d2f4054668673",
     "documents": [
       {
         "kind": "product_page",
@@ -17,16 +17,12 @@
       {
         "kind": "cardmember_agreement",
         "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Double_Cash_Cardmember_Agreement-256158.pdf"
-      },
-      {
-        "kind": "other_issuer_document",
-        "url": "https://www.citi.com/credit-cards/compare/balance-transfer-credit-cards"
       }
     ],
     "not_checked": [
       "transfer_partners",
       "insurance_limits"
     ],
-    "note": "Rates and fees re-read on 2026-11-13 from the pricing details on Citi's product page, with fee tiers from Citi's filed pricing table and agreement. The filing's APRs predate the 7.00% Prime Rate and an offer change. The rest was last checked on 2026-11-07. Not checked: transfer partners and insurance dollar limits."
+    "note": "Re-checked on 2026-12-31. Rates, the intro period and the earn rates come from Citi's product page, read through a page renderer because citi.com fills in its numbers by script. The APRs equal November's margins at a 7.25% Prime Rate. Fee tiers and penalty terms come from Citi's filed agreement. Not checked: transfer partners and insurance dollar limits."
   }
 }
