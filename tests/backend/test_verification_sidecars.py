@@ -369,6 +369,15 @@ RETAIL_2026_11: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
+# Double Cash and Simplicity rates re-read from Citi's own pricing for new applicants, which the
+# November pass could not reach. The rest of each card was last checked on 2026-11-07.
+CITI_APR_2026_11: dict[str, tuple[str, frozenset[str]]] = {
+    "f178a339058589e7fb9f3d36e7f51a38ec4fe9e9": (
+        "2026-11-13",
+        frozenset({"citi-double-cash", "citi-simplicity"}),
+    ),
+}
+
 # The two U.S. Bank cards that went overdue: Altitude Connect after its GigSky perk ended on
 # Dec 1, and Split, whose record had been null since November. Split's "not offered on
 # usbank.com" status is an owner check; its rates and fees could not be re-read.
@@ -400,13 +409,24 @@ YEAR_END_2026: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
+# Double Cash and Simplicity again, this time read in full. The prime rate rose to 7.25% on Dec 10,
+# so both APR ranges sit 0.25 points above the November read.
+CITI_2026_12: dict[str, tuple[str, frozenset[str]]] = {
+    "9796227a2eaab5d76294e283b7f849dc505b8675": (
+        "2026-12-31",
+        frozenset({"citi-double-cash", "citi-simplicity"}),
+    ),
+}
+
 LEDGER = {
     **BACKFILL,
     **NOVEMBER_2026,
     **OWNER_CHECKS,
     **RETAIL_2026_11,
+    **CITI_APR_2026_11,
     **US_BANK_2026_12,
     **YEAR_END_2026,
+    **CITI_2026_12,
 }
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.

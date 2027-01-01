@@ -191,12 +191,8 @@ async def test_list_tools_expose_the_gaps_that_a_status_alone_would_hide(snapsho
         ranked["entries"][0]["provenance"],
     ):
         assert provenance["verification_status"] == "partially_verified"
-        assert provenance["not_checked"] == [
-            "rates_and_fees",
-            "transfer_partners",
-            "insurance_limits",
-        ]
-        assert provenance["review_due_on"] == "2027-05-06"
+        assert provenance["not_checked"] == ["transfer_partners", "insurance_limits"]
+        assert provenance["review_due_on"] == "2027-06-29"
 
 
 async def test_a_card_with_no_recorded_check_is_not_verified(unverified_snapshot):

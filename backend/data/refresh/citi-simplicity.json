@@ -1,15 +1,27 @@
 {
   "card_id": "citi-simplicity",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2026-12-31",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:9796227a2eaab5d76294e283b7f849dc505b8675",
     "evidence_scope": "card",
-    "facts_sha256": "f09c52fe2ec09ffd44c4343f0c0582a60fd5555726fcf402452364b190837ff8",
-    "documents": [],
+    "facts_sha256": "3af68de4c4464b73976836157b9b59e989ffd4b4978a5f987397bda2d8b99a83",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Simplicity_Pricing_and_Information_Table-256162.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./Citi_Simplicity_Cardmember_Agreement-256162.pdf"
+      }
+    ],
     "not_checked": [
-      "rates_and_fees",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages and benefit documents. Not checked: some rates and fees and insurance dollar limits. Citi's current APRs and intro period could not be read from a Citi document."
+    "note": "Re-checked on 2026-12-31. Rates and both 18-month intro periods come from Citi's product page, read through a page renderer because citi.com fills in its numbers by script. The APRs equal Citi's filed margins at a 7.25% Prime Rate. Fees come from Citi's filed pricing table and agreement. Not checked: insurance dollar limits."
   }
 }
