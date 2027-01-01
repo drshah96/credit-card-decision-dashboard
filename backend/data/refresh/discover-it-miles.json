@@ -1,12 +1,31 @@
 {
   "card_id": "discover-it-miles",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:6329b2d100ef598daab31fcd435b15e4d1cca22d",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "1b15a6abd9d4a41dd33272ccb9d616f070e05cf08dce274e7126758c2603364e",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Discover product pages and the Capital One cardmember agreement that now covers the Discover line."
+    "facts_sha256": "993580a2a7cee484fba4bf07656025e2628e816214302733c6fdebb4a057a360",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.discover.com/credit-cards/travel/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.discover.com/credit-cards/no-annual-fee-credit-cards/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-discover-by-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/updates/discover/consumer-card/"
+      }
+    ],
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Discover's product and pricing pages, Capital One's agreement for Discover cards (pricing as of Sep 30, 2026) and its migration pages. APRs are the ones Discover prints today. Not checked: the authorized-user fee, which no page states."
   }
 }

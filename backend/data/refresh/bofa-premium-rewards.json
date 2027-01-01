@@ -1,12 +1,36 @@
 {
   "card_id": "bofa-premium-rewards",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:da76a45dae3fa3107d841f05ea4d6ff7bbc6a2de",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "840c8117b2ab434fa678d05c9aeca268ee889ec2a9265ab4f0a9bd81a11b6d76",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Bank of America product pages, offer disclosures and sample cardmember agreements."
+    "facts_sha256": "0e9cd6aae404829b70975b54d822812bbeef7151810eb7e0db9de5e6d8ebfe3e",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://secure.bankofamerica.com/apply-now-services/credit-cards/rest/get-disclosures/v1/usa/show-in-browser?cId=4079484&poCd=D9&locale=en_US&isMobile=true"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.bankofamerica.com/content/documents/creditcard/bank_of_america_premium_rewards_english.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.bankofamerica.com/credit-cards/premium-benefits/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://info.bankofamerica.com/en/rewards/bofa-rewards"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bankofamerica.com/credit-cards/"
+      }
+    ],
+    "not_checked": [
+      "perks",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Bank of America's application disclosure (index 7.25% as of 12/31/2026), its sample agreement, the Premium Benefits page and the BofA Rewards pages. The product page was temporarily unavailable. Not checked: what the concierge and hotel collection include, and authorized-user terms."
   }
 }

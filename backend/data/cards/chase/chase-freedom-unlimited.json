@@ -18,11 +18,11 @@
     "months": 15
   },
   "foreign_transaction_fee": true,
-  "variable_apr": "18.49%-27.99%",
-  "balance_transfer_apr": "18.49%-27.99%",
+  "variable_apr": "18.74%-28.24%",
+  "balance_transfer_apr": "18.74%-28.24%",
   "balance_transfer_fee": "Intro fee of either $5 or 3% of the amount of each transfer, whichever is greater, on transfers made within 60 days of account opening. After that, either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": "3%",
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "0% during the 0% intro Purchase APR period, then up to 1.72% per month of the amount selected to pay over time",
@@ -80,7 +80,7 @@
       }
     ],
     "per_100k": "$1,000",
-    "note": "Technically Ultimate Rewards points, not a distinct cash-back currency; on their own they're worth a flat 1\u00a2 each. If this account is paired with a Chase Sapphire or Ink Business card, the combined points inherit that card's full redemption value, including airline/hotel transfers, instead of being capped at 1\u00a2."
+    "note": "Technically Ultimate Rewards points, not a distinct cash-back currency; on their own they're worth a flat 1\u00a2 each. If this account is paired with a Sapphire Preferred, Sapphire Reserve or Ink Business Preferred, the combined points inherit that card's full redemption value, including airline/hotel transfers, instead of being capped at 1\u00a2."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -97,7 +97,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar), which then auto-renews at the regular paid rate unless canceled. Separately, up to $10/quarter in statement credits on non-restaurant (grocery/retail) DoorDash orders through Dec 2029.",
+      "description": "6 months of complimentary DashPass membership ($0 delivery fees on DoorDash/Caviar), which then auto-renews at the regular paid rate unless canceled. It has to be activated for the first time by Dec 31, 2029. While you stay enrolled in DashPass, you also get $10 off at checkout on one non-restaurant (grocery/retail) DoorDash order each calendar quarter, through Dec 31, 2029. The discount applies to the subtotal only.",
       "tips": [
         "Cancel DashPass before the 6-month free trial ends if you don't want to start paying for it; it auto-enrolls at the regular rate.",
         "The $10/quarter non-restaurant credit is the only ongoing recurring value here; the free DashPass trial is one-time."
@@ -174,7 +174,7 @@
       "date": "Sep 30, 2027",
       "type": "future",
       "badge": "Upcoming",
-      "text": "The Lyft 2% total cash back bonus is scheduled to expire; the DoorDash $10/quarter non-restaurant credit expires Dec 31, 2029."
+      "text": "The Lyft 2% total cash back bonus is scheduled to expire; the DoorDash $10-a-quarter non-restaurant discount runs through Dec 31, 2029."
     },
     {
       "date": "Sep 15, 2020",

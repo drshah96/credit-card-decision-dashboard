@@ -60,3 +60,21 @@ users, so don't count on it for that.
 `cash_advance_apr` as a range, `29.49%-30.49%`. U.S. Bank prints a **single**
 Prime-based rate, 30.49%. Corrected on Smartly, Altitude Go, Cash+ and Shield in
 Sep 2026; the two secured twins still carry the range and need their own read.
+
+**Re-read 2027-01-01.** `applications.usbank.com/oad/termsSimpleApply.controller?offerId=..&locationCode=..&sourceCode=..`
+loaded for every open card and said "accurate as of 01/2027". Take the three values from the
+card's apply or terms link. Product pages print rates as "$" placeholders. A card whose own
+offerId returns "ERROR: OAD-900-999" while other cards' terms load has had its offer withdrawn,
+which is how Split still reads.
+
+- `rewards.usbank.com/benefits/card/{Card}Benefits` lists each card's benefits but needs a
+  script-rendering fetch; a plain fetch shows "No Benefits Found". Slugs are not guessable
+  (the Secured Visa is `SecBenefits`, Altitude Go Secured is `AltitudeGoSecBenefits`).
+- `mycardgtb.com` Guides returned 404 for most cards that day. Shield's loaded at
+  `mycardgtb.com/shield/` and showed rental coverage is primary outside your country of residence.
+- Help articles KB0238124 and KB0238524 cover all secured cards: no authorized users, a review
+  after 12 months, and the deposit returned within one to two billing cycles.
+- Cash+ rewards expire 36 months after the billing cycle they were earned in. Altitude Go
+  points expire after 12 statement cycles with no activity.
+- Smartly's undated program rules still show a $5,000 first tier and a Travel Center rate that
+  the 01/2027 terms do not. Follow the terms.

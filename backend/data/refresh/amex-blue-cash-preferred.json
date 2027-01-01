@@ -1,14 +1,32 @@
 {
   "card_id": "amex-blue-cash-preferred",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "3addd992a49b7594c86926b1a0119edc851977e748328b2713a292ec939d51e0",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "2e9299f0807b3711227aae3d8f97490e42c776aa812a08f44362db825636cced",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/blue-cash-preferred-09-30-2026.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/us/content/rewards-info/retail.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/bcp/uncover-your-benefits"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners. Some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "not_checked": [
+      "rates_and_fees",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against the Card Member Agreement as of 09/30/2026, the product page and Amex's reward and benefit terms. Ongoing APRs are worked out from the agreement's margins at 7.25% prime, not read. Not checked: the intro APR offer and intro plan fee, because the application terms page returns 403, and whether additional cards earn cash back."
   }
 }

@@ -140,3 +140,11 @@ Double Cash is no longer on the balance transfer compare page. The citi.com PDF
 it. The 2022 ThankYou terms for Double Cash on thankyou.com say nothing about transfers to
 travel partners, and no readable Citi page settles whether this card can transfer on its
 own, so that still needs a signed-in look at thankyou.com.
+
+**Re-read 2027-01-01 (Strata cards, Diamond Preferred, Secured).** Same route as December 31:
+rates from the rendered product page or `compare/balance-transfer-credit-cards`, cross-checked
+against the filed margins at 7.25% prime. A plain fetch of the Strata Premier page carries a
+stale inline rate block that matches no single prime rate, so never read numbers from it.
+WebFetch saves the encrypted CFPB PDFs and the Read tool opens them without a shell. Each
+card's `/additional-information` page lists benefit terms. Citi's Strata page confirms that
+card transfers points but gives no ratios; thankyou.com still renders empty.

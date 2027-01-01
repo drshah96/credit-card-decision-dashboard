@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "29.24%",
-  "balance_transfer_apr": "29.24%",
+  "variable_apr": "29.49%",
+  "balance_transfer_apr": "29.49%",
   "balance_transfer_fee": "$0 at the standard Transfer APR, or 4% at any promotional APR Capital One may offer",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.24%",
+  "cash_advance_apr": "29.49%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -67,7 +67,7 @@
     },
     {
       "name": "APR",
-      "detail": "29.24% variable on purchases and cash advances, with no introductory 0% period."
+      "detail": "29.49% variable on purchases and cash advances, with no introductory 0% period."
     }
   ],
   "additional_cards": {

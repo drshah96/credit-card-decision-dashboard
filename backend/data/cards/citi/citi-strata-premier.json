@@ -13,8 +13,8 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-27.74%",
-  "balance_transfer_apr": "19.74%-27.74%",
+  "variable_apr": "19.99%-27.99%",
+  "balance_transfer_apr": "19.99%-27.99%",
   "balance_transfer_fee": "5% of each transfer, $5 minimum",
   "foreign_transaction_fee_rate": null,
   "cash_advance_apr": "29.99%",
@@ -157,7 +157,7 @@
       "level": "good"
     },
     {
-      "coverage": "Baggage delay/loss",
+      "coverage": "Lost or damaged luggage",
       "detail": "$3,000/trip · 2 claims per 12 months",
       "level": "good"
     },
@@ -194,6 +194,14 @@
     {
       "name": "Digital wallet & Flex Pay",
       "detail": "Add to Apple Pay/Google Pay; convert eligible purchases to fixed monthly payments while still earning points."
+    },
+    {
+      "name": "The Reserve by Citi Travel",
+      "detail": "On hotel rates booked through The Reserve: daily breakfast for two and a $100 experience credit, plus early check-in, late checkout and room upgrades when available."
+    },
+    {
+      "name": "Mastercard ID Theft Protection",
+      "detail": "Monitors the personal information you choose to protect and alerts you if it spots suspicious activity. Free, but you have to enroll."
     }
   ],
   "additional_cards": {

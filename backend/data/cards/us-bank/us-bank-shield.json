@@ -17,11 +17,11 @@
     "months": 21
   },
   "foreign_transaction_fee": true,
-  "variable_apr": "17.24%-28.24%",
-  "balance_transfer_apr": "17.24%-28.24%",
+  "variable_apr": "17.49%-28.49%",
+  "balance_transfer_apr": "17.49%-28.49%",
   "balance_transfer_fee": "5% of each transfer amount, $5 minimum",
   "foreign_transaction_fee_rate": "3%",
-  "cash_advance_apr": "30.74%",
+  "cash_advance_apr": "30.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": "A monthly fee up to 1.60% of the original principal amount, for U.S. Bank ExtendPay Plan or Loan balances",
@@ -97,7 +97,7 @@
     },
     {
       "coverage": "Rental car CDW",
-      "detail": "Secondary · up to Actual Cash Value · 15 days domestic / 31 international",
+      "detail": "Secondary in your country of residence, primary abroad · up to Actual Cash Value · 15 days domestic / 31 international",
       "level": "mid"
     },
     {
@@ -117,7 +117,7 @@
     }
   ],
   "protection_note": "Genuinely the best-documented protection suite of any no-fee U.S. Bank personal card: the Guide to Benefits publishes real dollar figures instead of leaving it to guesswork. Cell phone protection is the standout: $600/claim against a $100 deductible, as long as you pay your monthly cell bill with this card.",
-  "rental_note": "Secondary coverage: pays after your personal auto policy, up to the vehicle's Actual Cash Value. Decline the counter's CDW/LDW and charge the full rental to this card; excludes exotic/luxury makes (Porsche, Tesla, Ferrari, etc.), trucks, vans, and rentals over 15 days domestic / 31 international.",
+  "rental_note": "Secondary at home: it pays after your personal auto policy, up to the vehicle's Actual Cash Value. On rentals outside your country of residence it is primary. Decline the counter's CDW/LDW and charge the full rental to this card; excludes exotic/luxury makes (Porsche, Tesla, Ferrari, etc.), trucks, vans, and rentals over 15 days domestic / 31 international.",
   "lounge_access": "none",
   "status_perks": [],
   "services": [

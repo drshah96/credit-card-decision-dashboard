@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "29.24%",
-  "balance_transfer_apr": "29.24%",
+  "variable_apr": "29.49%",
+  "balance_transfer_apr": "29.49%",
   "balance_transfer_fee": "$0 at the standard Transfer APR, or 4% at any promotional APR Capital One may offer",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "29.24%",
+  "cash_advance_apr": "29.49%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": null,
@@ -32,7 +32,7 @@
     {
       "emoji": "🏨",
       "multiplier": "5%",
-      "category": "Hotels, vacation rentals & rental cars, via Capital One Travel",
+      "category": "Hotels, vacation rentals, rental cars & activities, via Capital One Travel",
       "highlight": true,
       "is_base": false
     },
@@ -79,8 +79,8 @@
     },
     {
       "coverage": "Extended warranty",
-      "detail": "Not advertised in Capital One's marketing materials for this card",
-      "level": "none"
+      "detail": "Extra warranty protection at no charge on eligible items. Capital One gives no limits",
+      "level": "mid"
     },
     {
       "coverage": "Rental car CDW",
@@ -88,7 +88,7 @@
       "level": "none"
     }
   ],
-  "protection_note": "Capital One's own pages for this card focus entirely on the deposit mechanics and cash-back rate. They don't call out the purchase protection, extended warranty, or price protection suite that the unsecured Quicksilver advertises. Treat this as a bare-bones protection package unless your Guide to Benefits says otherwise.",
+  "protection_note": "Capital One's own pages for this card focus on the deposit mechanics and cash-back rate. The product page does promise extra warranty protection at no charge on eligible items, without giving limits, but it doesn't mention purchase protection or price protection. Treat this as a bare-bones protection package unless your Guide to Benefits says otherwise.",
   "rental_note": "No rental car coverage is advertised for this card; use a different card for rentals.",
   "status_perks": [],
   "services": [
@@ -106,7 +106,7 @@
     },
     {
       "name": "APR",
-      "detail": "29.24% variable on purchases and cash advances; no introductory 0% period."
+      "detail": "29.49% variable on purchases and cash advances; no introductory 0% period."
     }
   ],
   "additional_cards": {

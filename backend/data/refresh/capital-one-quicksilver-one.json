@@ -1,14 +1,33 @@
 {
   "card_id": "capital-one-quicksilver-one",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:93b8c86d046b1478ff85c14da6d4582c3938a1c9",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "c69c68cab40745b6c02629695c18d2a3a0d86b0b446edb3b1c2fe24ac1a1c5ac",
-    "documents": [],
-    "not_checked": [
-      "rates_and_fees"
+    "facts_sha256": "c6663e3fe7a2a8d67c666ff3b4417698f4a85dd303993e4b14c24f8e1c794a06",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/quicksilverone/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43587.en-US.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/credit-cards/compare/"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/discover-benefits-guides/discover-english.pdf"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: some rates and fees. Insurance terms differ between the Mastercard and Discover versions of this card. No issuer statement settles lounge access, so it is left unrecorded."
+    "not_checked": [
+      "insurance",
+      "insurance_limits",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Capital One's application terms for QuicksilverOne, the product and compare pages and its Guides to Benefits. Rates and fees were read this time. No page says which network a new account is issued on, and the Discover guide's warranty and price protection limits differ from the stored ones, so the protections are not confirmed. Not checked: authorized-user terms."
   }
 }

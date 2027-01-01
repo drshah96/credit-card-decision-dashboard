@@ -1,12 +1,37 @@
 {
   "card_id": "bofa-premium-rewards-elite",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:da76a45dae3fa3107d841f05ea4d6ff7bbc6a2de",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "ee2943efcd04feae120ff3a333a011da69c5cd4c72d390ee649d54d7ee5839fa",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Bank of America product pages, offer disclosures and sample cardmember agreements. Purchase coverage and the lost luggage limit rest on a 2024 Guide to Benefits."
+    "facts_sha256": "3f678ad1e956acbaff803778417eb697f4e8bc1cea191be8191a6dd896ab48c7",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://secure.bankofamerica.com/apply-now-services/credit-cards/rest/get-disclosures/v1/usa/show-in-browser?cId=4079322&poCd=R9&locale=en_US&isMobile=true"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.bankofamerica.com/content/documents/creditcard/bank_of_america_premium_rewards_elite_english.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.bankofamerica.com/credit-cards/premium-elite-benefits/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://info.bankofamerica.com/en/rewards/bofa-rewards"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/"
+      }
+    ],
+    "not_checked": [
+      "insurance",
+      "insurance_limits",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Bank of America's application disclosure (index 7.25% as of 12/31/2026), its sample agreement, the Premium Rewards Elite benefits page and the BofA Rewards pages. Not checked: purchase protection, extended warranty and the lost luggage amount, which the benefits page does not give, and authorized-user terms."
   }
 }

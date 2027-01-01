@@ -1,12 +1,33 @@
 {
   "card_id": "discover-it-student-chrome",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:6329b2d100ef598daab31fcd435b15e4d1cca22d",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "e0579c43590c29dcc66c2546fe29ff414ab3384f5250d0f3d6fcf574d82cb1ed",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Discover product pages and the Capital One cardmember agreement that now covers the Discover line."
+    "facts_sha256": "e8f46f37d7461f606cc11f13f76201464d613e75df10ad67c5809770fd2a3ae5",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.discover.com/credit-cards/student-credit-card/chrome-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.discover.com/credit-cards/student-credit-card/"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-discover-by-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/updates/discover/consumer-card/"
+      }
+    ],
+    "not_checked": [
+      "redemption",
+      "perks",
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Discover's student product and pricing pages, Capital One's agreement for Discover cards (pricing as of Sep 30, 2026) and its migration pages. APRs are the ones Discover prints today. Not checked: the redemption methods and promotions, Card Lock and the graduation terms, which the current pages do not state, and the authorized-user fee."
   }
 }

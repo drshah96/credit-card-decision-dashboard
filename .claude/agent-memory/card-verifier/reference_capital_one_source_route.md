@@ -79,3 +79,30 @@ Never carry generic tier limits onto a co-brand. Partner guides sit under "Partn
 in the benefits-guide index, and some covers don't name the product (REI's says only
 "Capital One World Elite Mastercard"), so rely on the index label. The modal's
 footnote text is in the page HTML: ask WebFetch to quote footnotes by number.
+
+**Application terms are a public PDF, found 2027-01-01. Use this first for rates and fees.**
+`https://disclosures.capitalone.com/disclosure.{offerId}.en-US.pdf`, where `offerId` is the
+`marketableOfferId` in the product page's "Apply now" link. It prints every APR tier, the
+margins ("Prime plus ..."), the transfer fee, penalty fees, the welcome offer and the reward
+terms. It carries no printed date; the files read on 2027-01-01 were created 2026-12-11 and
+already priced at a 7.25% prime. Offer IDs that day: Venture X 43692, Venture 43814,
+VentureOne 43820, Savor 43806, SavorOne 43595, Quicksilver 43797, QuicksilverOne 43587,
+Quicksilver Secured 43602, Platinum 43579, Platinum Secured 43609. They can change, so take
+the ID from the page.
+
+Also learned that day:
+- The product page's "Rate and fee information" link is a script-only popup with no URL.
+  `capitalone.com/credit-cards/compare/` prints each card's purchase APR range.
+- The terms put "activities" in the Capital One Travel rate (hotels, vacation rentals, rental
+  cars and activities) on Venture, QuicksilverOne and Quicksilver Secured. Product pages leave
+  it out.
+- New PayPal Pay with Rewards enrollments are paused as of November 24, 2026
+  (`learn-grow/money-management/redeem-rewards-with-paypal`).
+- No Capital One page says which network a new Quicksilver, QuicksilverOne, Savor, SavorOne or
+  Venture account is issued on. The Discover guide (in effect 02/01/2026) names those cards
+  "on the Discover Network", and its warranty, price protection and baggage limits differ from
+  the Mastercard guides. Until the network is known, those limits are unconfirmed.
+- Lounge eligibility is listed on `capitalone.com/travel/lounges/`. A card it does not name
+  has no lounge access.
+- Writing a keyword like "gas stations" into a grocery row's category text made the ranking
+  treat it as a gas rate. Put exclusions in `earn_note`, not in the category string.

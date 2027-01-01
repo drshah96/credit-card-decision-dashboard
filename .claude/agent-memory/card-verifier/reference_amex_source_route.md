@@ -127,3 +127,10 @@ the cap, so 29.99% is the correct effective rate. Do not "correct" a stored
   row belonged to the Gold Card.
 - **Hotel and Airbnb credit terms** are readable at
   `/en-us/travel/programs-and-benefits/terms-and-conditions/`.
+
+**Re-read 2027-01-01.** Application terms pages still return 403, so APRs were worked out from
+the Card Member Agreement margins (hub: `americanexpress.com/en-us/company/legal/cardmember-agreements/`,
+Q3 2026 versions; charge cards sit under `cps-charge/`, lending cards under `cps-lending/`) at a
+7.25% prime. Intro APR offers and welcome offers could not be read at all. Benefit terms with
+end dates are at `americanexpress.com/en-us/account/get-started/{card}/explore-benefits`, and
+the Membership Rewards terms PDF is dated by month in its file name.

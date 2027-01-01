@@ -1,14 +1,39 @@
 {
   "card_id": "capital-one-venture-x",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "7c9729bc6f2a679166fdc7af9fcf1ef34f0cfd13d31fccb15f28b36b39aa1ba4",
-    "documents": [],
-    "not_checked": [
-      "rates_and_fees"
+    "facts_sha256": "de889e4028470dd8822893900299231da52cd1ec637eff7d6d90ead397be536f",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/venture-x/"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.43692.en-US.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.capitalone.com/credit-cards/disclosures/airport-lounge-terms/"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/visa-benefits-guides/visa-infinite-english.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://travel.capitalone.com/terms-of-service"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Capital One product pages, benefit terms and Guide to Benefits PDFs. Not checked: some rates and fees. The cash advance APR is worked out from the Prime Rate change, not read."
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Capital One's application terms for Venture X, the product pages, the lounge terms (July 8, 2026), the transfer partner page (Nov 2, 2026), the travel terms and the Visa Infinite Guide to Benefits. Rates and fees were read this time. Not checked: the authorized-user fee and whether authorized users get Hertz status."
   }
 }

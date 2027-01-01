@@ -1,15 +1,33 @@
 {
   "card_id": "bofa-customized-cash-rewards",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:5423930161a1db97ef50e7522c46ebb8422d9e89",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "b89692010fc6a330e30697f23d63fbe095069c3edb83410fa355194b464fbb03",
-    "documents": [],
+    "facts_sha256": "372f88677e9c265953bed27688da21fa0453ecf4d13a37382d80533a1014a7ca",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://secure.bankofamerica.com/apply-now-services/credit-cards/rest/get-disclosures/v1/usa/show-in-browser?cId=4079538&poCd=DY&locale=en_US&isMobile=true"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.bankofamerica.com/content/documents/creditcard/bank_of_america_customized_cash_rewards_english.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://info.bankofamerica.com/en/rewards/bofa-rewards"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.bankofamerica.com/credit-cards/"
+      }
+    ],
     "not_checked": [
       "insurance",
-      "insurance_limits"
+      "insurance_limits",
+      "perks"
     ],
-    "note": "Re-checked on 2026-11-07 against Bank of America product pages, offer disclosures and sample cardmember agreements. Not checked: insurance benefits and insurance dollar limits."
+    "note": "Checked on 2027-01-01 against Bank of America's application disclosure (index 7.25% as of 12/31/2026), its sample agreement and the BofA Rewards page. The product page was temporarily unavailable. Not checked: the purchase, warranty, rental and trip protections and any perks, which the disclosure leaves to new account materials."
   }
 }

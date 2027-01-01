@@ -1,16 +1,32 @@
 {
   "card_id": "us-bank-shield",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:40b86fa9c112c55a16d35179ed97a51b70478704",
+    "evidence": "git:73a03c408fc4a54237ff0b97c8dce5675dd45ad6",
     "evidence_scope": "card",
-    "facts_sha256": "6883bda891cbd077038224674361634e388a72ff57c376704d621ed9c9dc9984",
-    "documents": [],
+    "facts_sha256": "a6afe5c875b4ffafffb73e99e1957b0e066f45a2a03cb6f071ec649ae4ddc9d3",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.usbank.com/credit-cards/shield-visa-credit-card.html"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://applications.usbank.com/oad/termsSimpleApply.controller?offerId=7HDBW6317B&locationCode=8069&sourceCode=88592"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://mycardgtb.com/shield/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://rewards.usbank.com/benefits/card/ShieldBenefits/program-rules"
+      }
+    ],
     "not_checked": [
-      "insurance",
-      "insurance_limits",
+      "redemption",
       "additional_cards"
     ],
-    "note": "Re-checked on 2026-11-07 against U.S. Bank product pages and Pricing and Terms. Not checked: insurance benefits, insurance dollar limits, and authorized-user terms."
+    "note": "Checked on 2027-01-01 against U.S. Bank's pricing page (accurate as of 01/2027), the Guide to Benefits effective 3/1/26, the program rules and the product page. The Guide makes rental coverage primary outside your country of residence, which the card had wrong. Not checked: the value per dollar redeemed and authorized-user terms."
   }
 }

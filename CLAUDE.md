@@ -81,5 +81,5 @@ sections where they conflict.
   `backend/mcp_server/contract.py` are updated.
 
 Two details are easy to get wrong. `RankInput` has no affiliate field on purpose, so never
-add one. And `default_value` is 0 on 156 of 158 active credits, so the served totals say
+add one. And `default_value` is 0 on 154 of 156 active credits, so the served totals say
 `applied`, never `realistic`.

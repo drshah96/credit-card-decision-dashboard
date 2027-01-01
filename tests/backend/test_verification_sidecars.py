@@ -418,6 +418,72 @@ CITI_2026_12: dict[str, tuple[str, frozenset[str]]] = {
     ),
 }
 
+# The 52 issuer-brand cards (the site's "Proprietary Cards") that the Dec 31 pass did not cover, bar
+# Amex Green, which keeps its owner check. The owner found Sapphire Reserve still listing a hotel
+# credit that ran only through 2026, so each was re-read in full. Nearly every APR had moved 0.25
+# points with the prime rate.
+PROPRIETARY_2027_01: dict[str, tuple[str, frozenset[str]]] = {
+    "73a03c408fc4a54237ff0b97c8dce5675dd45ad6": (
+        "2027-01-01",
+        frozenset(
+            {
+                "amex-blue-cash-everyday",
+                "amex-blue-cash-preferred",
+                "amex-gold",
+                "bofa-bankamericard",
+                "bofa-bankamericard-secured",
+                "bofa-cash-rewards-secured",
+                "bofa-customized-cash-rewards",
+                "bofa-premium-rewards",
+                "bofa-premium-rewards-elite",
+                "bofa-travel-rewards",
+                "bofa-travel-rewards-secured",
+                "bofa-unlimited-cash-rewards",
+                "bofa-unlimited-cash-rewards-secured",
+                "capital-one-platinum",
+                "capital-one-platinum-secured",
+                "capital-one-quicksilver",
+                "capital-one-quicksilver-one",
+                "capital-one-quicksilver-secured",
+                "capital-one-savor",
+                "capital-one-savor-one",
+                "capital-one-venture",
+                "capital-one-venture-one",
+                "capital-one-venture-x",
+                "chase-freedom-rise",
+                "chase-freedom-unlimited",
+                "chase-sapphire-preferred",
+                "chase-sapphire-reserve",
+                "chase-slate-edge",
+                "citi-diamond-preferred",
+                "citi-secured",
+                "citi-strata",
+                "citi-strata-elite",
+                "citi-strata-premier",
+                "discover-it-cash-back",
+                "discover-it-chrome",
+                "discover-it-miles",
+                "discover-it-secured",
+                "discover-it-student-cash-back",
+                "discover-it-student-chrome",
+                "us-bank-altitude-connect",
+                "us-bank-altitude-go",
+                "us-bank-altitude-go-secured",
+                "us-bank-cash-plus",
+                "us-bank-cash-plus-secured",
+                "us-bank-secured",
+                "us-bank-shield",
+                "us-bank-smartly",
+                "us-bank-split",
+                "wells-fargo-active-cash",
+                "wells-fargo-autograph",
+                "wells-fargo-autograph-journey",
+                "wells-fargo-reflect",
+            }
+        ),
+    ),
+}
+
 LEDGER = {
     **BACKFILL,
     **NOVEMBER_2026,
@@ -427,6 +493,7 @@ LEDGER = {
     **US_BANK_2026_12,
     **YEAR_END_2026,
     **CITI_2026_12,
+    **PROPRIETARY_2027_01,
 }
 
 # Only the September backfill used issuer-level evidence; every November record cites a card diff.

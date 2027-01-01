@@ -102,13 +102,15 @@ def test_earlier_dates_never_shorten_a_check():
         ("chase-freedom-flex", "2026-12-31", "2027-03-31"),
         ("chase-ihg-one-rewards-premier", "2026-12-31", "2027-06-29"),
         ("chase-ihg-one-rewards-traveler", "2026-12-31", "2027-06-29"),
-        ("us-bank-altitude-connect", "2026-12-06", "2027-06-04"),
-        ("us-bank-split", "2026-12-06", "2027-01-06"),
+        ("us-bank-altitude-connect", "2027-01-01", "2027-06-30"),
+        ("us-bank-split", "2027-01-01", "2027-06-30"),
         ("amex-platinum", "2026-12-31", "2027-06-29"),
         ("bilt-blue", "2026-12-31", "2027-06-29"),
         ("bilt-obsidian", "2026-12-31", "2027-06-29"),
         ("bilt-palladium", "2026-12-31", "2027-06-29"),
-        ("amex-gold", "2026-11-07", "2027-05-06"),
+        ("amex-gold", "2027-01-01", "2027-06-30"),
+        ("discover-it-cash-back", "2027-01-01", "2027-03-31"),
+        ("chase-sapphire-reserve", "2027-01-01", "2027-06-22"),
     ],
 )
 async def test_review_due_on_stops_at_the_first_served_end_date(snapshot, card_id, verified, due):
