@@ -148,3 +148,13 @@ stale inline rate block that matches no single prime rate, so never read numbers
 WebFetch saves the encrypted CFPB PDFs and the Read tool opens them without a shell. Each
 card's `/additional-information` page lists benefit terms. Citi's Strata page confirms that
 card transfers points but gives no ratios; thankyou.com still renders empty.
+
+**Co-brand re-read 2027-01-01.** Citi's retail card pages print rates "As of 12/15/2026" at the
+7.25% prime, but a plain fetch often shows the numbers blank. The partner's own card page is a
+second source for the same figures (bestbuy.com, wayfair.com/wayfaircard, costco.com/credit-card.html,
+macys.com/p/credit-service/exclusions-and-details/). The CFPB filings are still Q2 2026 and dated
+December 2025, so use them for margins and fee tiers only. Store-card rates are not capped at
+29.99%. The Home Depot card's 29.99% is a fixed rate. Goodyear's product page now returns page not
+found, and ExxonMobil's pages still say applications are closed. American's terms live at
+`creditcards.aa.com/{execterms|mileupterms|globe_standard}` and `/card-benefits/{globe|platinum}-terms`.
+AAdvantage miles expire after 24 months without activity (program terms 6.H.1).

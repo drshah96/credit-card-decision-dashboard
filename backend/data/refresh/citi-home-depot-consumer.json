@@ -1,23 +1,31 @@
 {
   "card_id": "citi-home-depot-consumer",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:eb9a4bfacb001cf93b7ae7c962c05f417b3f63c3",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "21d46b664fd5b275513c19400c007df49e0bb959df76780338216ad21e3bd3df",
+    "facts_sha256": "179cdef5a936f6ec23ceb3c3b9707a88b9d3494020d9cfd32b2b1b9db8c1a21f",
     "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card/additional-information"
+      },
       {
         "kind": "rates_and_fees",
         "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./HD_Addendum_49_0226_vf-256088.pdf"
       },
       {
-        "kind": "product_page",
-        "url": "https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card"
+        "kind": "cardmember_agreement",
+        "url": "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/Q22026/CITIBANK_N.A./THD_Online_CMA_0226_vf-256088.pdf"
       }
     ],
     "not_checked": [
-      "additional_cards"
+      "perks"
     ],
-    "note": "First check, 2026-11-13, against Citi's filed pricing table (a fixed 29.99% APR) and Citi's product page and benefits list. Not checked: authorized-user terms, which Citi lists without detail."
+    "note": "Checked on 2027-01-01 against Citi's product and additional-information pages and the CFPB-filed pricing table and agreement. The 29.99% APR is a fixed rate, so the prime rate does not move it. Not checked: the flexible due date's wording and the $0 liability wording, which the pages read do not state."
   }
 }

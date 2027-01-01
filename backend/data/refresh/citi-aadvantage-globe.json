@@ -1,16 +1,37 @@
 {
   "card_id": "citi-aadvantage-globe",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:c4677373bcb5d7f6a590ad9c231601e72b0818ab",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "9cc8f8bce0647e6bfc4c968758620798919e59f918140455239333c82662a9be",
-    "documents": [],
+    "facts_sha256": "51b2852dafa94af2d028adaace8fef805872da96ce1608eb8f532a4e12eb22dc",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard/additional-information"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://creditcards.aa.com/globe_standard/"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://creditcards.aa.com/card-benefits/globe-terms"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.aa.com/credit-cards/citi-globe-card-american-airlines-direct/"
+      }
+    ],
     "not_checked": [
       "redemption",
       "transfer_partners",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Citi product pages, Citi benefit documents and American Airlines pages. Not checked: redemption values, transfer partners, and insurance dollar limits. Citi fills in its rates in the browser, so they were read from Citi pages through a text renderer and matched to Citi documents."
+    "note": "Checked on 2027-01-01 against Citi's product and additional-information pages and American's application terms, benefit terms and product page for this card. Not checked: the late and returned payment fees, which neither site prints and no CFPB filing was found for, the insurance limits and whether rental cover is secondary, since no public Guide to Benefits exists, point values and transfers in."
   }
 }

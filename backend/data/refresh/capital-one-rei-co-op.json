@@ -1,32 +1,39 @@
 {
   "card_id": "capital-one-rei-co-op",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:eb9a4bfacb001cf93b7ae7c962c05f417b3f63c3",
+    "evidence": "git:2ec73e73c304186d9caa565caf3aadab93d912aa",
     "evidence_scope": "card",
-    "facts_sha256": "91c77bc35c8efafbabf426ee9877ca06c438e7cd41c45912635e303006f9a0dc",
+    "facts_sha256": "4517b47e190e91420b31a74aa2162f886ab1718ed7014d224c82cc311f0347ff",
     "documents": [
-      {
-        "kind": "application_terms",
-        "url": "https://disclosures.capitalone.com/disclosure.41840.en-US.pdf"
-      },
-      {
-        "kind": "guide_to_benefits",
-        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/rei/rei-coop-mc-gtb-english.pdf"
-      },
       {
         "kind": "product_page",
         "url": "https://www.rei.com/membership/mastercard"
       },
       {
         "kind": "product_page",
+        "url": "https://www.rei.com/membership/mastercard/benefits"
+      },
+      {
+        "kind": "other_issuer_document",
         "url": "https://www.rei.com/mastercard/faq"
+      },
+      {
+        "kind": "application_terms",
+        "url": "https://disclosures.capitalone.com/disclosure.41840.en-US.pdf"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-rei-co-op-mastercard-card-in-capital-one-n.a.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/rei/rei-coop-mc-gtb-english.pdf"
       }
     ],
     "not_checked": [
-      "perks",
       "additional_cards"
     ],
-    "note": "First check, 2026-11-13, against the Account Terms, the full World Elite Guide to Benefits and REI's card pages, rates as of 10/30/2026. Not checked: Mastercard network lounge programs (pages blocked) and authorized-user terms."
+    "note": "Checked on 2027-01-01 against Capital One's application disclosure, which prints these APRs as of 10/30/2026, REI's card, benefits and FAQ pages, the agreement as of 09/30/2026 and the REI Guide to Benefits. The rates reset from the December 25 prime for billing cycles ending in February 2027, so expect a quarter point more then. Not checked: the authorized user fee and earning."
   }
 }

@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "18.74%, 23.74%, or 28.74% (based on creditworthiness)",
-  "balance_transfer_apr": "18.74%, 23.74%, or 28.74% (based on creditworthiness)",
+  "variable_apr": "18.99%, 23.99%, or 28.99% (based on creditworthiness)",
+  "balance_transfer_apr": "18.99%, 23.99%, or 28.99% (based on creditworthiness)",
   "balance_transfer_fee": "$5 or 5% of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": null,
   "penalty_apr_trigger": null,
   "pay_over_time_fee": "$0 for eligible Expedia Purchase Plans",
@@ -69,7 +69,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "The 3% rate applies both to Expedia Group bookings and to a separate everyday bucket (gas, groceries, dining), so it earns well even for people who don't book much travel through Expedia. The 1.5% base rate on everything else is above average for a no-fee co-branded card.",
+  "earn_note": "The 3% rate applies both to Expedia Group bookings and to a separate everyday bucket (gas, groceries, dining), so it earns well even for people who don't book much travel through Expedia. The 1.5% base rate on everything else is above average for a no-fee co-branded card. The 3% on Expedia, Hotels.com and Vrbo covers bookings made on their US sites. It leaves out charges a travel supplier makes directly after booking and purchases paid through PayPal.",
   "points": {
     "currency": "OneKeyCash",
     "redemption_options": [
@@ -80,7 +80,7 @@
       }
     ],
     "per_100k": "$1,000, Expedia Group bookings only",
-    "note": "OneKeyCash is not redeemable for cash, statement credit, or gift cards; it only spends on Expedia, Hotels.com, and Vrbo. That's the tradeoff for the 3% everyday rate: the reward is locked to one travel ecosystem."
+    "note": "OneKeyCash is not redeemable for cash, statement credit, or gift cards; it only spends on Expedia, Hotels.com, and Vrbo. That's the tradeoff for the 3% everyday rate: the reward is locked to one travel ecosystem. Unallocated OneKeyCash is lost if the card account closes, and closing the One Key account closes the card."
   },
   "transfer_partners": {
     "airline_count": 0,
@@ -107,7 +107,7 @@
     },
     {
       "coverage": "Cell phone protection",
-      "detail": "Up to $1,000 per claim against damage, theft, or involuntary separation when you pay your monthly cell phone bill with this card, minus a $25 deductible, max 2 claims per 12 months",
+      "detail": "Up to $1,000 per claim against damage, theft, or involuntary separation when you pay your monthly cell phone bill with this card, minus a $25 deductible, max 2 claims and $2,000 per 12 months",
       "level": "strong"
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Silver tier, One Key membership",
       "strength": 2,
-      "note": "Automatic Silver status gives savings of 15% or more on over 10,000 hotels worldwide with Silver Member Prices, booked through Expedia, Hotels.com, or Vrbo. Gold tier unlocks after $15,000 in annual card spending."
+      "note": "Automatic Silver status gives savings of 15% or more on over 10,000 hotels worldwide with Silver Member Prices, booked through Expedia, Hotels.com, or Vrbo. Gold tier unlocks after $15,000 in net purchases on the card in a calendar year."
     }
   ],
   "services": [],
@@ -165,10 +165,10 @@
   },
   "timeline": [
     {
-      "date": "2024 or later",
+      "date": "Jul 2024",
       "type": "add",
       "badge": "Launch",
-      "text": "Wells Fargo issues One Key and One Key+ as a two-tier lineup tied to Expedia Group's unified One Key loyalty program across Expedia, Hotels.com, and Vrbo. The exact launch date isn't confirmed here; treat it as approximate."
+      "text": "Expedia Group, Wells Fargo and Mastercard announce the One Key and One Key+ cards, tied to Expedia's One Key loyalty program across Expedia, Hotels.com and Vrbo."
     }
   ]
 }

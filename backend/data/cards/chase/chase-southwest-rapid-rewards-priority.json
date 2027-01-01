@@ -6,16 +6,16 @@
   "points_program": "Rapid Rewards",
   "accent_color": "#1E3F8F",
   "annual_fee": 229,
-  "effective_cost": "Highest fee in the family: needs frequent flying or A-List pursuit to clear",
+  "effective_cost": "Highest fee in the family: needs frequent Southwest flying to clear",
   "official_url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.49%-27.99%",
-  "balance_transfer_apr": "19.49%-27.99%",
+  "variable_apr": "19.74%-28.24%",
+  "balance_transfer_apr": "19.74%-28.24%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -29,7 +29,7 @@
   },
   "verdict": {
     "status": "situational",
-    "text": "Only earns back its fee for frequent flyers chasing A-List",
+    "text": "Only earns back its fee for frequent Southwest flyers",
     "short_tag": "Frequent Flyers"
   },
   "earn_rates": [
@@ -88,7 +88,7 @@
   "transfer_partners": {
     "airline_count": 0,
     "hotel_count": 0,
-    "highlight": "Rapid Rewards points only redeem for Southwest travel (or a short list of gift-card/merchandise partners at poor value); there's no way to move them to another airline or hotel program.",
+    "highlight": "Rapid Rewards points redeem for Southwest travel or a short list of gift-card and merchandise partners at poor value. Southwest says that from spring 2027 they will also book flights on Icelandair, China Airlines and Etihad Airways. There's no way to move them to another airline or hotel program.",
     "recent_changes": "Closed-loop currency, unchanged in structure across all three Southwest personal cards. Chase Ultimate Rewards can convert into this account, but nothing moves out of it.",
     "partners": []
   },
@@ -103,7 +103,7 @@
       "removed": false,
       "description": "Southwest ended free checked bags for everyone on May 28, 2025, and raised the fees to $45 first bag / $55 second bag on most fares from April 9, 2026. Rapid Rewards cardmembers keep their first checked bag free, for the cardholder and up to 8 companions on the same reservation.",
       "tips": [
-        "Only the first bag is free on this card, same as Plus and Premier. Even Priority doesn't unlock a free second bag; that requires A-List Preferred status or a Choice Extra fare.",
+        "Only the first bag is free on this card, same as Plus and Premier. Even Priority doesn't unlock a free second bag; that takes Gold status or a Choice Extra fare.",
         "It covers everyone on the reservation, not just the cardholder: a family checking one bag each on a round trip can clear a meaningful chunk of the $229 fee in a single trip."
       ]
     },
@@ -145,7 +145,7 @@
     },
     {
       "coverage": "Travel accident insurance",
-      "detail": "$500,000 \u00b7 common carrier",
+      "detail": "$500,000 \u00b7 common carrier / $100,000 \u00b7 24-hour",
       "level": "good"
     },
     {
@@ -155,7 +155,7 @@
     },
     {
       "coverage": "Extended warranty",
-      "detail": "+1 year on eligible warranties",
+      "detail": "+1 year on warranties of 3 years or less \u00b7 $10,000/item \u00b7 $50,000/account",
       "level": "good"
     }
   ],
@@ -166,12 +166,12 @@
     {
       "name": "Companion Pass progress",
       "strength": 2,
-      "note": "A 10,000-point boost toward the 135,000 Companion Pass qualifying points needed each year, identical across all three Southwest cards, so it's not a reason to pick this tier over Plus or Premier."
+      "note": "Southwest retired Companion Pass qualifying points after Dec 31, 2026, which ended the card's 10,000-point boost. Companion Pass now comes with Platinum status at 140,000 Tier Qualifying Points. The card adds one 10,000 TQP boost when your balance reaches 130,000 TQPs by Dec 31, 2027, on one card account per member."
     },
     {
-      "name": "A-List tier points",
-      "strength": 4,
-      "note": "2,500 Tier Qualifying Points per $5,000 spent (doubled from 1,500 in the July 2025 refresh), the fastest card-spend path to the 35,000-TQP A-List bar of any Southwest personal card."
+      "name": "Tier Qualifying Points from spend",
+      "strength": 3,
+      "note": "Since Jan 1, 2027 every $1 spent on the card earns 1 Tier Qualifying Point with no cap, up from 2,500 per $5,000. Every Southwest card now earns at that rate. Silver status, the new name for A-List, takes 35,000 TQPs."
     },
     {
       "name": "Boarding position",
@@ -222,7 +222,7 @@
             "included": true
           },
           {
-            "text": "Own card number, contributes to the account's Companion Pass and A-List progress",
+            "text": "Own card number, contributes to the account's Tier Qualifying Points",
             "included": true
           },
           {
@@ -235,6 +235,18 @@
     "note": "Authorized users are free on all three Southwest personal cards. The free checked bag and Group 5 boarding apply to whoever is booked on the same reservation as the cardholder (up to 8 people). You don't need to add someone as an authorized user for them to get it, just book them on your itinerary."
   },
   "timeline": [
+    {
+      "date": "Jan 1, 2027",
+      "type": "add",
+      "badge": "Upgrade",
+      "text": "Card spend now earns 1 Tier Qualifying Point per $1 with no cap, up from 2,500 per $5,000. A-List is now called Silver and A-List Preferred is now Gold."
+    },
+    {
+      "date": "Jan 1, 2027",
+      "type": "cut",
+      "badge": "Cut",
+      "text": "Southwest retired Companion Pass qualifying points, ending the 10,000-point Companion Pass boost. A one-time 10,000 TQP boost at 130,000 TQPs in 2027 replaces it, and Companion Pass now comes with Platinum status at 140,000 TQPs."
+    },
     {
       "date": "Sep 1, 2026",
       "type": "add",

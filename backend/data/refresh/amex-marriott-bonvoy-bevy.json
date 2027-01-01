@@ -1,14 +1,44 @@
 {
   "card_id": "amex-marriott-bonvoy-bevy",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "1b4043246e62dcffd8a6486dc16d79b20c08579e99de400fcf386902b8b22ad9",
-    "documents": [],
-    "not_checked": [
-      "insurance_limits"
+    "facts_sha256": "9535fa518feee28a09f13a4ad2f9726960073a19eb98fba04d49fb182ea995ae",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://www.americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/mar/marriott-bonvoy-bevy-card/ep-mar-mic-2333?print=false"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/bonvoy-bevy-amex-card-09-30-2026.pdf"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.marriott.com/credit-cards/marriott-bonvoy-bevy-american-express-card.mi"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/TD300_648455_a11y.pdf"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/car-rental-loss-and-damage-insurance-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/baggage-insurance-plan-terms.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/loyalty/redeem/travel/points-to-miles.mi"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: insurance dollar limits."
+    "not_checked": [
+      "insurance_limits",
+      "redemption"
+    ],
+    "note": "Checked on 2027-01-01 against Amex's application disclosure for this card (APRs accurate as of 01/01/27), the Card Member Agreement as of 09/30/2026, Amex's policy pages and trip delay guide, and Marriott's card page and airline chart. Not checked: the dollar limits on rental and baggage cover and the warranty's 5-year condition, which Amex does not publish, and point values."
   }
 }

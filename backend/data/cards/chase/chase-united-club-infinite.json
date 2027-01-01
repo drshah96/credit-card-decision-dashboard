@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.99%-28.49%",
-  "balance_transfer_apr": "19.99%-28.49%",
+  "variable_apr": "20.24%-28.74%",
+  "balance_transfer_apr": "20.24%-28.74%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -23,9 +23,9 @@
   "returned_payment_fee": "Up to $40",
   "returned_check_fee": null,
   "welcome_bonus": {
-    "bonus": "80,000 miles",
-    "requirement": "after you spend $5,000 in purchases in the first 3 months from account opening (plus another 10,000 miles for adding an authorized user in the same window, up to 90,000 total)",
-    "estimated_value": "$1,040"
+    "bonus": "90,000 miles",
+    "requirement": "after you spend $5,000 in purchases in the first 3 months from account opening (plus another 10,000 miles for adding an authorized user in the same window, up to 100,000 total)",
+    "estimated_value": "$1,170"
   },
   "verdict": {
     "status": "situational",
@@ -127,7 +127,7 @@
       "default_value": 0,
       "tier": "plan",
       "removed": false,
-      "description": "Statement credits on prepaid stays booked through United's Renowned Hotels portal.",
+      "description": "Statement credits on stays booked and prepaid with the card directly through Renowned Hotels and Resorts, using Pay Now.",
       "tips": [
         "Requires prepaying through the Renowned Hotels portal, not a direct hotel booking."
       ]
@@ -140,9 +140,9 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "Monthly U.S. rideshare statement credit after enrollment.",
+      "description": "Up to $12 back each month from January to November and up to $18 in December on U.S. rideshare. You have to opt in again each year.",
       "tips": [
-        "Enroll once, then a monthly rideshare habit captures it automatically."
+        "Enroll each year, then a monthly rideshare habit captures it automatically."
       ]
     },
     {
@@ -153,7 +153,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "$50 in United TravelBank cash on each of your first two Avis or Budget rentals per year, booked through cars.united.com, alongside complimentary Avis President's Club status.",
+      "description": "$50 in United TravelBank cash on each of your first two Avis or Budget rentals per year, booked directly through mileageplustravel.united.com, alongside complimentary Avis President's Club status.",
       "tips": [
         "Only useful if you already rent from Avis/Budget specifically."
       ]
@@ -166,7 +166,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "Combined monthly Instacart statement credits, plus a complimentary full Instacart+ membership (not just a trial, unlike Explorer/Quest).",
+      "description": "Combined monthly Instacart statement credits through Dec 31, 2027, plus a complimentary full Instacart+ membership for the same period, or for one year if that is longer (not just a trial, unlike Explorer/Quest).",
       "tips": [
         "Monthly, no rollover; needs recurring Instacart orders to capture in full."
       ]
@@ -305,6 +305,10 @@
     {
       "name": "United Club All Access path",
       "detail": "All Access membership (extends Club access to more airports/partners) available after reaching Premier Gold status or $50,000 in annual card spend."
+    },
+    {
+      "name": "10,000-mile award flight discount",
+      "detail": "A 10,000-mile award flight discount after $20,000 in purchases, limited to two per calendar year. Each one expires 12 months after it is issued."
     }
   ],
   "additional_cards": {

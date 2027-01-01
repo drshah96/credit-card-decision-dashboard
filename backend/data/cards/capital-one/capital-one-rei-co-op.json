@@ -55,7 +55,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "Rewards post as they're earned and never expire for the life of the account, better than most store cards' certificate-and-clock model. The 1.5% base rate is fine but unexceptional; this card earns its keep almost entirely at REI itself. An active REI Co-op membership ($30 one-time fee, separate from the card) is required to hold the card at all.",
+  "earn_note": "Rewards post as they're earned and never expire for the life of the account, better than most store cards' certificate-and-clock model. The 1.5% base rate is fine but unexceptional; this card earns its keep almost entirely at REI itself. An active REI Co-op membership ($30 one-time fee, separate from the card) is required to hold the card at all. The extra 5% from a Double Rewards event is issued within 45 days after the event ends.",
   "points": {
     "redeemable": "store_only",
     "currency": "REI Co-op Mastercard Rewards (cash-equivalent, REI-redeemable)",
@@ -84,7 +84,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "A $50 account credit, once per calendar year, when you use the card for paid REI classes and events. Rentals are excluded. The credit posts 6 to 8 weeks after purchase.",
+      "description": "A $50 account credit, once per calendar year, when you use the card for paid REI classes and events. Rentals and NOLS courses hosted at REI are excluded. The credit posts 6 to 8 weeks after purchase.",
       "tips": [
         "Only useful if you actually take an REI class or guided outing each year; it doesn't apply to rentals or gear.",
         "One credit per calendar year, so time a $50+ Experience purchase deliberately rather than letting it go unused."
@@ -125,6 +125,7 @@
   ],
   "protection_note": "A genuinely solid World Elite Mastercard insurance suite for a no-fee card: extended warranty in particular ($10,000/claim, doubles up to 2 years) beats most no-fee cash-back cards outright. Price protection covers a lower advertised price, not theft or damage. Trip cancellation and luggage coverage are both secondary and capped modestly, so don't rely on this alone for an expensive international trip.",
   "rental_note": "Mastercard's MasterRental program: decline the rental counter's own waiver, pay for the entire rental with this card, and it covers physical damage and theft for up to 31 days. It's secondary in your country of residence and primary outside it, doesn't apply where state law already provides rental coverage, and excludes personal injury and liability.",
+  "lounge_access": "none",
   "status_perks": [],
   "services": [
     {
@@ -188,6 +189,5 @@
       "badge": "Issuer switch",
       "text": "REI Co-op moved its cobrand card program from U.S. Bank to Capital One, relaunching as the REI Co-op Mastercard with a World Elite Mastercard tier and the current 5%/1.5% earning structure."
     }
-  ],
-  "lounge_access": null
+  ]
 }

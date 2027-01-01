@@ -1,11 +1,19 @@
 {
   "card_id": "capital-one-bjs-one-plus",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "355a149cfb007775eb096422b5448b2e02f80af4236d27ec58d7e7ace21c9650",
+    "facts_sha256": "91c9b8deb6b8461692a11d31dd91cbb574f8385ee8cc5a12aa0194a63a54c132",
     "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/bjs-wholesale-club/"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/bjs/"
+      },
       {
         "kind": "cardmember_agreement",
         "url": "https://ecm.capitalone.com/WCM/card/credit-card-agreements-q3-2026/credit-card-agreement-for-bjs-mastercard-cards-in-capital-one-n.a.pdf"
@@ -13,23 +21,14 @@
       {
         "kind": "guide_to_benefits",
         "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/bjs/bjs-one-plus-gtb-desktop.pdf"
-      },
-      {
-        "kind": "product_page",
-        "url": "https://www.capitalone.com/credit-cards/bjs-wholesale-club/"
-      },
-      {
-        "kind": "benefit_policy",
-        "url": "https://www.bjs.com/info/bjsone-terms/"
-      },
-      {
-        "kind": "other_issuer_document",
-        "url": "https://help.bjs.com/hc/en-us/articles/26888200038676-What-are-BJs-membership-tiers-and-their-benefits"
       }
     ],
     "not_checked": [
-      "additional_cards"
+      "rates_and_fees",
+      "redemption",
+      "additional_cards",
+      "perks"
     ],
-    "note": "First check, 2026-11-13, against the Q3 2026 agreement, the World Elite Guide to Benefits effective 6/1/2026, BJ's One program terms effective 11/9/2026 and BJ's membership page. Not checked: authorized-user fee."
+    "note": "Checked on 2027-01-01 against Capital One's two BJ's pages, the agreement as of September 30, 2026 and the Guide to Benefits. APRs match that agreement as printed; no current disclosure could be reached, and they reset from the December 25 prime for billing cycles ending in February 2027. Not checked: membership tiers and fees and the redemption rules, on bjs.com, which blocks automated reads."
   }
 }

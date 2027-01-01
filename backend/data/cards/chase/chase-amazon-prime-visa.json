@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "18.99%-27.74%",
-  "balance_transfer_apr": "18.99%-27.74%",
+  "variable_apr": "19.24%-27.99%",
+  "balance_transfer_apr": "19.24%-27.99%",
   "balance_transfer_fee": "Either $5 or 4% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "Up to 1.72% per month of the amount selected to pay over time, via Chase Pay Over Time",
@@ -24,7 +24,7 @@
   "returned_check_fee": null,
   "welcome_bonus": {
     "bonus": "$150 Amazon Gift Card",
-    "requirement": "instantly loaded into your Amazon account on approval, for Prime members (non-Prime: $50 gift card and a 3% base Amazon/Whole Foods/Audible rate instead of 5%)",
+    "requirement": "instantly loaded into your Amazon account on approval, for Prime members. The card needs an eligible Prime membership; if Prime lapses the Amazon rate falls to 3%. The $50 gift card on Chase's page belongs to the separate Amazon Visa",
     "estimated_value": null
   },
   "verdict": {
@@ -76,7 +76,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "The headline 5% at Amazon, Audible, Whole Foods and Chase Travel requires an active Prime membership ($139/yr or $14.99/mo, billed separately); without it, that rate drops to 3%. This is the single most important thing to know about the card: let Prime lapse and you lose a third of its value overnight, on top of losing Prime itself. No caps on any category.",
+  "earn_note": "The headline 5% at Amazon, Audible, Prime Video, Whole Foods and Chase Travel requires an active Prime membership ($139/yr or $14.99/mo, billed separately); without it, that rate drops to 3%. This is the single most important thing to know about the card: let Prime lapse and you lose a third of its value overnight, on top of losing Prime itself. No caps on any category. Amazon.com purchases put on Equal Pay, the card's 0% promotional financing, earn no points.",
   "points": {
     "currency": "Cash Back",
     "redemption_options": [
@@ -99,12 +99,12 @@
   "insurance": [
     {
       "coverage": "Extended warranty",
-      "detail": "+1 year on eligible warranties of 3 years or less (up to 4 yrs total)",
+      "detail": "+1 year on eligible warranties of 3 years or less (up to 4 yrs total) \u00b7 $50,000/account",
       "level": "good"
     },
     {
       "coverage": "Purchase protection",
-      "detail": "$500/item \u00b7 120 days (90 days for NY residents)",
+      "detail": "$500/item \u00b7 $50,000/account \u00b7 120 days (90 days for NY residents)",
       "level": "mid"
     },
     {
@@ -114,12 +114,12 @@
     },
     {
       "coverage": "Lost luggage reimbursement",
-      "detail": "Up to $3,000",
+      "detail": "Up to $3,000 per traveler per trip \u00b7 $500 sub-limits for jewelry and watches, and for cameras and electronics",
       "level": "mid"
     },
     {
       "coverage": "Travel accident insurance",
-      "detail": "Up to $500,000",
+      "detail": "Up to $500,000 \u00b7 common carrier / $100,000 \u00b7 24-hour",
       "level": "good"
     },
     {

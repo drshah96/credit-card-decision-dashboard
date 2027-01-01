@@ -47,3 +47,11 @@ lists the agreements. Slugs: `autograph-journey-visa`, `autograph-visa`, `active
   under `/news-releases/news-details/{year}/`; the older `/English/` URL form returns a shell.
 - The rewards terms at `consumercard.wellsfargorewards.com` are a script-only app and give no
   value per point.
+
+**Co-brand re-read 2027-01-01.** Terms pages for the partner cards print the 01/01/2027 prime:
+`wellsfargo.com/credit-cards/choice/terms/`, `/choice-select/terms/`, and the One Key pages, which
+load only with their full query string (the bare path gives an error page). Guides and rewards
+terms sit under `/credit-cards/documents/{slug}-benefits/` and `{slug}-terms/`. The One Key+
+product page and the One Key compare page now serve the general card list, which names only the
+One Key Card; no closure notice was found, and Expedia's pages refuse automated reads.
+choicehotels.com also refuses them, so Choice redemption and transfers stay unchecked.

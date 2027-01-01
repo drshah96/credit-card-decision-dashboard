@@ -1,12 +1,35 @@
 {
   "card_id": "wells-fargo-one-key",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:263734a0048b069d2531d32cc89a75539deb3d4a",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "0773066d165c4f1216fadac96f0b062dd50b56a0b5f4d8335bad230e0870a455",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against Wells Fargo product pages, pricing terms and the Guide to Benefits."
+    "facts_sha256": "6b6380c2b1d98e2d4abe09f51f0284a59a1900b99319bad970532d3fbed8159c",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.wellsfargo.com/one-key-credit-card/"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://www.wellsfargo.com/credit-cards/terms/onekey/?FPID=21231TIXE50000&product_code=CC&subproduct_code=OW&cx_nm=CXNAME_CSMPD&sub_channel=WEB&vendor_code=WF"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://www.wellsfargo.com/credit-cards/guide-to-benefits/onekey"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.wellsfargo.com/credit-cards/agreements/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://newsroom.mastercard.com/news/press/2024/july/expedia-group-wells-fargo-and-mastercard-announce-new-suite-of-one-key-credit-cards"
+      }
+    ],
+    "not_checked": [
+      "redemption"
+    ],
+    "note": "Checked on 2027-01-01 against Wells Fargo's terms page (7.25% prime as of 01/01/2027), the live product page, the rewards terms, the agreement and the Guide to Benefits effective 09/01/2026. Not checked: what a dollar of OneKeyCash is worth and when it expires, which sit in Expedia's One Key terms, a page that refuses automated reads."
   }
 }

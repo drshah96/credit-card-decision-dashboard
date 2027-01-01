@@ -1,14 +1,45 @@
 {
   "card_id": "amex-delta-skymiles-gold",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "ebcffa44fb707c2ba3a712bed40f1841ac6a2b3010354950caa863fe746d6556",
-    "documents": [],
-    "not_checked": [
-      "transfer_partners"
+    "facts_sha256": "6971ab75750ceddd9058199ddb2bbf244ffac468a91de4b480778fa84ffa695f",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://www.americanexpress.com/us/credit-cards/card-application/apply/partner/print/personal-card/dal/delta-gold-credit-card/ep-dal-51279?print=false"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/delta-skymiles-gold-09-30-2026.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/deltagold/uncover-your-benefits"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/baggage-insurance-plan-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/car-rental-loss-and-damage-insurance-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/purchase-protection-terms.html"
+      }
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: transfer partners. Some insurance limits come from excerpts of Amex benefit pages, not full reads."
+    "not_checked": [
+      "redemption",
+      "transfer_partners",
+      "insurance_limits"
+    ],
+    "note": "Checked on 2027-01-01 against Amex's application disclosure for this card (APRs accurate as of 01/01/27), the Card Member Agreement as of 09/30/2026, Amex's benefit and policy pages, and Delta's card page. Not checked: the baggage, warranty and purchase protection limits and whether rental cover is secondary, which the policy pages do not state, transfers into SkyMiles, and point values."
   }
 }

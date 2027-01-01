@@ -106,3 +106,12 @@ Also learned that day:
   has no lounge access.
 - Writing a keyword like "gas stations" into a grocery row's category text made the ranking
   treat it as a gas rate. Put exclusions in `earn_note`, not in the category string.
+
+**Co-brand re-read 2027-01-01.** Partner cards do not follow the own-brand route. Their apply links
+carry a brand name, not an offer ID, and the disclosures that can be reached (REI 41840, Kohl's
+41856) are stamped October 2026 at a 7.00% prime. The agreements say rates reset from the WSJ prime
+on December 25 for billing cycles ending in February (Bass Pro and Cabela's: January billing
+periods). So the stored rate is the one the issuer prints today, and the February figure is a
+derived expectation until a Capital One document prints it. The Q3 2026 BJ's agreement prints
+tiers that do not agree with each other. bjs.com, kohls.com and the Bass Pro and Williams-Sonoma
+terms pages return 403.

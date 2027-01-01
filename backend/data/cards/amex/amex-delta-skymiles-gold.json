@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.74%-28.74%",
+  "variable_apr": "19.99%-28.99%",
   "balance_transfer_apr": null,
   "balance_transfer_fee": null,
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.99%",
+  "cash_advance_apr": "29.24%",
   "penalty_apr": "29.99%",
   "penalty_apr_trigger": "Missing at least the Minimum Payment Due, or a returned payment; applies for at least 6 months and is reviewed every 6 months after that",
   "pay_over_time_fee": "Up to 1.33% per month of each purchase placed in a Plan It plan",
@@ -24,7 +24,7 @@
   "returned_check_fee": "$38",
   "welcome_bonus": {
     "bonus": "As high as 80,000 miles plus a $250 statement credit",
-    "requirement": "after you spend $3,000 in purchases in the first 6 months of Card Membership; welcome offers vary and you may not be eligible for an offer",
+    "requirement": "after you spend $2,000 in purchases in the first 6 months of Card Membership. Amex's offer terms list no statement credit, while Delta's comparison table shows the $250; welcome offers vary and you may not be eligible for an offer. The annual fee is $0 for the first year, then $150",
     "estimated_value": "$920"
   },
   "verdict": {
@@ -95,12 +95,12 @@
     {
       "id": "bags",
       "name": "Free Checked Bags",
-      "subtitle": "1st (worldwide) + 2nd (domestic)",
+      "subtitle": "1st (worldwide) + 2nd (U.S. itineraries)",
       "max_annual": 140,
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "First checked bag free on Delta flights worldwide (you + up to 8 on the reservation); second bag free on domestic flights.",
+      "description": "First checked bag free on Delta flights worldwide (you + up to 8 on the reservation). The second bag is free for the cardholder only, once per direction of travel on qualifying U.S. itineraries. Codeshare flights don't count.",
       "tips": [
         "The single biggest reason to carry this card if you check bags on Delta: one round trip with a checked bag covers most of the $150 fee."
       ]
@@ -113,7 +113,7 @@
       "default_value": 0,
       "tier": "easy",
       "removed": false,
-      "description": "Monthly U.S. rideshare credit with select providers. It starts 12 months after account opening, or right away if you move to this card from Delta Platinum or Reserve.",
+      "description": "Monthly U.S. rideshare credit with Uber, Lyft, Curb and Alto, a list Amex can change. Enrollment is required. It starts 12 months after account opening, or right away if you move to this card from Delta Platinum or Reserve.",
       "tips": [
         "Doesn't kick in until your card has renewed once; new cardholders get nothing from this in year one."
       ]

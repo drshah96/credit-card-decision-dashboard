@@ -1,16 +1,45 @@
 {
   "card_id": "amex-hilton-honors",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:98940f63d267723d4fb6cc1367be132a71708728",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "7dd07abda97de0d2437ea51f36363affe5b83b34f0dd8db4c10cb013685aacd0",
-    "documents": [],
+    "facts_sha256": "1dfcc488d5333887ebdf3c4409ca4c4c206c9ba1fa4dee8f38c893b1840dd138",
+    "documents": [
+      {
+        "kind": "application_terms",
+        "url": "https://www.americanexpress.com/us/credit-cards/card-application/apply/member/terms/hilton-honors-credit-card/36182-11-0"
+      },
+      {
+        "kind": "cardmember_agreement",
+        "url": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q3-pdf-cmas/cps-lending/hilton-honors-american-express-card-09-30-2026.pdf"
+      },
+      {
+        "kind": "product_page",
+        "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.americanexpress.com/en-us/account/get-started/hiltonhonors/uncover-your-benefits"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/car-rental-loss-and-damage-insurance-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/purchase-protection-terms.html"
+      },
+      {
+        "kind": "benefit_policy",
+        "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/policies/extended-warranty-terms.html"
+      }
+    ],
     "not_checked": [
-      "redemption",
       "transfer_partners",
+      "redemption",
       "insurance_limits"
     ],
-    "note": "Re-checked on 2026-11-07 against Amex application terms, cardmember agreements and benefit pages. Not checked: redemption values, transfer partners, and insurance dollar limits."
+    "note": "Checked on 2027-01-01 against Amex's terms page for existing Card Members (APRs accurate as of 01/01/27), the Card Member Agreement as of 09/30/2026, the product page, and Amex's benefit and policy pages. Not checked: the rental cover's $50,000 and 30-day limits and the warranty's 5-year condition, which Amex does not publish, Hilton's transfer ratios, and point values."
   }
 }

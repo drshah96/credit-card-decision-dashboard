@@ -26,6 +26,7 @@ from pydantic import BaseModel, ValidationError
 from backend.models import Card
 
 CARDS_DIR = Path(__file__).parent.parent.parent / "backend" / "data" / "cards"
+REFRESH_DIR = CARDS_DIR.parent / "refresh"
 
 
 def card_files() -> list[Path]:
@@ -141,3 +142,38 @@ def test_sign_up_offers_stay_out_of_served_text(path: Path) -> None:
     card = json.loads(path.read_text())
     found = [s for s in _served_strings(card) if OFFER_WORDING.search(s)]
     assert not found, f"{card['id']} shows an offer outside welcome_bonus: {found}"
+
+
+def _reject_repeated_keys(pairs: list[tuple[str, object]]) -> dict:
+    keys = [key for key, _ in pairs]
+    repeated = sorted({key for key in keys if keys.count(key) > 1})
+    if repeated:
+        raise ValueError(f"repeated keys: {repeated}")
+    return dict(pairs)
+
+
+# json.loads keeps the last of two equal keys and says nothing. One card gained a second
+# "lounge_access" above an older null one, so the edit read as applied and changed nothing.
+@pytest.mark.parametrize("path", FILES, ids=ids(FILES))
+def test_card_file_repeats_no_key(path: Path) -> None:
+    json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_reject_repeated_keys)
+
+
+def test_no_verification_record_repeats_a_key() -> None:
+    records = sorted(REFRESH_DIR.glob("*.json"))
+    assert records, f"no records found under {REFRESH_DIR}, so this proves nothing"
+    for path in records:
+        json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_reject_repeated_keys)
+
+
+def test_the_repeated_key_check_actually_detects_one() -> None:
+    with pytest.raises(ValueError, match="lounge_access"):
+        json.loads(
+            '{"lounge_access": "none", "id": "x", "lounge_access": null}',
+            object_pairs_hook=_reject_repeated_keys,
+        )
+    # A repeat inside a nested object counts too.
+    with pytest.raises(ValueError, match="note"):
+        json.loads(
+            '{"points": {"note": "a", "note": "b"}}', object_pairs_hook=_reject_repeated_keys
+        )

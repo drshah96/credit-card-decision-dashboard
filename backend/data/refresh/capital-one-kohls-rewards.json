@@ -1,11 +1,15 @@
 {
   "card_id": "capital-one-kohls-rewards",
-  "last_verified_ok_at": "2026-11-13",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:b9a5128809470dc88f378bf0bb945b62d6c54e2e",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
     "facts_sha256": "213a6466fcf2295602737b4f392197fd68ab1600e6847c42ea86f69c8aded638",
     "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://www.capitalone.com/credit-cards/kohls/"
+      },
       {
         "kind": "application_terms",
         "url": "https://disclosures.capitalone.com/disclosure.41856.en-US.pdf"
@@ -17,19 +21,13 @@
       {
         "kind": "guide_to_benefits",
         "url": "https://ecm.capitalone.com/WCM/card/benefits-guide/visa-signature-for-kohls-rewards-visa.pdf"
-      },
-      {
-        "kind": "product_page",
-        "url": "https://www.capitalone.com/credit-cards/kohls/"
-      },
-      {
-        "kind": "benefit_policy",
-        "url": "https://www.kohls.com/feature/rewards-terms.jsp"
       }
     ],
     "not_checked": [
-      "additional_cards"
+      "earn_rates",
+      "redemption",
+      "perks"
     ],
-    "note": "First check, 2026-11-13, against the live application terms (Prime plus 22.74%), the Q3 2026 agreement, the full Guide to Benefits and Kohl's rewards terms. Not checked: authorized-user fee and earning."
+    "note": "Checked on 2027-01-01 against Capital One's application terms, which print 29.74%, its product page, the agreement as of 09/30/2026 and the Guide to Benefits. It resets from the December 25 prime for billing cycles ending in February 2027, so expect 29.99% then. Not checked: the earning rules, the under-$5 expiry and the length of MVC status, all on kohls.com pages that block automated reads."
   }
 }

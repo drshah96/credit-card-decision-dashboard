@@ -1,12 +1,43 @@
 {
   "card_id": "chase-marriott-bonvoy-bold",
-  "last_verified_ok_at": "2026-11-07",
+  "last_verified_ok_at": "2027-01-01",
   "verification": {
-    "evidence": "git:3bc2fe4a44851e0bf3e7e0ccebb4959b9e72c3d8",
+    "evidence": "git:0cbf05e18e22a695604a0b03cc685c93aeee9f63",
     "evidence_scope": "card",
-    "facts_sha256": "7cf6aa0a5cad3d8d802d693ebfa58d8beb4eaafab6265b36ec4d09a564b27147",
-    "documents": [],
-    "not_checked": [],
-    "note": "Re-checked on 2026-11-07 against the card's Chase pricing table, product page, rewards terms and Guide to Benefits."
+    "facts_sha256": "b44e2588eb5270c355efcbf2ec821a4c25b16be9be9d0db3bcbb3cef399dd801",
+    "documents": [
+      {
+        "kind": "product_page",
+        "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold"
+      },
+      {
+        "kind": "rates_and_fees",
+        "url": "https://sites.chase.com/services/creatives/pricingandterms.html/content/dam/pricingandterms/LGC65105.html"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0532_Web.pdf"
+      },
+      {
+        "kind": "guide_to_benefits",
+        "url": "https://static.chasecdn.com/content/services/structured-document/document.en.pdf/card/benefits-center/product-benefits-guide-pdf/BGC11398_v2.pdf"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/loyalty/redeem/travel/points-to-miles.mi"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/credit-cards/chase-credit-cards"
+      },
+      {
+        "kind": "other_issuer_document",
+        "url": "https://www.marriott.com/loyalty/terms/default.mi"
+      }
+    ],
+    "not_checked": [
+      "additional_cards"
+    ],
+    "note": "Checked on 2027-01-01 against Chase's pricing table dated 12/15/2026 (7.25% prime), the product page, the Rewards Program Agreement dated 01/15/2026, the Guide to Benefits effective 10/01/24, and Marriott's airline chart, card page and program terms. Not checked: the authorized user fee and whether authorized users get their own Silver status, which no Chase or Marriott page addresses."
   }
 }

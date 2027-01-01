@@ -51,7 +51,7 @@
       "is_base": true
     }
   ],
-  "earn_note": "This is the base tier: 3% at BJ's and 1.5% everywhere else, paired with a BJ's Club membership ($60/yr). The richer BJ's One+ card earns 5%/2% but requires the pricier BJ's Club+ membership ($120/yr); don't confuse the two. Gas at BJ's Gas is a 10¢/gal discount at the pump, not rewards, and BJ's Gas purchases don't earn. Eye exams, tax, bottle deposits, alcohol, tobacco, lottery, gift cards and propane don't earn, and neither do same-day delivery and pickup fees, BJ's Gas, or purchases through PayPal and other third-party wallets.",
+  "earn_note": "This is the base tier: 3% at BJ's and 1.5% everywhere else, paired with a BJ's Club membership ($60/yr). The richer BJ's One+ card earns 5%/2% but requires the pricier BJ's Club+ membership ($120/yr); don't confuse the two. Gas at BJ's Gas is a 10¢/gal discount at the pump, not rewards. To get it you pay with the card and scan your membership card. Capital One's list of purchases that don't earn: eye exams, shipping, sales tax, bottle deposits, alcohol, tobacco, lottery tickets, gift cards, propane, BJ's Gas, online optical purchases, membership fees and add-ons, warranties and protection plans, services that third parties provide for BJ's such as BJ's Travel, and BJ's B2B and Global Sales transactions.",
   "points": {
     "redeemable": "store_only",
     "currency": "BJ's Rewards (cash back)",

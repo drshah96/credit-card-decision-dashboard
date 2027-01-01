@@ -11,11 +11,11 @@
   "intro_apr_purchases": null,
   "intro_apr_balance_transfers": null,
   "foreign_transaction_fee": false,
-  "variable_apr": "19.49%-27.99%",
-  "balance_transfer_apr": "19.49%-27.99%",
+  "variable_apr": "19.74%-28.24%",
+  "balance_transfer_apr": "19.74%-28.24%",
   "balance_transfer_fee": "Either $5 or 5% of the amount of each transfer, whichever is greater",
   "foreign_transaction_fee_rate": null,
-  "cash_advance_apr": "28.74%",
+  "cash_advance_apr": "28.99%",
   "penalty_apr": "Up to 29.99%",
   "penalty_apr_trigger": "Failing to make a Minimum Payment when due, or making a payment that's returned unpaid; can remain in effect indefinitely",
   "pay_over_time_fee": "0% on qualifying $100-$5,000 travel purchases (Marriott stays or booked directly with an airline); up to 1.72% per month on other amounts selected to pay over time",
@@ -327,7 +327,7 @@
       "default_value": 0,
       "tier": "niche",
       "removed": false,
-      "description": "One year of complimentary DashPass membership plus $10 off per month on non-restaurant DoorDash orders for DashPass activated from Sep 1, 2026 (quarterly before that). This figure counts the discount, not the membership.",
+      "description": "One year of complimentary DashPass membership for first activations through Dec 31, 2027, plus $10 off per month on non-restaurant DoorDash orders for DashPass activated from Sep 1, 2026 (quarterly before that). This figure counts the discount, not the membership.",
       "tips": [
         "Skip this if you're not already a DoorDash user; not worth chasing on its own."
       ]
@@ -382,7 +382,7 @@
     {
       "name": "Marriott Bonvoy Silver Elite Status",
       "strength": 2,
-      "note": "Complimentary with the card: priority late checkout where available and 10% bonus points on stays. Only 5 Elite Night Credits/year, below the Boundless's 15."
+      "note": "Complimentary with the card: priority late checkout where available and 10% bonus points on stays. Only 5 Elite Night Credits/year, below the Boundless's 15. They post within 60 days of account opening, then by March 1 each year."
     }
   ],
   "services": [
