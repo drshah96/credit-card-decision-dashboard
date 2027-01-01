@@ -84,8 +84,11 @@ All five are read-only and cost no database queries.
 | `not_verified` | No recorded check. |
 
 - `verified_on` is the date of the last check, and `note` says what it was checked against.
-- `review_due_on` is the date to stop relying on that check: 180 days after it, or sooner when
-  a term in the card's own data ends or changes first, such as a quarterly category.
+- `review_due_on` is the date to stop relying on that check. How long a check lasts depends on
+  what the card carries: 30 days with any annual fee or a credit worth $100 or more a year, 90
+  days with no fee but an intro APR or a smaller credit, and 180 days otherwise. A card closed
+  to new applicants always gets 180 days. The date comes sooner
+  when a term in the card's own data ends or changes first, such as a quarterly category.
 - `review_overdue` is true once today, in UTC, is past `review_due_on`. Treat that card's values
   as unconfirmed until it is checked again.
 - `evidence_url` links the public record of the check, a commit or pull request.

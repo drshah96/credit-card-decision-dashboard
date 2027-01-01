@@ -32,6 +32,16 @@ def _cards() -> list[Card]:
         ("Activate by then, through June 22, 2027.", date(2027, 6, 22)),
         ("Lyft (through Sep 2027)", date(2027, 9, 30)),
         ("$50 × 2 · thru 6/30/2027", date(2027, 6, 30)),
+        ("$250 back · thru 12/31/26", date(2026, 12, 31)),
+        ("Activate by December 31, 2026 to keep it", date(2026, 12, 31)),
+        ("when your balance reaches 130,000 TQPs by Dec 31, 2027", date(2027, 12, 31)),
+        ("reach it by 12/31/27", date(2027, 12, 31)),
+        ("apply by March 2027", date(2027, 3, 31)),
+        ("Plan on both ending Dec 31, 2027", date(2027, 12, 31)),
+        ("runs from activation to Dec 31, 2029", date(2029, 12, 31)),
+        ("activated 09/01/2026 to 12/31/2027", date(2027, 12, 31)),
+        ("through December 31st, 2027", date(2027, 12, 31)),
+        ("activate by December 31st, 2027", date(2027, 12, 31)),
         ("Partner perks (through 2027)", date(2027, 12, 31)),
         ("running through the Dec 31, 2027 promo window", date(2027, 12, 31)),
         ("Redeemable through Nov 30, 2026.", date(2026, 11, 30)),
@@ -58,6 +68,13 @@ def test_text_without_an_end_date_has_none():
     # "from" counts only with a date right after it.
     assert dates_in("sits at 0.75¢/point (cut from 1¢ in Aug 2025)", CHECKED) == []
     assert dates_in("(doubled from 1,500 in the July 2025 refresh)", CHECKED) == []
+    # "by" counts only with a month and a year right after it.
+    assert dates_in("unlocked by spending $15,000 in 2027", CHECKED) == []
+    assert dates_in("They post by March 1 each year", CHECKED) == []
+    assert dates_in("issued by Citi since 2024", CHECKED) == []
+    # "to" counts only the same way, so a range of rates is not a range of dates.
+    assert dates_in("the rate went from 3× to 4× in 2025", CHECKED) == []
+    assert dates_in("up to $500 a year through statement credits", CHECKED) == []
 
 
 def test_past_quarters_in_freedom_flexs_real_note_never_make_it_overdue():
@@ -68,6 +85,33 @@ def test_past_quarters_in_freedom_flexs_real_note_never_make_it_overdue():
     assert "Q4 2026 was" in card.earn_note
     assert dates_in(card.earn_note, CHECKED) == []
     assert earliest_end(card, CHECKED) == date(2027, 3, 31)
+
+
+def test_the_sapphire_reserve_wording_that_went_unread_is_read_now():
+    """The hotel credit that ran "through 12/31/26" and the Apple TV offer to "activate by December
+    31, 2026" both ended with nobody told, because neither phrasing was a date to the parser."""
+    assert dates_in("$250 back on prepaid stays through 12/31/26", CHECKED) == [date(2026, 12, 31)]
+    assert dates_in("activate by December 31, 2026", CHECKED) == [date(2026, 12, 31)]
+    for phrase in ("through 12/31/26", "by December 31, 2026", "by 12/31/26"):
+        assert DATED_PHRASE.search(phrase), phrase
+
+
+@pytest.mark.parametrize("text", ["thru 13/31/26", "by February 30, 2027", "through Feb 30, 2027"])
+def test_a_date_that_cannot_exist_is_no_date_and_never_raises(text):
+    """A typo like this in a card used to raise inside every response that served the card."""
+    assert dates_in(text, CHECKED) == []
+    assert DATED_PHRASE.search(text), "the wording test would still name the card"
+
+
+@pytest.mark.parametrize(
+    "text",
+    ["through 12-31-27", "thru 12/31/'27", "through 12/31", "by December 31 of 2027"],
+)
+def test_the_guard_flags_dated_wording_the_parser_cannot_read(text):
+    """The guard is looser than the parser. If it only matched what the parser reads, the test
+    built on it could never fail."""
+    assert dates_in(text, CHECKED) == []
+    assert DATED_PHRASE.search(text)
 
 
 def test_no_dated_wording_in_served_text_escapes_the_parser():
@@ -98,19 +142,25 @@ def test_earlier_dates_never_shorten_a_check():
 @pytest.mark.parametrize(
     ("card_id", "verified", "due"),
     [
-        # The rotating quarter ends before the 180 days do.
+        # The rotating quarter ends on the same day the card's 90 days do.
         ("chase-freedom-flex", "2026-12-31", "2027-03-31"),
-        ("chase-ihg-one-rewards-premier", "2026-12-31", "2027-06-29"),
-        ("chase-ihg-one-rewards-traveler", "2026-12-31", "2027-06-29"),
-        ("us-bank-altitude-connect", "2027-01-01", "2027-06-30"),
+        # A fee or a $100 credit: 30 days.
+        ("chase-ihg-one-rewards-premier", "2026-12-31", "2027-01-30"),
+        ("chase-ihg-one-rewards-traveler", "2026-12-31", "2027-01-30"),
+        ("amex-platinum", "2026-12-31", "2027-01-30"),
+        ("bilt-obsidian", "2026-12-31", "2027-01-30"),
+        ("bilt-palladium", "2026-12-31", "2027-01-30"),
+        ("amex-gold", "2027-01-01", "2027-01-31"),
+        ("chase-sapphire-reserve", "2027-01-01", "2027-01-31"),
+        # No fee, but an intro APR or a small credit: 90 days.
+        ("us-bank-altitude-connect", "2027-01-01", "2027-04-01"),
+        # Neither: 180 days.
         ("us-bank-split", "2027-01-01", "2027-06-30"),
-        ("amex-platinum", "2026-12-31", "2027-06-29"),
         ("bilt-blue", "2026-12-31", "2027-06-29"),
-        ("bilt-obsidian", "2026-12-31", "2027-06-29"),
-        ("bilt-palladium", "2026-12-31", "2027-06-29"),
-        ("amex-gold", "2027-01-01", "2027-06-30"),
+        # The quarter ends one day before this card's 90 days.
         ("discover-it-cash-back", "2027-01-01", "2027-03-31"),
-        ("chase-sapphire-reserve", "2027-01-01", "2027-06-22"),
+        # A financing offer "valid through May 1, 2027" cuts 180 days short.
+        ("citi-wayfair", "2027-01-01", "2027-05-01"),
     ],
 )
 async def test_review_due_on_stops_at_the_first_served_end_date(snapshot, card_id, verified, due):
@@ -132,12 +182,13 @@ async def test_review_overdue_is_worked_out_per_request(snapshot, monkeypatch, t
     monkeypatch.setattr(projections, "today", lambda: today)
     async with connect(snapshot) as client:
         flex = structured(await client.call_tool("get_card", {"card_id": "chase-freedom-flex"}))
-        gold = structured(await client.call_tool("get_card", {"card_id": "amex-gold"}))
+        plain = structured(await client.call_tool("get_card", {"card_id": "capital-one-platinum"}))
         found = structured(await client.call_tool("find_cards", {"query": "freedom flex"}))
     assert flex["provenance"]["review_due_on"] == "2027-03-31"
     assert flex["provenance"]["review_overdue"] is overdue
     assert found["cards"][0]["provenance"]["review_overdue"] is overdue
-    assert gold["provenance"]["review_overdue"] is False
+    assert plain["provenance"]["review_due_on"] == "2027-06-30"
+    assert plain["provenance"]["review_overdue"] is False
 
 
 async def test_a_card_with_no_check_is_never_overdue(unverified_snapshot):

@@ -97,10 +97,29 @@ def build_snapshot() -> CatalogSnapshot:
     )
 
 
-def review_due_on(state: VerificationState, card: Card | None = None):
-    """180 days after the check, or sooner if a term in the card's served text ends first."""
+def review_interval_days(card: Card) -> int:
+    """How long a check of this card is relied on. Read from the card itself, so an edit that adds
+    a fee or a credit shortens the interval without anyone keeping a list.
+
+    30 days with any annual fee or a live credit worth $100 or more a year, 90 days with an intro
+    APR or a smaller live credit, 180 days otherwise. A removed credit is history and counts for
+    nothing. A card closed to new applicants stays at 180 days whatever it carries: nobody can
+    apply for it, and its issuer no longer publishes terms to re-read."""
+    if not card.open_to_new_applicants:
+        return contract.REVIEW_DAYS_OTHERWISE
+    live = [credit for credit in card.credits if not credit.removed]
+    if card.annual_fee > 0 or any(c.max_annual >= contract.LARGE_CREDIT_DOLLARS for c in live):
+        return contract.REVIEW_DAYS_WITH_A_FEE_OR_LARGE_CREDIT
+    if live or card.intro_apr_purchases or card.intro_apr_balance_transfers:
+        return contract.REVIEW_DAYS_WITH_AN_INTRO_APR_OR_SMALL_CREDIT
+    return contract.REVIEW_DAYS_OTHERWISE
+
+
+def review_due_on(state: VerificationState, card: Card):
+    """The card's review interval after the check, or sooner if a term in its served text ends
+    first."""
     if state.last_verified_ok_at is None:
         return None
-    due = state.last_verified_ok_at + timedelta(days=contract.REVIEW_INTERVAL_DAYS)
-    ends = earliest_end(card, state.last_verified_ok_at) if card is not None else None
+    due = state.last_verified_ok_at + timedelta(days=review_interval_days(card))
+    ends = earliest_end(card, state.last_verified_ok_at)
     return min(due, ends) if ends is not None else due
